@@ -1,7 +1,6 @@
 from datetime import datetime
-import hashlib
 import json
-import time
+import re
 
 from gsuid_core.bot import Bot
 from gsuid_core.logger import logger
@@ -15,20 +14,24 @@ sv_waves_code = SV("鸣潮兑换码")
 
 invalid_code_list = ("MINGCHAO",)
 
-# 国服接口配置（带签名）
-api_path = "dhmCode/index"
-tool_id = "10"
-sign_key = "38d8cb06671bef65"
-url = f"https://huodong2.4399.com/n/comm/tool/api.php?path={api_path}&tool_id={tool_id}"
+# 兑换码来源: https://gachafeed.moe/zh/wuwa/codes/
+# 页面内嵌 <script type="application/json"> 存放所有兑换码（含已过期的），只需请求一次
+gachafeed_url = "https://gachafeed.moe/zh/wuwa/codes/"
+gachafeed_headers = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept-Language": "zh-CN,zh;q=0.9",
+}
+gachafeed_json_pattern = re.compile(r'<script type="application/json">(.*?)</script>', re.DOTALL)
 
 
 def is_code_expired(etime: str) -> bool:
-    """检查国服兑换码是否已过期"""
+    """检查国际服兑换码是否已过期（over_time 格式: 2026-06-01 00:00:00）"""
     if not etime:
         return False
 
     try:
-        # 新接口的etime格式: "2026-06-01 00:00:00"
         expire_date = datetime.strptime(etime, "%Y-%m-%d %H:%M:%S")
         now = datetime.now()
         return now > expire_date
@@ -36,50 +39,67 @@ def is_code_expired(etime: str) -> bool:
         return False
 
 
+def parse_expire_time(etime: str) -> datetime | None:
+    """解析 gachafeed 的 ISO8601(UTC) 截止时间并转换为本地时间"""
+    if not etime:
+        return None
+
+    try:
+        return datetime.fromisoformat(etime.replace("Z", "+00:00")).astimezone()
+    except Exception:
+        return None
+
+
+def filter_oversea_codes(code_list: list[dict]) -> list[dict]:
+    """过滤国际服兑换码中已失效、已过期的条目"""
+    result = []
+    for code in code_list:
+        if code.get("is_fail", "0") == "1":
+            continue
+        order = code.get("order", "")
+        if order in invalid_code_list or not order:
+            continue
+        if is_code_expired(code.get("over_time", "")):
+            continue
+        result.append(code)
+    return result
+
+
 @sv_waves_code.on_fullmatch(("code", "兑换码"))
 async def get_sign_func(bot: Bot, ev: Event):
     # 分别获取结果
-    list1 = await get_code_list()  # 国服（已修复签名）
-    list2 = await get_oversea_code_list()  # 国际服
+    gacha_codes = await get_code_list()  # gachafeed
+    oversea_codes = filter_oversea_codes(await get_oversea_code_list())  # 国际服
+
+    # 国际服的条目带中文奖励说明，重复时优先展示国际服的
+    oversea_orders = {code.get("order", "") for code in oversea_codes}
 
     msgs = []
     msgs.append("（前瞻兑换码互通都可使用）")
+    shown_codes = set()
 
-    # 处理国服兑换码
-    if list1 is not None:
-        for code in list1:
-            order = code.get("code", "")
-            if order in invalid_code_list or not order:
-                continue
-            reward = code.get("content", "")
-            label = code.get("description", "")
-            etime = code.get("etime", "")
-            if is_code_expired(etime):
-                continue
+    # 处理 gachafeed 兑换码
+    for code in gacha_codes:
+        order = code.get("code", "")
+        if order in invalid_code_list or not order or order in shown_codes or order in oversea_orders:
+            continue
+        shown_codes.add(order)
+        reward = code.get("rewards", "")
+        expire = parse_expire_time(code.get("expiresAt", ""))
+        label = f"截止时间: {expire:%Y-%m-%d %H:%M}" if expire else ""
 
-            if order == "MINGCHAO666":
-                label += "国服专属长期兑换码"
-
-            msg = [f"兑换码: {order}", f"奖励: {reward}", label]
-            msgs.append("\n".join(msg))
+        msg = [f"兑换码: {order}", f"奖励: {reward}", label]
+        msgs.append("\n".join(line for line in msg if line))
 
     # 处理国际服兑换码
-    if list2 is not None:
-        for code in list2:
-            is_fail = code.get("is_fail", "0")
-            if is_fail == "1":
-                continue
-            order = code.get("order", "")
-            if order in invalid_code_list or not order:
-                continue
-            reward = code.get("reward", "")
-            label = code.get("label", "")
-            etime = code.get("over_time", "")
-            if is_code_expired(etime):
-                continue
+    for code in oversea_codes:
+        order = code.get("order", "")
+        if order in invalid_code_list or not order or order in shown_codes:
+            continue
+        shown_codes.add(order)
 
-            msg = [f"兑换码: {order}", f"奖励: {reward}", label]
-            msgs.append("\n".join(msg))
+        msg = [f"兑换码: {order}", f"奖励: {code.get('reward', '')}", code.get("label", "")]
+        msgs.append("\n".join(line for line in msg if line))
 
     if len(msgs) <= 1:  # 只有开头提示，没有有效兑换码
         return await bot.send("[获取兑换码失败] 没有找到有效的兑换码或均已过期")
@@ -87,39 +107,54 @@ async def get_sign_func(bot: Bot, ev: Event):
     await bot.send("\n\n".join(msgs))
 
 
+def parse_gachafeed_codes(content: str) -> list[dict]:
+    """从 gachafeed 页面内嵌的 JSON 中取出可用的鸣潮兑换码"""
+    for raw in gachafeed_json_pattern.findall(content):
+        try:
+            json_data = json.loads(raw)
+        except ValueError:
+            continue
+        if not isinstance(json_data, list):
+            continue
+
+        codes = [code for code in json_data if isinstance(code, dict) and code.get("game") == "wuwa"]
+        if not codes:
+            continue
+
+        result = []
+        for code in codes:
+            order = str(code.get("code") or "").strip()
+            if not order or order in invalid_code_list:
+                continue
+            if code.get("status") != "active":
+                continue
+            expire = parse_expire_time(str(code.get("expiresAt") or ""))
+            if expire is not None and datetime.now(expire.tzinfo) > expire:
+                continue
+            result.append(code)
+        return result
+
+    return []
+
+
 async def get_code_list():
-    """获取国服兑换码（带签名验证）"""
+    """获取 gachafeed 的鸣潮兑换码（https://gachafeed.moe/zh/wuwa/codes/）"""
     try:
-        timestamp = int(time.time())
-        sign_content = f"scookiet{timestamp}tool_id{tool_id}path{api_path}{sign_key}"
-        token = hashlib.md5(sign_content.encode(), usedforsecurity=False).hexdigest()
-        params = {
-            "child_id": "11",
-            "keyword": "",
-            "status": "1",  # 只查询有效的兑换码
-            "currentPage": "1",
-            "pageSize": "20",
-            "scookie": "",
-            "device": "",
-            "t": str(timestamp),
-        }
-        async with httpx.AsyncClient(timeout=None) as client:
-            res = await client.post(
-                url,
-                data=params,
-                headers={"X-Token": token},
-                timeout=10,
-            )
-            res.raise_for_status()
-            json_data = res.json()
-            logger.debug(f"[获取兑换码-国服] url:{url}, codeList:{json_data}")
-            if json_data.get("success"):
-                return json_data.get("list", [])
-            logger.warning(f"[获取兑换码-国服] 失败 error_code:{json_data.get('error_code')}, msg:{json_data.get('msg')}")
-            return []
+        async with httpx.AsyncClient(follow_redirects=True, timeout=15, headers=gachafeed_headers) as client:
+            res = await client.get(gachafeed_url)
+            if res.status_code != 200:
+                logger.error(f"[获取兑换码-gachafeed] 无效响应 {res.status_code}: {gachafeed_url}")
+                return []
+            content = res.text
     except Exception as e:
-        logger.exception("[获取兑换码-国服] 异常 ", e)
+        logger.exception(f"[获取兑换码-gachafeed] 请求失败: {e}")
         return []
+
+    code_list = parse_gachafeed_codes(content)
+    logger.debug(f"[获取兑换码-gachafeed] codeList:{code_list}")
+    if not code_list:
+        logger.warning("[获取兑换码-gachafeed] 未找到有效的鸣潮兑换码")
+    return code_list
 
 
 async def get_oversea_code_list():

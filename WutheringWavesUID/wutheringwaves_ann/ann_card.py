@@ -378,6 +378,28 @@ async def ann_detail_card(ann_id: int, is_check_time=False, ev: Event | None = N
     return imgs
 
 
+def clean_ann_card(ann_list: list) -> int:
+    """清理 ww公告 已无法读取的旧公告缓存, 返回删除数量"""
+    publish_times = [x.get("publishTime", 0) for x in ann_list]
+    publish_times = [t for t in publish_times if isinstance(t, (int, float)) and t > 0]
+    if not publish_times:
+        return 0
+
+    if not ANN_CARD_PATH.exists():
+        return 0
+
+    deadline = min(publish_times) / 1000  # 当前可读公告中最早的发布时间
+    del_count = 0
+    for file in ANN_CARD_PATH.iterdir():
+        try:
+            if file.is_file() and file.stat().st_mtime < deadline:
+                file.unlink(missing_ok=True)
+                del_count += 1
+        except Exception as e:
+            logger.debug(f"[鸣潮公告] 清理缓存失败 {file.name}: {e}")
+    return del_count
+
+
 def split_text(content: str):
     # 按规定宽度分组
     max_line_height, total_lines = 0, 0

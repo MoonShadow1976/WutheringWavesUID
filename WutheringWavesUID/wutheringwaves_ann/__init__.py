@@ -10,7 +10,7 @@ from gsuid_core.sv import SV
 
 from ..utils.waves_api import waves_api
 from ..wutheringwaves_config import WutheringWavesConfig
-from .ann_card import ann_detail_card, ann_list_card
+from .ann_card import ann_detail_card, ann_list_card, clean_ann_card
 
 sv_ann = SV("鸣潮公告")
 sv_ann_sub = SV("订阅鸣潮公告", pm=3)
@@ -167,5 +167,10 @@ async def check_waves_ann_state():
                 await asyncio.sleep(random.uniform(1, 3))
         except Exception as e:
             logger.exception(e)
+
+    # 仅有新公告时清理 ww公告 已无法读取的旧公告缓存
+    del_count = clean_ann_card(new_ann_list)
+    if del_count:
+        logger.info(f"[鸣潮公告] 已清理 {del_count} 个无法读取的旧公告缓存")
 
     logger.info("[鸣潮公告] 推送完毕")

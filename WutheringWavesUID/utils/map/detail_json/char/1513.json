@@ -727,26 +727,26 @@
             "name": "重击·抛竿技巧耐力消耗",
             "param": [
               [
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10"
+                "20",
+                "20",
+                "20",
+                "20",
+                "20",
+                "20",
+                "20",
+                "20",
+                "20",
+                "20",
+                "20",
+                "20",
+                "20",
+                "20",
+                "20",
+                "20",
+                "20",
+                "20",
+                "20",
+                "20"
               ]
             ]
           },
@@ -781,26 +781,26 @@
             "name": "普攻·抛竿技巧第三段治疗量",
             "param": [
               [
-                "110+0.54%",
-                "123+0.56%",
-                "137+0.58%",
-                "154+0.61%",
-                "173+0.66%",
-                "192+0.70%",
-                "195+0.78%",
-                "200+0.87%",
-                "203+0.97%",
-                "209+1.14%",
-                "226+1.23%",
-                "243+1.32%",
-                "260+1.42%",
-                "278+1.51%",
-                "295+1.61%",
-                "312+1.70%",
-                "329+1.79%",
-                "347+1.89%",
-                "364+1.98%",
-                "381+2.08%"
+                "55+0.27%",
+                "61+0.28%",
+                "68+0.29%",
+                "77+0.30%",
+                "86+0.33%",
+                "96+0.35%",
+                "97+0.39%",
+                "100+0.43%",
+                "101+0.48%",
+                "104+0.57%",
+                "113+0.61%",
+                "121+0.66%",
+                "130+0.71%",
+                "139+0.75%",
+                "147+0.80%",
+                "156+0.85%",
+                "164+0.89%",
+                "173+0.94%",
+                "182+0.99%",
+                "190+1.04%"
               ]
             ]
           }
@@ -992,6 +992,60 @@
             "name": "共鸣技能·抛竿技巧回复协奏能量",
             "param": [
               [
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10"
+              ]
+            ]
+          },
+          "3": {
+            "name": "共鸣技能·抛竿技巧治疗量",
+            "param": [
+              [
+                "605+2.98%",
+                "677+3.10%",
+                "756+3.22%",
+                "847+3.40%",
+                "956+3.64%",
+                "1059+3.88%",
+                "1077+4.33%",
+                "1101+4.83%",
+                "1119+5.37%",
+                "1149+6.27%",
+                "1244+6.79%",
+                "1339+7.30%",
+                "1434+7.82%",
+                "1529+8.34%",
+                "1624+8.86%",
+                "1718+9.37%",
+                "1813+9.89%",
+                "1908+10.41%",
+                "2003+10.93%",
+                "2098+11.44%"
+              ]
+            ]
+          },
+          "4": {
+            "name": "共鸣技能·抛竿技巧冷却时间",
+            "param": [
+              [
                 "16",
                 "16",
                 "16",
@@ -1012,60 +1066,6 @@
                 "16",
                 "16",
                 "16"
-              ]
-            ]
-          },
-          "3": {
-            "name": "共鸣技能·抛竿技巧治疗量",
-            "param": [
-              [
-                "739+3.65%",
-                "828+3.79%",
-                "924+3.94%",
-                "1035+4.16%",
-                "1169+4.45%",
-                "1294+4.74%",
-                "1317+5.29%",
-                "1346+5.91%",
-                "1368+6.57%",
-                "1405+7.67%",
-                "1521+8.30%",
-                "1637+8.93%",
-                "1753+9.56%",
-                "1869+10.20%",
-                "1985+10.83%",
-                "2101+11.46%",
-                "2217+12.10%",
-                "2333+12.73%",
-                "2449+13.36%",
-                "2565+13.99%"
-              ]
-            ]
-          },
-          "4": {
-            "name": "共鸣技能·抛竿技巧冷却时间",
-            "param": [
-              [
-                "20",
-                "20",
-                "20",
-                "20",
-                "20",
-                "20",
-                "20",
-                "20",
-                "20",
-                "20",
-                "20",
-                "20",
-                "20",
-                "20",
-                "20",
-                "20",
-                "20",
-                "20",
-                "20",
-                "20"
               ]
             ]
           }
@@ -1524,7 +1524,7 @@
     "5": {
       "skill": {
         "name": "小莫比的庇佑",
-        "desc": "露希尔拥有<color=Highlight>【小莫比的守望】</color>时，自身受到的伤害降低{0}，且自身的抗打断等级提高。",
+        "desc": "露希尔拥有<color=Highlight>【小莫比的守望】</color>时，自身受到的伤害降低{0}，且自身的抗打断能力提升。",
         "param": [
           "10%"
         ],
@@ -1555,7 +1555,7 @@
     "6": {
       "skill": {
         "name": "午时已至",
-        "desc": "露希尔英雄闪亮登场，造成<color=Light>衍射伤害</color>，并为自身回复生命上限{0}的生命值（不受治疗效果加成影响）。",
+        "desc": "露希尔英雄闪亮登场，造成<color=Light>衍射伤害</color>。施放时，进入<color=Highlight>抛竿技巧</color>形态，并为自身回复生命上限{0}的生命值（不受治疗效果加成影响）。",
         "param": [
           "30%"
         ],
@@ -1592,30 +1592,338 @@
             "name": "回复协奏能量",
             "param": [
               [
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10",
-                "10"
+                "12",
+                "12",
+                "12",
+                "12",
+                "12",
+                "12",
+                "12",
+                "12",
+                "12",
+                "12",
+                "12",
+                "12",
+                "12",
+                "12",
+                "12",
+                "12",
+                "12",
+                "12",
+                "12",
+                "12"
+              ]
+            ]
+          }
+        },
+        "consume": {
+          "1": [],
+          "2": [
+            {
+              "key": 43022021,
+              "value": 2
+            },
+            {
+              "key": 41100111,
+              "value": 2
+            },
+            {
+              "key": 2,
+              "value": 1500
+            }
+          ],
+          "3": [
+            {
+              "key": 43022021,
+              "value": 3
+            },
+            {
+              "key": 41100111,
+              "value": 3
+            },
+            {
+              "key": 2,
+              "value": 2000
+            }
+          ],
+          "4": [
+            {
+              "key": 43022022,
+              "value": 2
+            },
+            {
+              "key": 41100112,
+              "value": 2
+            },
+            {
+              "key": 2,
+              "value": 4500
+            }
+          ],
+          "5": [
+            {
+              "key": 43022022,
+              "value": 3
+            },
+            {
+              "key": 41100112,
+              "value": 3
+            },
+            {
+              "key": 2,
+              "value": 6000
+            }
+          ],
+          "6": [
+            {
+              "key": 43022023,
+              "value": 3
+            },
+            {
+              "key": 41100113,
+              "value": 2
+            },
+            {
+              "key": 2,
+              "value": 16000
+            }
+          ],
+          "7": [
+            {
+              "key": 43022023,
+              "value": 5
+            },
+            {
+              "key": 41400384,
+              "value": 1
+            },
+            {
+              "key": 41100113,
+              "value": 3
+            },
+            {
+              "key": 2,
+              "value": 30000
+            }
+          ],
+          "8": [
+            {
+              "key": 43022024,
+              "value": 2
+            },
+            {
+              "key": 41400384,
+              "value": 1
+            },
+            {
+              "key": 41100114,
+              "value": 2
+            },
+            {
+              "key": 2,
+              "value": 50000
+            }
+          ],
+          "9": [
+            {
+              "key": 43022024,
+              "value": 3
+            },
+            {
+              "key": 41400384,
+              "value": 1
+            },
+            {
+              "key": 41100114,
+              "value": 3
+            },
+            {
+              "key": 2,
+              "value": 70000
+            }
+          ],
+          "10": [
+            {
+              "key": 43022024,
+              "value": 6
+            },
+            {
+              "key": 41400384,
+              "value": 1
+            },
+            {
+              "key": 41100114,
+              "value": 4
+            },
+            {
+              "key": 2,
+              "value": 100000
+            }
+          ]
+        }
+      }
+    },
+    "7": {
+      "skill": {
+        "name": "暴雨将至",
+        "desc": "<color=Title>塑心·同调</color>\n附近队伍中的角色为目标附加<color=Highlight>【震谐·偏移】</color>或<color=Highlight>【恒谐·偏移】</color>时，露希尔为该角色附加<color=Highlight>塑心·同调</color>；若附加的是<color=Highlight>【恒谐·偏移】</color>，露希尔还会为附近队伍中所有角色附加<color=Highlight>塑心·同调</color>。\n<color=Highlight>塑心·同调</color>：持续30秒，当角色持有<color=Highlight>收杆准备</color>时，该角色的攻击提升：露希尔自身共鸣效率大于100%时，每超过{0}的共鸣效率计算为0.1%的攻击提升，上限{1}。\n\n<color=Title>塑心·追缉</color>\n附近队伍中的角色为目标附加<color=Highlight>【震谐·偏移】</color>或<color=Highlight>【恒谐·偏移】</color>时，露希尔为该角色附加<color=Highlight>塑心·追缉</color>。\n<color=Highlight>塑心·追缉</color>：持续30秒，当角色持有<color=Highlight>收杆准备</color>时，该角色的攻击提升：露希尔自身共鸣效率大于100%时，每超过{2}的共鸣效率计算为0.1%的攻击提升，上限{3}。\n\n<color=Title>抛竿技巧</color>\n露希尔初始处于<color=Highlight>抛竿技巧</color>形态。\n\n<color=Title>“暴雨季·赝拓”</color>\n<color=Highlight>【黑石塑能】</color>达到上限时，露希尔将展开<color=Highlight>“暴雨季·赝拓”</color>。露希尔透支黑石心脏的能量，制造小型仿制暴雨季，来为小莫比现身提供条件。\n自身的<color=Highlight>“暴雨季·赝拓”</color>生效期间：\n·露希尔可进入<color=Highlight>逐浪同行</color>形态，骑乘小莫比一同攻击目标。\n·<color=Highlight>共鸣技能·抛竿技巧</color>替换为<color=Highlight>普攻·逐浪同行</color>。\n·露希尔持续失去<color=Highlight>【黑石塑能】</color>。<color=Highlight>【黑石塑能】</color>归0时，结束<color=Highlight>“暴雨季·赝拓”</color>。\n\n<color=Title>逐浪同行</color>\n自身的<color=Highlight>“暴雨季·赝拓”</color>生效期间，露希尔处于<color=Highlight>抛竿技巧</color>形态时，可通过以下方式进入<color=Highlight>逐浪同行</color>形态：\n·短按<color=Highlight>跳跃</color>。\n·按下<color=Highlight>共鸣技能</color>，施放<color=Highlight>普攻·逐浪同行第1段</color>。\n<color=Highlight>逐浪同行</color>形态期间：\n·露希尔基础移动方式改变。\n·<color=Highlight>普攻·抛竿技巧</color>替换为<color=Highlight>普攻·逐浪同行</color>。\n以下情况会退出<color=Highlight>逐浪同行</color>形态：\n·<color=Highlight>“暴雨季·赝拓”</color>结束。\n·短按<color=Highlight>跳跃</color>，施放<color=Highlight>普攻·小莫比的震击</color>。\n·处于非战斗状态时切换至其他角色。\n·受击，触发特定场景交互或使用探索工具。\n\n<color=Title>普攻·逐浪同行</color>\n自身的<color=Highlight>“暴雨季·赝拓”</color>生效期间，可通过以下方式施放<color=Highlight>普攻·逐浪同行</color>：\n·露希尔处于<color=Highlight>抛竿技巧</color>形态期间，按下<color=Highlight>共鸣技能</color>。\n·露希尔处于<color=Highlight>逐浪同行</color>形态期间，按下<color=Highlight>普攻</color>或<color=Highlight>共鸣技能</color>。\n骑乘小莫比进行最多3段的连续攻击，造成<color=Light>衍射伤害</color>。可在空中施放。\n露希尔处于<color=Highlight>逐浪同行</color>形态期间，闪避后一定时间内按下<color=Highlight>普攻</color>或<color=Highlight>共鸣技能</color>，将会施放<color=Highlight>普攻·逐浪同行第2段</color>。\n施放<color=Highlight>普攻·逐浪同行第3段</color>后，露希尔退出<color=Highlight>逐浪同行</color>形态；此后一定时间内按下<color=Highlight>普攻</color>，将会再次进入<color=Highlight>逐浪同行</color>形态并施放<color=Highlight>普攻·逐浪同行第1段</color>。\n\n<color=Title>普攻·小莫比的震击</color>\n露希尔处于<color=Highlight>逐浪同行</color>形态期间，短按<color=Highlight>跳跃</color>施放。露希尔从小莫比上跳下，造成<color=Light>衍射伤害</color>。\n施放时，露希尔退出<color=Highlight>逐浪同行</color>形态。\n\n<color=Title>震谐响应·压弹入膛</color>\n露希尔对范围内处于<color=Highlight>【震谐·干涉】</color>状态的目标造成<color=Light>衍射伤害</color>，此次伤害视为<color=Highlight>震谐伤害</color>。\n\n<color=Title>恒谐响应·压弹入膛</color>\n露希尔对范围内处于<color=Highlight>【恒谐·干涉】</color>状态的目标造成<color=Light>衍射伤害</color>，此次伤害视为<color=Highlight>恒谐伤害</color>。\n\n<color=Title>小莫比的协助</color>\n露希尔施放<color=Highlight>延奏技能·路见不平</color>后，会在特定情况下周期性的召唤小莫比，对目标造成<color=Light>衍射伤害</color>，此次伤害视为<color=Highlight>延奏技能伤害</color>。\n\n<color=Title>【黑石塑能】获取规则</color>\n上限{4}点。\n自身的<color=Highlight>“暴雨季·赝拓”</color>未生效时：\n·施放<color=Highlight>普攻·抛竿技巧</color>和<color=Highlight>闪避反击·抛竿技巧</color>期间，回复<color=Highlight>【黑石塑能】</color>。\n·施放<color=Highlight>共鸣技能·抛竿技巧</color>期间，回复{5}点<color=Highlight>【黑石塑能】</color>。\n·施放<color=Highlight>变奏技能·午时已至</color>时，回复{6}点<color=Highlight>【黑石塑能】</color>。\n·露希尔是队伍中登场角色时，每秒失去{7}点<color=Highlight>【黑石塑能】</color>。施放<color=Highlight>普攻·抛竿技巧</color>、<color=Highlight>闪避反击·抛竿技巧</color>、<color=Highlight>共鸣技能·抛竿技巧</color>或<color=Highlight>变奏技能·午时已至</color>时，{8}秒内不再因该效果失去<color=Highlight>【黑石塑能】</color>。\n·露希尔不是队伍中登场角色时，每秒失去{9}点<color=Highlight>【黑石塑能】</color>。\n自身的<color=Highlight>“暴雨季·赝拓”</color>生效期间：\n·每秒失去{10}点<color=Highlight>【黑石塑能】</color>。\n·回复<color=Highlight>【塑心】</color>时，露希尔进入<color=Highlight>此心长明</color>状态，持续{11}秒，期间上一个效果失效。\n\n<color=Title>【塑心】获取规则</color>\n上限4点。\n露希尔<color=Highlight>普攻·逐浪同行第1、2段</color>攻击命中目标时，若<color=Highlight>【塑心】</color>点数小于4点，则回复1点<color=Highlight>【塑心】</color>，随后扣除自身生命上限{12}的生命值（最少保留1点生命值）。\n<color=Highlight>普攻·逐浪同行第3段</color>：\n·技能期间鱼群攻击首次命中目标时，若露希尔为队伍中登场角色，且<color=Highlight>【塑心】</color>点数小于4点，则回复1点<color=Highlight>【塑心】</color>。\n·技能期间导弹命中目标时，若<color=Highlight>【塑心】</color>点数小于4点，则回复1点<color=Highlight>【塑心】</color>，随后扣除自身生命上限{12}的生命值（最少保留1点生命值）。\n露希尔不是队伍中登场角色时，每3秒失去1点<color=Highlight>【塑心】</color>；露希尔是队伍中登场角色时，暂停计时，切换至其他角色时重置计时。\n\n<color=Title>【小莫比的守望】获取规则</color>\n<color=Highlight>【小莫比的守望】</color>的上限为露希尔生命上限的{13}。\n露希尔<color=Highlight>普攻·逐浪同行</color>命中目标，因<color=Highlight>【塑心】</color>点数小于4点而扣除生命值时，本次扣除的生命值将按{15}的比例转化为<color=Highlight>【小莫比的守望】</color>。\n<color=Highlight>【小莫比的守望】</color>可替露希尔承受伤害。露希尔同时拥有护盾和<color=Highlight>【小莫比的守望】</color>时，受到伤害时优先消耗护盾。\n每次<color=Highlight>【小莫比的守望】</color>替露希尔承受伤害，或小莫比通过<color=Highlight>小莫比的协助</color>消耗<color=Highlight>【小莫比的守望】</color>提供治疗时，露希尔会将消耗的<color=Highlight>【小莫比的守望】</color>按照10%的比例转换成对自身的治疗（不受治疗效果加成影响）。\n展开<color=Highlight>“暴雨季·赝拓”</color>时，露希尔会消耗所有的<color=Highlight>【小莫比的守望】</color>，并将消耗的<color=Highlight>【小莫比的守望】</color>按照50%的比例转换成对自身的治疗（不受治疗效果加成影响）。\n\n<color=Title>【回音庇护】获取规则</color>\n上限1层。\n展开<color=Highlight>“暴雨季·赝拓”</color>时，露希尔获得1层<color=Highlight>回音庇护</color>。\n受到敌方怪物攻击造成的伤害时，可消耗1层<color=Highlight>回音庇护</color>，使自身免疫打断且受到伤害降低{16}，持续{14}秒。该效果每秒可触发1次。",
+        "param": [
+          "0.8%",
+          "20%",
+          "0.8%",
+          "20%",
+          "100",
+          "50",
+          "50",
+          "5",
+          "4",
+          "5",
+          "10",
+          "3",
+          "15%",
+          "31.5%",
+          "1",
+          "70%",
+          "10%"
+        ],
+        "type": "共鸣回路",
+        "level": {
+          "1": {
+            "name": "普攻·逐浪同行第一段伤害",
+            "param": [
+              [
+                "0.41%*4+1.63%",
+                "0.44%*4+1.76%",
+                "0.48%*4+1.90%",
+                "0.52%*4+2.08%",
+                "0.56%*4+2.22%",
+                "0.60%*4+2.37%",
+                "0.65%*4+2.58%",
+                "0.70%*4+2.80%",
+                "0.76%*4+3.01%",
+                "0.81%*4+3.24%",
+                "0.88%*4+3.50%",
+                "0.95%*4+3.77%",
+                "1.01%*4+4.04%",
+                "1.08%*4+4.30%",
+                "1.15%*4+4.57%",
+                "1.21%*4+4.84%",
+                "1.28%*4+5.10%",
+                "1.35%*4+5.37%",
+                "1.41%*4+5.64%",
+                "1.48%*4+5.90%"
+              ]
+            ]
+          },
+          "2": {
+            "name": "普攻·逐浪同行第二段伤害",
+            "param": [
+              [
+                "0.86%*5",
+                "0.93%*5",
+                "1.00%*5",
+                "1.09%*5",
+                "1.16%*5",
+                "1.24%*5",
+                "1.36%*5",
+                "1.47%*5",
+                "1.58%*5",
+                "1.70%*5",
+                "1.84%*5",
+                "1.98%*5",
+                "2.12%*5",
+                "2.26%*5",
+                "2.40%*5",
+                "2.54%*5",
+                "2.67%*5",
+                "2.81%*5",
+                "2.95%*5",
+                "3.09%*5"
               ]
             ]
           },
           "3": {
+            "name": "普攻·逐浪同行第三段伤害",
+            "param": [
+              [
+                "0.77%*5+3.84%",
+                "0.83%*5+4.15%",
+                "0.90%*5+4.47%",
+                "0.99%*5+4.91%",
+                "1.05%*5+5.22%",
+                "1.12%*5+5.58%",
+                "1.22%*5+6.08%",
+                "1.32%*5+6.59%",
+                "1.42%*5+7.09%",
+                "1.53%*5+7.62%",
+                "1.65%*5+8.25%",
+                "1.78%*5+8.88%",
+                "1.91%*5+9.51%",
+                "2.03%*5+10.14%",
+                "2.16%*5+10.77%",
+                "2.28%*5+11.40%",
+                "2.41%*5+12.02%",
+                "2.53%*5+12.65%",
+                "2.66%*5+13.28%",
+                "2.79%*5+13.91%"
+              ]
+            ]
+          },
+          "4": {
+            "name": "普攻·小莫比的震击伤害",
+            "param": [
+              [
+                "7.00%*5",
+                "7.58%*5",
+                "8.15%*5",
+                "8.96%*5",
+                "9.53%*5",
+                "10.19%*5",
+                "11.11%*5",
+                "12.03%*5",
+                "12.95%*5",
+                "13.92%*5",
+                "15.07%*5",
+                "16.22%*5",
+                "17.37%*5",
+                "18.51%*5",
+                "19.66%*5",
+                "20.81%*5",
+                "21.96%*5",
+                "23.11%*5",
+                "24.25%*5",
+                "25.40%*5"
+              ]
+            ]
+          },
+          "5": {
+            "name": "小莫比的协助伤害",
+            "param": [
+              [
+                "10.00%",
+                "10.82%",
+                "11.64%",
+                "12.79%",
+                "13.61%",
+                "14.56%",
+                "15.87%",
+                "17.18%",
+                "18.49%",
+                "19.89%",
+                "21.53%",
+                "23.17%",
+                "24.81%",
+                "26.45%",
+                "28.09%",
+                "29.73%",
+                "31.37%",
+                "33.01%",
+                "34.65%",
+                "36.29%"
+              ]
+            ]
+          },
+          "6": {
             "name": "震谐响应·压弹入膛伤害",
             "param": [
               [
@@ -1642,7 +1950,7 @@
               ]
             ]
           },
-          "4": {
+          "7": {
             "name": "恒谐响应·压弹入膛伤害",
             "param": [
               [
@@ -1817,290 +2125,10 @@
         }
       }
     },
-    "7": {
-      "skill": {
-        "name": "暴雨将至",
-        "desc": "<color=Title>塑心·同调</color>\n附近队伍中的角色为目标附加<color=Highlight>【震谐·偏移】</color>或<color=Highlight>【恒谐·偏移】</color>时，露希尔为该角色附加<color=Highlight>塑心·同调</color>；若附加的是<color=Highlight>【恒谐·偏移】</color>，露希尔还会为附近队伍中所有角色附加<color=Highlight>塑心·同调</color>。<color=Highlight>塑心·同调</color>持续30秒。\n当角色同时持有<color=Highlight>塑心·同调</color>和<color=Highlight>收杆准备</color>时，该角色的攻击提升：露希尔自身共鸣效率大于100%时，每超过{0}的共鸣效率计算为0.1%的攻击提升，上限{1}。\n\n<color=Title>塑心·追缉</color>\n附近队伍中的角色为目标附加<color=Highlight>【震谐·偏移】</color>或<color=Highlight>【恒谐·偏移】</color>时，露希尔为该角色附加<color=Highlight>塑心·追缉</color>，持续30秒。\n当角色同时持有<color=Highlight>塑心·追缉</color>和<color=Highlight>收杆准备</color>时，该角色的攻击提升：露希尔自身共鸣效率大于100%时，每超过{2}的共鸣效率计算为0.1%的攻击提升，上限{3}。\n\n<color=Title>抛竿技巧</color>\n露希尔初始处于<color=Highlight>抛竿技巧</color>形态。\n\n<color=Title>逐浪同行</color>\n自身的<color=Highlight>“暴雨季·赝拓”</color>生效期间，露希尔处于<color=Highlight>抛竿技巧</color>形态时，可短按<color=Highlight>跳跃</color>或<color=Highlight>共鸣技能</color>进入<color=Highlight>逐浪同行</color>形态。\n<color=Highlight>逐浪同行</color>形态期间：\n·露希尔基础移动方式改变。\n·<color=Highlight>普攻·抛竿技巧</color>替换为<color=Highlight>普攻·逐浪同行</color>。\n·短按<color=Highlight>跳跃</color>、受击，触发特定场景交互、使用探索工具，或<color=Highlight>“暴雨季·赝拓”</color>结束时，退出<color=Highlight>逐浪同行</color>形态。\n\n<color=Title>普攻·逐浪同行</color>\n自身的<color=Highlight>“暴雨季·赝拓”</color>生效期间，可通过以下方式施放<color=Highlight>普攻·逐浪同行</color>：\n·露希尔处于<color=Highlight>抛竿技巧</color>形态期间，短按<color=Highlight>共鸣技能</color>。\n·露希尔处于<color=Highlight>逐浪同行</color>形态期间，按下<color=Highlight>普攻</color>或<color=Highlight>共鸣技能</color>。\n骑乘小莫比进行最多3段的连续攻击，造成<color=Light>衍射伤害</color>。\n\n<color=Title>“暴雨季·赝拓”</color>\n<color=Highlight>【黑石塑能】</color>达到上限时，露希尔将展开<color=Highlight>“暴雨季·赝拓”</color>。露希尔透支黑石心脏的能量，制造小型仿制暴雨季，来为小莫比现身提供条件。\n自身的<color=Highlight>“暴雨季·赝拓”</color>生效期间：\n·露希尔可进入<color=Highlight>逐浪同行</color>形态，骑乘小莫比一同攻击目标。\n·<color=Highlight>共鸣技能·抛竿技巧</color>替换为<color=Highlight>普攻·逐浪同行</color>。\n·露希尔持续失去<color=Highlight>【黑石塑能】</color>。<color=Highlight>【黑石塑能】</color>归0时，结束<color=Highlight>“暴雨季·赝拓”</color>。\n\n<color=Title>震谐响应·压弹入膛</color>\n露希尔对范围内处于<color=Highlight>【震谐·干涉】</color>状态的目标造成<color=Light>衍射伤害</color>，此次伤害视为<color=Highlight>震谐伤害</color>。\n\n<color=Title>恒谐响应·压弹入膛</color>\n露希尔对范围内处于<color=Highlight>【恒谐·干涉】</color>状态的目标造成<color=Light>衍射伤害</color>，此次伤害视为<color=Highlight>恒谐伤害</color>。\n\n<color=Title>小莫比的协助</color>\n露希尔施放延奏技能后，会在特定情况下周期性的召唤小莫比，对目标造成<color=Light>衍射伤害</color>，此次伤害视为<color=Highlight>退场技伤害</color>。\n\n<color=Title>【黑石塑能】获取规则</color>\n上限{4}点。\n自身的<color=Highlight>“暴雨季·赝拓”</color>未生效时：\n·施放<color=Highlight>普攻·抛竿技巧</color>和<color=Highlight>闪避反击·抛竿技巧</color>期间，回复<color=Highlight>【黑石塑能】</color>。\n·施放<color=Highlight>共鸣技能·抛竿技巧</color>期间，回复{5}点<color=Highlight>【黑石塑能】</color>。\n·施放<color=Highlight>变奏技能</color>时，回复{6}点<color=Highlight>【黑石塑能】</color>。\n·露希尔是队伍中登场角色时，每秒失去{7}点<color=Highlight>【黑石塑能】</color>。施放<color=Highlight>普攻·抛竿技巧</color>、<color=Highlight>闪避反击·抛竿技巧</color>、<color=Highlight>共鸣技能·抛竿技巧</color>或<color=Highlight>变奏技能</color>后，{8}秒内不再因该效果失去<color=Highlight>【黑石塑能】</color>。\n·露希尔不是队伍中登场角色时，每秒失去{9}点<color=Highlight>【黑石塑能】</color>。\n自身的<color=Highlight>“暴雨季·赝拓”</color>生效期间：\n·每秒失去{10}点<color=Highlight>【黑石塑能】</color>。\n·回复<color=Highlight>【塑心】</color>时，露希尔进入<color=Highlight>此心长明</color>状态，持续{11}秒，期间上一个效果失效。\n\n<color=Title>【塑心】获取规则</color>\n上限4点。\n露希尔<color=Highlight>普攻·逐浪同行第1、2段</color>攻击命中目标时，若<color=Highlight>【塑心】</color>点数小于4点，则回复1点<color=Highlight>【塑心】</color>，随后扣除自身生命上限{12}的生命值（最少保留1点生命值）。\n<color=Highlight>普攻·逐浪同行第3段</color>：\n·中段攻击命中目标时，若露希尔为队伍中登场角色，且<color=Highlight>【塑心】</color>点数小于4点，则回复1点<color=Highlight>【塑心】</color>。\n·尾段攻击命中目标时，若<color=Highlight>【塑心】</color>点数小于4点，则回复1点<color=Highlight>【塑心】</color>，随后扣除自身生命上限{12}的生命值（最少保留1点生命值）。\n露希尔不是队伍中登场角色时，每3秒失去1点<color=Highlight>【塑心】</color>；露希尔登场时，重置计时。\n\n<color=Title>【小莫比的守望】获取规则</color>\n<color=Highlight>【小莫比的守望】</color>的上限为露希尔生命上限的{13}。\n露希尔<color=Highlight>普攻·逐浪同行</color>命中目标，因<color=Highlight>【塑心】</color>点数小于4点而扣除生命值时，本次扣除的生命值将按{15}的比例转化为<color=Highlight>【小莫比的守望】</color>。\n<color=Highlight>【小莫比的守望】</color>可替露希尔承受伤害。露希尔同时拥有护盾和<color=Highlight>【小莫比的守望】</color>时，受到伤害时优先消耗护盾。\n每次<color=Highlight>【小莫比的守望】</color>替露希尔承受伤害，或小莫比通过<color=Highlight>小莫比的协助</color>消耗<color=Highlight>【小莫比的守望】</color>提供治疗时，露希尔会将消耗的<color=Highlight>【小莫比的守望】</color>按照10%的比例转换成对自身的治疗（不受治疗效果加成影响）。\n展开<color=Highlight>“暴雨季·赝拓”</color>时，露希尔会消耗所有的<color=Highlight>【小莫比的守望】</color>，并将消耗的<color=Highlight>【小莫比的守望】</color>按照80%的比例转换成对自身的治疗（不受治疗效果加成影响）。\n\n<color=Title>【回音庇护】获取规则</color>\n上限3层。\n展开<color=Highlight>“暴雨季·赝拓”</color>时，露希尔获得1层<color=Highlight>回音庇护</color>。\n受到敌方怪物攻击造成的伤害时，可消耗1层<color=Highlight>回音庇护</color>，使自身免疫打断，持续{14}秒。切换至其他角色时，下一个角色继承剩余的<color=Highlight>回音庇护</color>层数；受到敌方怪物攻击造成的伤害时，也可消耗层数获得免疫打断效果。",
-        "param": [
-          "0.8%",
-          "20%",
-          "0.8%",
-          "20%",
-          "100",
-          "50",
-          "50",
-          "5",
-          "4",
-          "5",
-          "10",
-          "3",
-          "15%",
-          "36%",
-          "1",
-          "80%"
-        ],
-        "type": "共鸣回路",
-        "level": {
-          "1": {
-            "name": "普攻·逐浪同行第一段伤害",
-            "param": [
-              [
-                "0.41%*4+1.63%",
-                "0.44%*4+1.76%",
-                "0.48%*4+1.90%",
-                "0.52%*4+2.08%",
-                "0.56%*4+2.22%",
-                "0.60%*4+2.37%",
-                "0.65%*4+2.58%",
-                "0.70%*4+2.80%",
-                "0.76%*4+3.01%",
-                "0.81%*4+3.24%",
-                "0.88%*4+3.50%",
-                "0.95%*4+3.77%",
-                "1.01%*4+4.04%",
-                "1.08%*4+4.30%",
-                "1.15%*4+4.57%",
-                "1.21%*4+4.84%",
-                "1.28%*4+5.10%",
-                "1.35%*4+5.37%",
-                "1.41%*4+5.64%",
-                "1.48%*4+5.90%"
-              ]
-            ]
-          },
-          "2": {
-            "name": "普攻·逐浪同行第二段伤害",
-            "param": [
-              [
-                "0.86%*5",
-                "0.93%*5",
-                "1.00%*5",
-                "1.09%*5",
-                "1.16%*5",
-                "1.24%*5",
-                "1.36%*5",
-                "1.47%*5",
-                "1.58%*5",
-                "1.70%*5",
-                "1.84%*5",
-                "1.98%*5",
-                "2.12%*5",
-                "2.26%*5",
-                "2.40%*5",
-                "2.54%*5",
-                "2.67%*5",
-                "2.81%*5",
-                "2.95%*5",
-                "3.09%*5"
-              ]
-            ]
-          },
-          "3": {
-            "name": "普攻·逐浪同行第三段伤害",
-            "param": [
-              [
-                "0.77%*5+3.84%",
-                "0.83%*5+4.15%",
-                "0.90%*5+4.47%",
-                "0.99%*5+4.91%",
-                "1.05%*5+5.22%",
-                "1.12%*5+5.58%",
-                "1.22%*5+6.08%",
-                "1.32%*5+6.59%",
-                "1.42%*5+7.09%",
-                "1.53%*5+7.62%",
-                "1.65%*5+8.25%",
-                "1.78%*5+8.88%",
-                "1.91%*5+9.51%",
-                "2.03%*5+10.14%",
-                "2.16%*5+10.77%",
-                "2.28%*5+11.40%",
-                "2.41%*5+12.02%",
-                "2.53%*5+12.65%",
-                "2.66%*5+13.28%",
-                "2.79%*5+13.91%"
-              ]
-            ]
-          },
-          "4": {
-            "name": "小莫比连携伤害",
-            "param": [
-              [
-                "10.00%",
-                "10.82%",
-                "11.64%",
-                "12.79%",
-                "13.61%",
-                "14.56%",
-                "15.87%",
-                "17.18%",
-                "18.49%",
-                "19.89%",
-                "21.53%",
-                "23.17%",
-                "24.81%",
-                "26.45%",
-                "28.09%",
-                "29.73%",
-                "31.37%",
-                "33.01%",
-                "34.65%",
-                "36.29%"
-              ]
-            ]
-          }
-        },
-        "consume": {
-          "1": [],
-          "2": [
-            {
-              "key": 43022021,
-              "value": 2
-            },
-            {
-              "key": 41100111,
-              "value": 2
-            },
-            {
-              "key": 2,
-              "value": 1500
-            }
-          ],
-          "3": [
-            {
-              "key": 43022021,
-              "value": 3
-            },
-            {
-              "key": 41100111,
-              "value": 3
-            },
-            {
-              "key": 2,
-              "value": 2000
-            }
-          ],
-          "4": [
-            {
-              "key": 43022022,
-              "value": 2
-            },
-            {
-              "key": 41100112,
-              "value": 2
-            },
-            {
-              "key": 2,
-              "value": 4500
-            }
-          ],
-          "5": [
-            {
-              "key": 43022022,
-              "value": 3
-            },
-            {
-              "key": 41100112,
-              "value": 3
-            },
-            {
-              "key": 2,
-              "value": 6000
-            }
-          ],
-          "6": [
-            {
-              "key": 43022023,
-              "value": 3
-            },
-            {
-              "key": 41100113,
-              "value": 2
-            },
-            {
-              "key": 2,
-              "value": 16000
-            }
-          ],
-          "7": [
-            {
-              "key": 43022023,
-              "value": 5
-            },
-            {
-              "key": 41400384,
-              "value": 1
-            },
-            {
-              "key": 41100113,
-              "value": 3
-            },
-            {
-              "key": 2,
-              "value": 30000
-            }
-          ],
-          "8": [
-            {
-              "key": 43022024,
-              "value": 2
-            },
-            {
-              "key": 41400384,
-              "value": 1
-            },
-            {
-              "key": 41100114,
-              "value": 2
-            },
-            {
-              "key": 2,
-              "value": 50000
-            }
-          ],
-          "9": [
-            {
-              "key": 43022024,
-              "value": 3
-            },
-            {
-              "key": 41400384,
-              "value": 1
-            },
-            {
-              "key": 41100114,
-              "value": 3
-            },
-            {
-              "key": 2,
-              "value": 70000
-            }
-          ],
-          "10": [
-            {
-              "key": 43022024,
-              "value": 6
-            },
-            {
-              "key": 41400384,
-              "value": 1
-            },
-            {
-              "key": 41100114,
-              "value": 4
-            },
-            {
-              "key": 2,
-              "value": 100000
-            }
-          ]
-        }
-      }
-    },
     "8": {
       "skill": {
         "name": "路见不平",
-        "desc": "施放延奏技能时，队伍中的所有角色造成的全伤害加深{0}，持续{1}秒。露希尔为队伍中除露希尔以外的角色附加1层<color=Highlight>回音庇护</color>。\n\n露希尔获得以下效果；露希尔施放<color=Highlight>延奏技能</color>时，刷新该效果的持续时间和<color=Highlight>小莫比的协助</color>最大触发次数：\n·队伍中除露希尔以外的在场角色造成伤害时，会触发<color=Highlight>小莫比的协助</color>，露希尔召唤小莫比对目标进行攻击，造成<color=Light>衍射伤害</color>，并消耗17%最大值的<color=Highlight>【小莫比的守望】</color>，为队伍中除露希尔以外的登场角色回复等量生命值（不受治疗效果加成影响）。\n·队伍中除露希尔以外的在场角色造成伤害后的10秒内，每隔4秒，若露希尔不是登场角色，可触发一次<color=Highlight>小莫比的协助</color>。<color=Highlight>小莫比的协助</color>造成的伤害不会触发该效果。\n·<color=Highlight>小莫比的协助</color>每4秒最多触发1次，共可触发8次。\n·效果持续30秒，或持续至<color=Highlight>小莫比的协助</color>达到最大触发次数。",
+        "desc": "队伍中的角色全伤害加深{0}，持续{1}秒。露希尔为队伍中除露希尔以外的角色附加1层<color=Highlight>回音庇护</color>。\n\n施放时，重置并获得以下效果：\n·队伍中除露希尔以外的在场角色造成伤害时，会触发<color=Highlight>小莫比的协助</color>，露希尔召唤小莫比对目标进行攻击，造成<color=Light>衍射伤害</color>，并消耗17%上限的<color=Highlight>【小莫比的守望】</color>，为队伍中除露希尔以外的登场角色回复等量生命值（不受治疗效果加成影响）。\n·队伍中除露希尔以外的在场角色造成伤害后的10秒内，每隔4秒，若露希尔不是登场角色，可触发一次<color=Highlight>小莫比的协助</color>。<color=Highlight>小莫比的协助</color>造成的伤害不会触发该效果。\n·<color=Highlight>小莫比的协助</color>共可触发8次。\n·效果持续30秒，或持续至<color=Highlight>小莫比的协助</color>达到最大触发次数。",
         "param": [
           "25%",
           "30"
@@ -2331,7 +2359,7 @@
     "17": {
       "skill": {
         "name": "压弹入膛",
-        "desc": "露希尔拥有响应<color=Highlight>【震谐·干涉】</color>和<color=Highlight>【恒谐·干涉】</color>的能力。\n\n响应<color=Highlight>【震谐·干涉】</color>：队伍中的角色对目标造成<color=Highlight>【谐度破坏】</color>伤害并使其进入<color=Highlight>【震谐·干涉】</color>状态时，露希尔将施放<color=Highlight>震谐响应·压弹入膛</color>，同一目标每{0}秒仅可受到1次该伤害。\n\n响应<color=Highlight>【恒谐·干涉】</color>：队伍中拥有响应<color=Highlight>【恒谐·干涉】</color>能力的角色对处于<color=Highlight>【恒谐·干涉】</color>状态下的目标造成伤害时，露希尔将施放<color=Highlight>恒谐响应·压弹入膛</color>，并移除1层<color=Highlight>【恒谐·干涉】</color>，同一目标每1秒仅可受到1次该伤害。响应<color=Highlight>【恒谐·干涉】</color>时造成的伤害无法响应<color=Highlight>【恒谐·干涉】</color>。\n\n此外，目标<color=Highlight>【偏谐值】</color>满时，露希尔可对其施放<color=Highlight>【谐度破坏】</color>。",
+        "desc": "露希尔拥有响应<color=Highlight>【震谐·干涉】</color>和<color=Highlight>【恒谐·干涉】</color>的能力。\n\n响应<color=Highlight>【震谐·干涉】</color>：队伍中的角色对目标造成<color=Highlight>【谐度破坏】</color>伤害并使其进入<color=Highlight>【震谐·干涉】</color>状态时，露希尔将施放<color=Highlight>震谐响应·压弹入膛</color>，同一目标每{0}秒仅可受到1次该伤害。\n\n响应<color=Highlight>【恒谐·干涉】</color>：拥有响应<color=Highlight>【恒谐·干涉】</color>能力的角色对处于<color=Highlight>【恒谐·干涉】</color>状态下的目标造成伤害时，移除1层<color=Highlight>【恒谐·干涉】</color>，同一目标每1秒最多触发1次；\n附近队伍中的角色通过此方式移除<color=Highlight>【恒谐·干涉】</color>时，露希尔自身将施放<color=Highlight>恒谐响应·压弹入膛</color>，造成<color=Highlight>【恒谐伤害】</color>，响应<color=Highlight>【恒谐·干涉】</color>时造成的伤害无法移除<color=Highlight>【恒谐·干涉】</color>。\n\n此外，目标<color=Highlight>【偏谐值】</color>满时，露希尔可对其施放<color=Highlight>【谐度破坏】</color>。施放时，露希尔进入<color=Highlight>抛竿技巧</color>形态。",
         "param": [
           "8"
         ],
@@ -2346,32 +2374,34 @@
   "chains": {
     "1": {
       "name": "速射决斗",
-      "desc": "露希尔每次脱离战斗状态或恢复意识后，处于非战斗状态达到4秒时，使自身下一次的<color=Highlight>拔枪·完美</color>获得以下效果：最后一击命中目标时，额外造成{0}偏谐系数的<color=Light>衍射伤害</color>，此次伤害视为恒谐伤害。\n每次回复<color=Highlight>【塑心】</color>时，露希尔获得1层<color=Highlight>回音庇护</color>。\n露希尔施放共鸣解放时，为附近队伍中所有角色附加<color=Highlight>塑心·同调</color>和<color=Highlight>塑心·追缉</color>。",
+      "desc": "露希尔施放<color=Highlight>共鸣解放·钓个大的</color>时，为附近队伍中所有角色附加<color=Highlight>塑心·同调</color>和<color=Highlight>塑心·追缉</color>。\n露希尔每次脱离战斗状态或恢复意识后，处于非战斗状态达到4秒时，使自身下一次的<color=Highlight>拔枪·完美</color>获得以下效果：最后一击命中目标时，额外附加一段{0}偏谐系数的<color=Light>衍射伤害</color>，此次伤害视为震谐伤害，且不受目标的<color=Highlight>【偏谐值】</color>影响。\n每次通过<color=Highlight>普攻·逐浪同行</color>命中目标回复<color=Highlight>【塑心】</color>时，露希尔获得1层<color=Highlight>回音庇护</color>。",
       "param": [
-        "720%"
+        "1450%"
       ]
     },
     "2": {
       "name": "我心我念",
-      "desc": "每次附近队伍中的角色为目标附加<color=Highlight>【恒谐·偏移】</color>或<color=Highlight>【震谐·偏移】</color>时，露希尔为该角色附加<color=Highlight>塑心·奇袭</color>。施放<color=Highlight>变奏技能</color>或<color=Highlight>共鸣解放</color>时，自身获得<color=Highlight>塑心·奇袭</color>。\n<color=Highlight>塑心·奇袭</color>持续30秒。角色同时拥有<color=Highlight>收杆准备</color>和<color=Highlight>塑心·奇袭</color>时，自身的暴击伤害提升：露希尔自身共鸣效率大于100%时，每超过1%的共鸣效率使造成伤害的暴击伤害提升{0}，上限{1}，且<color=Highlight>偏谐值累积效率</color>提升{2}。",
+      "desc": "每次附近队伍中的角色为目标附加<color=Highlight>【恒谐·偏移】</color>或<color=Highlight>【震谐·偏移】</color>时，露希尔为该角色附加<color=Highlight>塑心·奇袭</color>。施放<color=Highlight>变奏技能·午时已至</color>或<color=Highlight>共鸣解放·钓个大的</color>时，自身获得<color=Highlight>塑心·奇袭</color>。\n<color=Highlight>塑心·奇袭</color>持续30秒。角色同时拥有<color=Highlight>收杆准备</color>和<color=Highlight>塑心·奇袭</color>时，自身的<color=Highlight>偏谐值累积效率</color>提升{0}，暴击伤害提升：露希尔自身共鸣效率大于100%时，每超过1%的共鸣效率使造成伤害的暴击伤害提升{1}，上限{2}。",
       "param": [
+        "20%",
         "0.25%",
-        "40%",
-        "20%"
+        "40%"
       ]
     },
     "3": {
       "name": "暴雨尽头的守望",
-      "desc": "露希尔每次脱离战斗状态或恢复意识后，处于非战斗状态达到4秒时，使自身下一次施放共鸣解放时获得以下效果：\n·回复自身{0}点协奏能量。\n·将<color=Highlight>【小莫比的守望】</color>回复至上限。\n·在共鸣解放消耗<color=Highlight>【塑心】</color>前，将<color=Highlight>【塑心】</color>回复至上限，并记录本次回复的点数。若本次回复的点数大于0，则回复完成后立即扣除1次自身生命上限15%的生命值（最少保留1点生命值），此后每隔0.5秒扣除1次，总扣除次数等于本次回复的点数。",
+      "desc": "露希尔每次脱离战斗状态或恢复意识后，处于非战斗状态达到4秒时，使自身下一次施放<color=Highlight>共鸣解放·钓个大的</color>时获得以下效果：\n·回复自身{0}点协奏能量。\n·将<color=Highlight>【小莫比的守望】</color>回复至上限。\n·在<color=Highlight>共鸣解放·钓个大的</color>消耗<color=Highlight>【塑心】</color>前，将<color=Highlight>【塑心】</color>回复至上限，并记录本次回复的点数。若本次回复的点数大于0，则回复完成后立即扣除1次自身生命上限15%的生命值（最少保留1点生命值），此后每隔0.5秒扣除1次，总扣除次数等于本次回复的点数。",
       "param": [
         "55"
       ]
     },
     "4": {
       "name": "比落日更远",
-      "desc": "<color=Highlight>共鸣技能·抛竿技巧</color>为附近队伍中所有角色回复生命值时，该效果的治疗量提升{0}。",
+      "desc": "<color=Highlight>共鸣技能·抛竿技巧</color>为附近队伍中所有角色回复生命值时，该效果的治疗量提升{0}。\n\n共鸣链<color=Highlight>速射决斗</color>额外附加的震谐伤害的伤害倍率提升{1}。\n露希尔解锁<color=Highlight>快蓄</color>效果：施放<color=Highlight>重击·抛竿技巧</color>时，若拥有<color=Highlight>快蓄</color>，则该次蓄力至<color=Highlight>拔枪·完美</color>的时间大幅缩短，且蓄力完成后必定触发<color=Highlight>拔枪·完美</color>，触发时消耗<color=Highlight>快蓄</color>，使该次<color=Highlight>拔枪·完美</color>最后一击命中目标时也触发共鸣链<color=Highlight>速射决斗</color>的震谐伤害。\n\n<color=Title>快蓄获取规则</color>\n上限1层。\n共鸣链<color=Highlight>速射决斗</color>额外附加的震谐伤害击杀目标时，若露希尔拥有<color=Highlight>快蓄</color>的可获取次数，则消耗1次<color=Highlight>快蓄</color>的可获取次数，获得<color=Highlight>快蓄</color>，每1秒可触发1次。\n露希尔每次脱离战斗状态或恢复意识后，处于非战斗状态达到4秒时，获得{2}次<color=Highlight>快蓄</color>的可获取次数，上限{2}次，并失去<color=Highlight>快蓄</color>。",
       "param": [
-        "30%"
+        "50%",
+        "30%",
+        "2"
       ]
     },
     "5": {
@@ -2387,7 +2417,7 @@
     },
     "6": {
       "name": "我所坚信的",
-      "desc": "<color=Highlight>共鸣解放</color>的伤害倍率提升{0}。\n露希尔自身共鸣效率大于{1}时，每超过1%的共鸣效率使<color=Highlight>共鸣解放</color>造成伤害的暴击伤害提升{2}，上限{3}。\n露希尔每次脱离战斗状态或恢复意识后，处于非战斗状态达到4秒时，每0.2秒回复共鸣能量上限10%的共鸣能量。进入战斗状态时，失去该效果。",
+      "desc": "<color=Highlight>共鸣解放·钓个大的</color>的伤害倍率提升{0}。\n露希尔自身共鸣效率大于{1}时，每超过1%的共鸣效率使<color=Highlight>共鸣解放·钓个大的</color>造成伤害的暴击伤害提升{2}，上限{3}。\n露希尔每次脱离战斗状态或恢复意识后，处于非战斗状态达到4秒时，每0.2秒回复共鸣能量上限10%的共鸣能量。进入战斗状态时，失去该效果。",
       "param": [
         "40%",
         "100%",

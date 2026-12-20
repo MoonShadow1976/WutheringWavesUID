@@ -503,7 +503,7 @@
     "1": {
       "skill": {
         "name": "绯宴",
-        "desc": "<color=Title>普攻·荆玫序曲</color>\n<color=Highlight>瑰染银棘</color>形态期间，连续短按或按住<color=Highlight>普攻</color>，使用荆玫进行最多3段的连续攻击，造成<color=Fire>热熔伤害</color>。施放<color=Highlight>普攻·荆玫序曲第3段</color>后：\n·进入<color=Highlight>欲蕾</color>状态。\n·<color=Highlight>普攻·荆玫序曲第3段</color>技能期间，将会持续攻击目标。\n\n<color=Title>普攻·荆玫序曲·怒放</color>\n处于<color=Highlight>欲蕾</color>状态时，地面按下<color=Highlight>普攻</color>施放<color=Highlight>普攻·荆玫序曲·怒放</color>，造成<color=Fire>热熔伤害</color>，施放时退出<color=Highlight>欲蕾</color>状态。\n\n<color=Title>普攻·黯月轮舞</color>\n<color=Highlight>赤月魅影</color>形态期间，<color=Highlight>普攻·荆玫序曲</color>替换为<color=Highlight>普攻·黯月轮舞</color>，连续短按或按住普攻，使用黯月进行最多4段的连续攻击，造成<color=Fire>热熔伤害</color>。\n<color=Highlight>普攻·黯月轮舞第2段</color>后恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·开幕</color>,之后按下<color=Highlight>普攻</color>可施放<color=Highlight>普攻·黯月轮舞第3段</color>，造成<color=Fire>热熔伤害</color>。\n<color=Highlight>普攻·黯月轮舞第3段</color>后恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·终幕</color>，造成<color=Fire>热熔伤害</color>。\n\n<color=Title>空中攻击·瑰染银棘</color>\n<color=Highlight>瑰染银棘</color>形态期间，消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。\n\n<color=Title>闪避反击·瑰染银棘</color>\n<color=Highlight>瑰染银棘</color>形态期间，成功闪避后一定时间内按下<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后在一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·荆玫序曲第3段</color>。\n\n<color=Title>空中攻击·赤月魅影</color>\n<color=Highlight>赤月魅影</color>形态期间，消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。\n\n<color=Title>闪避反击·赤月魅影</color>\n<color=Highlight>赤月魅影</color>形态期间，成功闪避后一定时间内按下<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后：\n·按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·黯月轮舞第3段</color>；\n·若在恰当时机按下<color=Highlight>普攻</color>,将施放<color=Highlight>普攻·黯月轮舞·开幕</color>。",
+        "desc": "<color=Title>普攻·荆玫序曲</color>\n<color=Highlight>瑰染银棘</color>形态期间，连续短按或按住<color=Highlight>普攻</color>，使用荆玫进行最多3段的连续攻击，造成<color=Fire>热熔伤害</color>。施放<color=Highlight>普攻·荆玫序曲第3段</color>后：\n·进入<color=Highlight>欲蕾</color>状态。\n·<color=Highlight>普攻·荆玫序曲第3段</color>技能期间，将会持续攻击目标。\n\n<color=Title>普攻·荆玫序曲·怒放</color>\n处于<color=Highlight>欲蕾</color>状态时，地面按下<color=Highlight>普攻</color>施放<color=Highlight>普攻·荆玫序曲·怒放</color>，造成<color=Fire>热熔伤害</color>，施放时退出<color=Highlight>欲蕾</color>状态。\n\n<color=Title>普攻·黯月轮舞</color>\n<color=Highlight>赤月魅影</color>形态期间，<color=Highlight>普攻·荆玫序曲</color>替换为<color=Highlight>普攻·黯月轮舞</color>，连续短按或按住<color=Highlight>普攻</color>，使用黯月进行最多4段的连续攻击，造成<color=Fire>热熔伤害</color>。\n<color=Highlight>普攻·黯月轮舞第2段</color>后恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·开幕</color>，之后按下<color=Highlight>普攻</color>可施放<color=Highlight>普攻·黯月轮舞第3段</color>，造成<color=Fire>热熔伤害</color>。\n<color=Highlight>普攻·黯月轮舞第3段</color>后恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·终幕</color>，造成<color=Fire>热熔伤害</color>，施放该技能时，一定时间内安娜免疫伤害和受击。\n\n<color=Title>空中攻击·瑰染银棘</color>\n<color=Highlight>瑰染银棘</color>形态期间，消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。\n\n<color=Title>闪避反击·瑰染银棘</color>\n<color=Highlight>瑰染银棘</color>形态期间，成功闪避后一定时间内按下<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后在一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·荆玫序曲第3段</color>。\n\n<color=Title>空中攻击·赤月魅影</color>\n<color=Highlight>赤月魅影</color>形态期间，消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。\n\n<color=Title>闪避反击·赤月魅影</color>\n<color=Highlight>赤月魅影</color>形态期间，成功闪避后一定时间内按下<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后：\n·按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·黯月轮舞第3段</color>；\n·若在恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·开幕</color>。",
         "param": [],
         "type": "常态攻击",
         "level": {
@@ -1090,7 +1090,7 @@
     "2": {
       "skill": {
         "name": "妄欲如玫",
-        "desc": "<color=Highlight>瑰染银棘</color>形态期间，使用荆玫攻击范围内的目标，造成<color=Fire>热熔伤害</color>，施放该技能时，进入<color=Highlight>欲蕾</color>状态，按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·荆玫序曲·怒放</color>。\n\n<color=Title>共鸣技能·妄欲·荆牢</color>\n<color=Highlight>赤月魅影</color>形态期间，<color=Highlight>共鸣技能·妄欲如玫</color>替换为<color=Highlight>共鸣技能·妄欲·荆牢</color>：\n使用黯月攻击范围内的目标，造成<color=Fire>热熔伤害</color>，施放该技能后一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·黯月轮舞第2段</color>。",
+        "desc": "<color=Highlight>瑰染银棘</color>形态期间，使用荆玫攻击范围内的目标，造成<color=Fire>热熔伤害</color>，停滞范围内的目标，施放该技能时，进入<color=Highlight>欲蕾</color>状态，按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·荆玫序曲·怒放</color>。\n\n<color=Title>共鸣技能·妄欲·荆牢</color>\n<color=Highlight>赤月魅影</color>形态期间，<color=Highlight>共鸣技能·妄欲如玫</color>替换为<color=Highlight>共鸣技能·妄欲·荆牢</color>：\n使用黯月攻击范围内的目标，造成<color=Fire>热熔伤害</color>，停滞并牵引范围内的目标，施放该技能后一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·黯月轮舞第2段</color>。",
         "param": [],
         "type": "共鸣技能",
         "level": {
@@ -1616,7 +1616,7 @@
     "4": {
       "skill": {
         "name": "生花",
-        "desc": "施放<color=Highlight>共鸣解放·吻以月色</color>时:\n·若处于<color=Highlight>瑰染银棘</color>形态下，{0}秒内首次进入<color=Highlight>赤月魅影</color>形态时，谐度破坏增幅提升{1}点，持续{2}秒。普攻伤害加成提升{3}%，持续{4}秒，切换至其他角色时，该效果提前结束。\n·若处于<color=Highlight>赤月魅影</color>形态下，谐度破坏增幅提升{5}点，持续{6}秒。普攻伤害加成提升{7}%，持续{8}秒，切换至其他角色时，该效果提前结束。",
+        "desc": "施放<color=Highlight>共鸣解放·吻以月色</color>时：\n·若处于<color=Highlight>瑰染银棘</color>形态期间，{0}秒内首次进入<color=Highlight>赤月魅影</color>形态时，谐度破坏增幅提升{1}点，持续{2}秒。普攻伤害加成提升{3}%，持续{4}秒，切换至其他角色时，该效果提前结束。\n·若处于<color=Highlight>赤月魅影</color>形态期间，谐度破坏增幅提升{5}点，持续{6}秒。普攻伤害加成提升{7}%，持续{8}秒，切换至其他角色时，该效果提前结束。\n·以上两种方式获得的增益效果不可叠加。",
         "param": [
           "8",
           "40",
@@ -1655,11 +1655,11 @@
     "5": {
       "skill": {
         "name": "初拥",
-        "desc": "施放<color=Highlight>共鸣解放·吻以月色</color>后，回复自身{0}点固定生命值。施放<color=Highlight>共鸣技能·繁欲烬身</color>后，回复自身{1}点固定生命值，每25秒可触发1次。\n<color=Highlight>赤月魅影</color>期间，<color=Highlight>【血狂】</color>大于{2}时，安娜受到致死伤害时，此次伤害不会使其倒下，并回复自身生命上限{3}的生命值，冷却时间{4}分钟。",
+        "desc": "施放<color=Highlight>共鸣解放·吻以月色</color>后，回复自身{0}点固定生命值。施放<color=Highlight>共鸣技能·繁欲烬身</color>后，回复自身{1}点固定生命值，每25秒可触发1次。\n<color=Highlight>赤月魅影</color>形态期间，<color=Highlight>【血狂】</color>大于等于{2}点时，安娜受到致死伤害时，此次伤害不会使其倒下，并回复自身生命上限{3}的生命值，冷却时间{4}分钟。",
         "param": [
           "3000",
           "2000",
-          "0",
+          "20",
           "30%",
           "20"
         ],
@@ -1899,7 +1899,7 @@
     "7": {
       "skill": {
         "name": "血月哀歌",
-        "desc": "<color=Title>嗜血</color>\n<color=Highlight>嗜血</color>上限{0}层。\n·施放<color=Highlight>普攻·黯月轮舞第4段</color>时消耗<color=Highlight>嗜血</color>，施放延奏技能时使下一位登场角色获得<color=Highlight>浴血</color>，提升伤害加成和谐度破坏增幅。\n·施放<color=Highlight>普攻·黯月轮舞·终幕</color>时不会消耗<color=Highlight>嗜血</color>，可将全部<color=Highlight>嗜血</color>层数用于提升<color=Highlight>共鸣技能·妄欲·月蚀</color>的伤害加成。\n\n安娜可通过以下方式获得<color=Highlight>嗜血</color>：\n·施放<color=Highlight>共鸣解放</color>时，获得{1}层<color=Highlight>嗜血</color>。\n·处于<color=Highlight>共鸣模态·恒谐</color>，附近队伍中角色响应<color=Highlight>【恒谐·干涉】</color>时，获得{2}层<color=Highlight>嗜血</color>，该效果每名角色每{3}秒仅可触发1次。\n·处于<color=Highlight>共鸣模态·震谐</color>，队伍中角色响应<color=Highlight>【震谐·干涉】</color>时，获得{4}层<color=Highlight>嗜血</color>，该效果每名角色每{5}秒仅可触发1次。\n·施放<color=Highlight>普攻·黯月轮舞第4段</color>时，消耗至多{6}层<color=Highlight>嗜血</color>，之后{7}秒内，若施放延奏技能，下一位登场角色将获得<color=Highlight>浴血</color>，每层消耗的<color=Highlight>嗜血</color>使其造成的伤害加成提升{8}，最多提升{9}，持续{10}秒，若切换至其他角色则<color=Highlight>浴血</color>效果提前结束。\n·安娜处于<color=Highlight>共鸣模态·恒谐</color>时，拥有<color=Highlight>浴血</color>的角色在<color=Highlight>浴血</color>持续期间首次附加<color=Highlight>【恒谐·偏移】</color>后，若该角色偏谐值累积效率超过{11}，每超过{12}的偏谐值累积效率使该角色谐度破坏增幅提升{13}点，上限{14}点，持续{15}秒；\n·安娜处于<color=Highlight>共鸣模态·震谐</color>时，拥有<color=Highlight>浴血</color>的角色在<color=Highlight>浴血</color>持续期间首次附加<color=Highlight>【震谐·偏移】</color>后，若该角色偏谐值累积效率超过{11}，每超过{12}的偏谐值累积效率使该角色谐度破坏增幅提升{13}点，上限{14}点，持续{15}秒；\n<color=Highlight>浴血</color>持续期间，安娜切换模态后，该角色无法获得谐度破坏增幅提升效果。\n·施放<color=Highlight>共鸣技能·妄欲·月蚀</color>时，消耗至多{16}层<color=Highlight>嗜血</color>，每层消耗的<color=Highlight>嗜血</color>使该技能造成的伤害加成提升{17}，施放该技能后移除此效果。\n\n<color=Title>瑰染银棘</color>\n安娜初始处于<color=Highlight>瑰染银棘</color>形态，<color=Highlight>瑰染银棘</color>形态期间，可通过特定技能回复<color=Highlight>【欲壑】</color>。\n\n<color=Title>共鸣技能·繁欲烬身</color>\n<color=Highlight>【欲壑】</color>满{18}点且处于<color=Highlight>瑰染银棘</color>形态期间，解锁<color=Highlight>共鸣技能·繁欲烬身</color>，短按<color=Highlight>共鸣技能</color>，造成<color=Fire>热熔伤害</color>。\n·施放该技能时，退出<color=Highlight>欲蕾</color>状态。\n·施放该技能时，一定时间内安娜免疫伤害和受击。\n·施放该技能时，清空<color=Highlight>【血狂】</color>。\n·施放该技能期间，安娜无法移动、冲刺、跳跃、闪避或施放<color=Highlight>常态攻击</color>、<color=Highlight>共鸣技能</color>、<color=Highlight>共鸣解放</color>，且期间不能切换角色。\n·施放该技能后，进入<color=Highlight>赤月魅影</color>形态。\n\n<color=Title>赤月魅影</color>\n安娜施放<color=Highlight>共鸣技能·繁欲烬身</color>后，进入<color=Highlight>赤月魅影</color>形态，<color=Highlight>赤月魅影</color>形态下，解锁全新的战斗形态，可通过<color=Highlight>普攻·黯月轮舞第1段</color>、<color=Highlight>普攻·黯月轮舞第2段</color>、<color=Highlight>普攻·黯月轮舞第3段</color>、<color=Highlight>普攻·黯月轮舞第4段</color>、<color=Highlight>普攻·黯月轮舞·终幕</color>、<color=Highlight>闪避反击·赤月魅影</color>和<color=Highlight>共鸣技能·妄欲·荆牢</color>将<color=Highlight>【欲壑】</color>转化为<color=Highlight>【血狂】</color>。\n施放<color=Highlight>变奏技能</color>时，将会退出<color=Highlight>赤月魅影</color>形态。\n长按<color=Highlight>共鸣解放</color>，将会退出<color=Highlight>赤月魅影</color>形态，并施放<color=Highlight>普攻·荆玫序曲·怒放</color>。\n\n<color=Title>共鸣技能·妄欲·月蚀</color>\n处于<color=Highlight>赤月魅影</color>形态下，<color=Highlight>【血狂】</color>满{19}点时，若该技能不处于冷却，短按共鸣技能，消耗全部<color=Highlight>【血狂】</color>，造成<color=Fire>热熔伤害</color>，此次伤害视为<color=Highlight>普攻伤害</color>。\n·施放该技能时，一定时间内安娜免疫伤害和受击。\n·施放该技能期间，安娜无法移动、冲刺、跳跃、闪避或施放<color=Highlight>常态攻击</color>、<color=Highlight>共鸣技能</color>、<color=Highlight>共鸣解放</color>，且期间不能切换角色。\n\n<color=Title>共鸣技能·妄欲·永夜</color>\n处于<color=Highlight>赤月魅影</color>形态下，<color=Highlight>【血狂】</color>满{19}点时，若<color=Highlight>共鸣技能·妄欲·月蚀</color>处于冷却，短按共鸣技能，消耗全部<color=Highlight>【血狂】</color>，造成<color=Fire>热熔伤害</color>，此次伤害视为<color=Highlight>普攻伤害</color>。\n·施放该技能时，一定时间内安娜免疫伤害和受击。\n·施放该技能期间，安娜无法移动、冲刺、跳跃、闪避或施放<color=Highlight>常态攻击</color>、<color=Highlight>共鸣技能</color>、<color=Highlight>共鸣解放</color>，且期间不能切换角色。\n\n<color=Title>共鸣模态</color>\n安娜可在<color=Highlight>共鸣模态·恒谐</color>状态和<color=Highlight>共鸣模态·震谐</color>状态间切换：\n·处于<color=Highlight>共鸣模态·恒谐</color>时，<color=Highlight>变奏技能</color>、<color=Highlight>普攻·黯月轮舞第3段</color>、<color=Highlight>普攻·黯月轮舞第4段</color>、<color=Highlight>共鸣技能·繁欲烬身</color>、<color=Highlight>共鸣技能·妄欲·荆牢</color>、<color=Highlight>共鸣技能·妄欲·月蚀</color>、<color=Highlight>共鸣技能·妄欲·永夜</color>、<color=Highlight>共鸣解放</color>造成伤害时，为目标附加<color=Highlight>【恒谐·偏移】</color>，持续25秒。\n·处于<color=Highlight>共鸣模态·震谐</color>时，<color=Highlight>变奏技能</color>、<color=Highlight>普攻·黯月轮舞第3段</color>、<color=Highlight>普攻·黯月轮舞第4段</color>、<color=Highlight>共鸣技能·繁欲烬身</color>、<color=Highlight>共鸣技能·妄欲·荆牢</color>、<color=Highlight>共鸣技能·妄欲·月蚀</color>、<color=Highlight>共鸣技能·妄欲·永夜</color>、<color=Highlight>共鸣解放</color>造成伤害时，为目标附加<color=Highlight>【震谐·偏移】</color>，持续25秒。\n\n<color=Title>恒谐响应·裁妄作蕊</color>\n安娜对处于<color=Highlight>【恒谐·干涉】</color>状态的目标造成<color=Fire>热熔伤害</color>，并移除1层<color=Highlight>【恒谐·干涉】</color>，此次伤害为<color=Highlight>【恒谐伤害】</color>。\n\n<color=Title>震谐响应·裁妄作蕊</color>\n安娜对处于<color=Highlight>【震谐·干涉】</color>状态的目标造成<color=Fire>热熔伤害</color>，此次伤害为震谐伤害。\n\n<color=Title>欲壑</color>\n<color=Highlight>【欲壑】</color>上限{20}点。\n·施放<color=Highlight>变奏技能</color>时，获得{21}点<color=Highlight>【欲壑】</color>。\n·施放<color=Highlight>共鸣技能·妄欲如玫</color>时，获得{22}点<color=Highlight>【欲壑】</color>。\n·<color=Highlight>普攻·荆玫序曲</color>、<color=Highlight>闪避反击·荆玫序曲</color>、<color=Highlight>普攻·黯月轮舞·开幕</color>命中目标时，获得<color=Highlight>【欲壑】</color>。\n\n<color=Title>血狂</color>\n<color=Highlight>【血狂】</color>上限{23}点。\n施放<color=Highlight>共鸣技能·妄欲·荆牢</color>时，或<color=Highlight>普攻·黯月轮舞第1段</color>、<color=Highlight>普攻·黯月轮舞第2段</color>、<color=Highlight>普攻·黯月轮舞第3段</color>、<color=Highlight>普攻·黯月轮舞第4段</color>、<color=Highlight>普攻·黯月轮舞·终幕</color>、<color=Highlight>闪避反击·赤月魅影</color>命中目标时，会将<color=Highlight>【欲壑】</color>转化为<color=Highlight>【血狂】</color>。<color=Highlight>【欲壑】</color>为{24}点时，仅会获得少量<color=Highlight>【血狂】</color>。",
+        "desc": "<color=Title>恒谐响应·裁妄作蕊</color>\n处于<color=Highlight>共鸣模态·恒谐</color>时可生效，安娜对处于<color=Highlight>【恒谐·干涉】</color>状态的目标造成<color=Fire>热熔伤害</color>，此次伤害为<color=Highlight>【恒谐伤害】</color>，该伤害无视目标防御。\n\n<color=Title>震谐响应·裁妄作蕊</color>\n处于<color=Highlight>共鸣模态·震谐</color>时可生效，安娜对范围内处于<color=Highlight>【震谐·干涉】</color>状态的目标造成<color=Fire>热熔伤害</color>，此次伤害为震谐伤害。\n\n<color=Title>嗜血</color>\n<color=Highlight>嗜血</color>上限{0}层。\n·施放<color=Highlight>普攻·黯月轮舞第4段</color>时消耗<color=Highlight>嗜血</color>，首次施放延奏技能后，使下一位登场角色获得<color=Highlight>浴血</color>，提升伤害加成和谐度破坏增幅。\n·施放<color=Highlight>普攻·黯月轮舞·终幕</color>时不会消耗<color=Highlight>嗜血</color>，可将全部<color=Highlight>嗜血</color>层数用于提升<color=Highlight>共鸣技能·妄欲·月蚀</color>的伤害加成。\n\n安娜可通过以下方式获得<color=Highlight>嗜血</color>：\n·施放<color=Highlight>共鸣解放·吻以月色</color>时，获得{1}层<color=Highlight>嗜血</color>。\n·处于<color=Highlight>共鸣模态·恒谐</color>，附近队伍中角色响应<color=Highlight>【恒谐·干涉】</color>后，获得{2}层<color=Highlight>嗜血</color>，该效果每名角色每{3}秒仅可触发1次。\n·处于<color=Highlight>共鸣模态·震谐</color>，队伍中角色响应<color=Highlight>【震谐·干涉】</color>后，获得{4}层<color=Highlight>嗜血</color>，该效果每名角色每{5}秒仅可触发1次。\n·施放<color=Highlight>普攻·黯月轮舞第4段</color>时，消耗至多{6}层<color=Highlight>嗜血</color>，之后{7}秒内，首次施放延奏技能后，下一位登场角色将获得<color=Highlight>浴血</color>，每层消耗的<color=Highlight>嗜血</color>使其造成的伤害加成提升{8}，最多提升{9}，持续{10}秒，若切换至其他角色则<color=Highlight>浴血</color>效果提前结束。\n·安娜处于<color=Highlight>共鸣模态·恒谐</color>时，拥有<color=Highlight>浴血</color>的角色在<color=Highlight>浴血</color>持续期间首次附加<color=Highlight>【恒谐·偏移】</color>后，若该角色偏谐值累积效率超过{11}，每超过{12}的偏谐值累积效率使该角色谐度破坏增幅提升{13}点，上限{14}点，持续{15}秒；\n·安娜处于<color=Highlight>共鸣模态·震谐</color>时，拥有<color=Highlight>浴血</color>的角色在<color=Highlight>浴血</color>持续期间首次附加<color=Highlight>【震谐·偏移】</color>后，若该角色偏谐值累积效率超过{11}，每超过{12}的偏谐值累积效率使该角色谐度破坏增幅提升{13}点，上限{14}点，持续{15}秒；\n<color=Highlight>浴血</color>持续期间，安娜切换模态后，该角色无法获得谐度破坏增幅提升效果。\n·施放<color=Highlight>共鸣技能·妄欲·月蚀</color>时，消耗至多{16}层<color=Highlight>嗜血</color>，每层消耗的<color=Highlight>嗜血</color>使该技能造成的伤害加成提升{17}，施放该技能后移除此效果。\n\n<color=Title>瑰染银棘</color>\n安娜初始处于<color=Highlight>瑰染银棘</color>形态，<color=Highlight>瑰染银棘</color>形态期间，可通过特定技能获得<color=Highlight>【欲壑】</color>。\n\n<color=Title>共鸣技能·繁欲烬身</color>\n<color=Highlight>【欲壑】</color>满{18}点且处于<color=Highlight>瑰染银棘</color>形态期间，<color=Highlight>共鸣技能·妄欲如玫</color>替换为<color=Highlight>共鸣技能·繁欲烬身</color>，短按<color=Highlight>共鸣技能</color>，造成<color=Fire>热熔伤害</color>。\n·施放该技能时，退出<color=Highlight>欲蕾</color>状态。\n·施放该技能时，停滞周围的目标。\n·施放该技能时，一定时间内安娜免疫伤害和受击。\n·施放该技能时，清空<color=Highlight>【血狂】</color>。\n·施放该技能期间，安娜无法移动、冲刺、跳跃、闪避或施放<color=Highlight>常态攻击</color>、<color=Highlight>共鸣技能</color>、<color=Highlight>共鸣解放</color>，且期间不能切换角色。\n·施放该技能后，进入<color=Highlight>赤月魅影</color>形态。\n\n<color=Title>赤月魅影</color>\n安娜施放<color=Highlight>共鸣技能·繁欲烬身</color>后，进入<color=Highlight>赤月魅影</color>形态。<color=Highlight>赤月魅影</color>形态期间，解锁全新的战斗形态。\n施放<color=Highlight>变奏技能·荆玫血刑</color>时，将会退出<color=Highlight>赤月魅影</color>形态。\n长按<color=Highlight>共鸣解放</color>，将会退出<color=Highlight>赤月魅影</color>形态，清空<color=Highlight>【欲壑】</color>和<color=Highlight>【血狂】</color>，并施放<color=Highlight>普攻·荆玫序曲·怒放</color>。\n\n<color=Title>共鸣技能·妄欲·月蚀</color>\n处于<color=Highlight>赤月魅影</color>形态期间，<color=Highlight>【血狂】</color>满{19}点时，若该技能不处于冷却，<color=Highlight>共鸣技能·妄欲·荆牢</color>替换为<color=Highlight>共鸣技能·妄欲·月蚀</color>，短按共鸣技能，消耗全部<color=Highlight>【血狂】</color>，造成<color=Fire>热熔伤害</color>，此次伤害视为<color=Highlight>普攻伤害</color>。\n·施放该技能时，一定时间内安娜免疫伤害和受击。\n·施放该技能期间，安娜无法移动、冲刺、跳跃、闪避或施放<color=Highlight>常态攻击</color>、<color=Highlight>共鸣技能</color>、<color=Highlight>共鸣解放</color>，且期间不能切换角色。\n\n<color=Title>共鸣技能·妄欲·永夜</color>\n处于<color=Highlight>赤月魅影</color>形态期间，<color=Highlight>【血狂】</color>满{19}点时，若<color=Highlight>共鸣技能·妄欲·月蚀</color>处于冷却，<color=Highlight>共鸣技能·妄欲·荆牢</color>替换为<color=Highlight>共鸣技能·妄欲·永夜</color>，短按共鸣技能，消耗全部<color=Highlight>【血狂】</color>，造成<color=Fire>热熔伤害</color>，此次伤害视为<color=Highlight>普攻伤害</color>。\n·施放该技能时，一定时间内安娜免疫伤害和受击。\n·施放该技能期间，安娜无法移动、冲刺、跳跃、闪避或施放<color=Highlight>常态攻击</color>、<color=Highlight>共鸣技能</color>、<color=Highlight>共鸣解放</color>，且期间不能切换角色。\n\n<color=Title>共鸣模态</color>\n安娜可在<color=Highlight>共鸣模态·恒谐</color>状态和<color=Highlight>共鸣模态·震谐</color>状态间切换：\n·处于<color=Highlight>共鸣模态·恒谐</color>时，<color=Highlight>变奏技能·荆玫血刑</color>、<color=Highlight>普攻·黯月轮舞第3段</color>、<color=Highlight>普攻·黯月轮舞第4段</color>、<color=Highlight>共鸣技能·繁欲烬身</color>、<color=Highlight>共鸣技能·妄欲·荆牢</color>、<color=Highlight>共鸣技能·妄欲·月蚀</color>、<color=Highlight>共鸣技能·妄欲·永夜</color>、<color=Highlight>共鸣解放·吻以月色</color>造成伤害时，为目标附加<color=Highlight>【恒谐·偏移】</color>，持续25秒。\n·处于<color=Highlight>共鸣模态·震谐</color>时，<color=Highlight>变奏技能·荆玫血刑</color>、<color=Highlight>普攻·黯月轮舞第3段</color>、<color=Highlight>普攻·黯月轮舞第4段</color>、<color=Highlight>共鸣技能·繁欲烬身</color>、<color=Highlight>共鸣技能·妄欲·荆牢</color>、<color=Highlight>共鸣技能·妄欲·月蚀</color>、<color=Highlight>共鸣技能·妄欲·永夜</color>、<color=Highlight>共鸣解放·吻以月色</color>造成伤害时，为目标附加<color=Highlight>【震谐·偏移】</color>，持续25秒。\n\n<color=Title>欲壑</color>\n<color=Highlight>【欲壑】</color>上限{20}点。\n·施放<color=Highlight>变奏技能·荆玫血刑</color>时，获得{21}点<color=Highlight>【欲壑】</color>。\n·施放<color=Highlight>共鸣技能·妄欲如玫</color>时，获得{22}点<color=Highlight>【欲壑】</color>。\n·<color=Highlight>普攻·荆玫序曲</color>、<color=Highlight>闪避反击·瑰染银棘</color>、<color=Highlight>普攻·黯月轮舞·开幕</color>命中目标时，获得<color=Highlight>【欲壑】</color>。\n\n<color=Title>血狂</color>\n<color=Highlight>【血狂】</color>上限{23}点。\n施放<color=Highlight>共鸣技能·妄欲·荆牢</color>时，或<color=Highlight>普攻·黯月轮舞第1段</color>、<color=Highlight>普攻·黯月轮舞第2段</color>、<color=Highlight>普攻·黯月轮舞第3段</color>、<color=Highlight>普攻·黯月轮舞第4段</color>、<color=Highlight>普攻·黯月轮舞·终幕</color>、<color=Highlight>闪避反击·赤月魅影</color>命中目标时，会将<color=Highlight>【欲壑】</color>转化为<color=Highlight>【血狂】</color>。<color=Highlight>【欲壑】</color>为{24}点时，仅会获得少量<color=Highlight>【血狂】</color>。",
         "param": [
           "100",
           "40",
@@ -1911,7 +1911,7 @@
           "8",
           "1%",
           "40%",
-          "14",
+          "16",
           "100%",
           "10%",
           "8",
@@ -1930,87 +1930,33 @@
         "type": "共鸣回路",
         "level": {
           "1": {
-            "name": "共鸣技能·繁欲烬身伤害",
+            "name": "恒谐响应·裁妄作蕊伤害",
             "param": [
               [
-                "10.80%+1.55%*7+86.40%",
-                "11.69%+1.67%*7+93.49%",
-                "12.58%+1.80%*7+100.57%",
-                "13.82%+1.98%*7+110.49%",
-                "14.70%+2.10%*7+117.58%",
-                "15.72%+2.25%*7+125.73%",
-                "17.14%+2.45%*7+137.06%",
-                "18.55%+2.65%*7+148.40%",
-                "19.97%+2.86%*7+159.73%",
-                "21.48%+3.07%*7+171.78%",
-                "23.25%+3.33%*7+185.95%",
-                "25.02%+3.58%*7+200.12%",
-                "26.79%+3.83%*7+214.29%",
-                "28.56%+4.08%*7+228.46%",
-                "30.33%+4.34%*7+242.62%",
-                "32.10%+4.59%*7+256.79%",
-                "33.87%+4.84%*7+270.96%",
-                "35.65%+5.10%*7+285.13%",
-                "37.42%+5.35%*7+299.30%",
-                "39.19%+5.60%*7+313.47%"
+                "100.00%",
+                "108.20%",
+                "116.40%",
+                "127.88%",
+                "136.08%",
+                "145.51%",
+                "158.63%",
+                "171.75%",
+                "184.87%",
+                "198.81%",
+                "215.21%",
+                "231.61%",
+                "248.01%",
+                "264.41%",
+                "280.81%",
+                "297.21%",
+                "313.61%",
+                "330.01%",
+                "346.41%",
+                "362.81%"
               ]
             ]
           },
           "2": {
-            "name": "共鸣技能·妄欲·月蚀伤害",
-            "param": [
-              [
-                "32.00%*4+42.67%*3+384.00%",
-                "34.63%*4+46.17%*3+415.49%",
-                "37.25%*4+49.67%*3+446.98%",
-                "40.93%*4+54.57%*3+491.06%",
-                "43.55%*4+58.07%*3+522.55%",
-                "46.57%*4+62.09%*3+558.76%",
-                "50.77%*4+67.69%*3+609.14%",
-                "54.96%*4+73.28%*3+659.52%",
-                "59.16%*4+78.88%*3+709.91%",
-                "63.62%*4+84.83%*3+763.44%",
-                "68.87%*4+91.83%*3+826.41%",
-                "74.12%*4+98.83%*3+889.39%",
-                "79.37%*4+105.82%*3+952.36%",
-                "84.62%*4+112.82%*3+1015.34%",
-                "89.86%*4+119.82%*3+1078.32%",
-                "95.11%*4+126.81%*3+1141.29%",
-                "100.36%*4+133.81%*3+1204.27%",
-                "105.61%*4+140.81%*3+1267.24%",
-                "110.86%*4+147.81%*3+1330.22%",
-                "116.10%*4+154.80%*3+1393.20%"
-              ]
-            ]
-          },
-          "3": {
-            "name": "共鸣技能·妄欲·永夜伤害",
-            "param": [
-              [
-                "8.00%*4+10.67%*3+96.00%",
-                "8.66%*4+11.55%*3+103.88%",
-                "9.32%*4+12.42%*3+111.75%",
-                "10.24%*4+13.65%*3+122.77%",
-                "10.89%*4+14.52%*3+130.64%",
-                "11.65%*4+15.53%*3+139.69%",
-                "12.70%*4+16.93%*3+152.29%",
-                "13.74%*4+18.32%*3+164.88%",
-                "14.79%*4+19.72%*3+177.48%",
-                "15.91%*4+21.21%*3+190.86%",
-                "17.22%*4+22.96%*3+206.61%",
-                "18.53%*4+24.71%*3+222.35%",
-                "19.85%*4+26.46%*3+238.09%",
-                "21.16%*4+28.21%*3+253.84%",
-                "22.47%*4+29.96%*3+269.58%",
-                "23.78%*4+31.71%*3+285.33%",
-                "25.09%*4+33.46%*3+301.07%",
-                "26.41%*4+35.21%*3+316.81%",
-                "27.72%*4+36.96%*3+332.56%",
-                "29.03%*4+38.70%*3+348.30%"
-              ]
-            ]
-          },
-          "4": {
             "name": "震谐响应·裁妄作蕊伤害",
             "param": [
               [
@@ -2037,30 +1983,84 @@
               ]
             ]
           },
-          "5": {
-            "name": "恒谐响应·裁妄作蕊伤害",
+          "3": {
+            "name": "共鸣技能·繁欲烬身伤害",
             "param": [
               [
-                "100.00%",
-                "108.20%",
-                "116.40%",
-                "127.88%",
-                "136.08%",
-                "145.51%",
-                "158.63%",
-                "171.75%",
-                "184.87%",
-                "198.81%",
-                "215.21%",
-                "231.61%",
-                "248.01%",
-                "264.41%",
-                "280.81%",
-                "297.21%",
-                "313.61%",
-                "330.01%",
-                "346.41%",
-                "362.81%"
+                "10.80%+1.55%*7+86.40%",
+                "11.69%+1.67%*7+93.49%",
+                "12.58%+1.80%*7+100.57%",
+                "13.82%+1.98%*7+110.49%",
+                "14.70%+2.10%*7+117.58%",
+                "15.72%+2.25%*7+125.73%",
+                "17.14%+2.45%*7+137.06%",
+                "18.55%+2.65%*7+148.40%",
+                "19.97%+2.86%*7+159.73%",
+                "21.48%+3.07%*7+171.78%",
+                "23.25%+3.33%*7+185.95%",
+                "25.02%+3.58%*7+200.12%",
+                "26.79%+3.83%*7+214.29%",
+                "28.56%+4.08%*7+228.46%",
+                "30.33%+4.34%*7+242.62%",
+                "32.10%+4.59%*7+256.79%",
+                "33.87%+4.84%*7+270.96%",
+                "35.65%+5.10%*7+285.13%",
+                "37.42%+5.35%*7+299.30%",
+                "39.19%+5.60%*7+313.47%"
+              ]
+            ]
+          },
+          "4": {
+            "name": "共鸣技能·妄欲·月蚀伤害",
+            "param": [
+              [
+                "32.00%*4+32.00%*4+384.00%",
+                "34.63%*4+34.63%*4+415.49%",
+                "37.25%*4+37.25%*4+446.98%",
+                "40.93%*4+40.93%*4+491.06%",
+                "43.55%*4+43.55%*4+522.55%",
+                "46.57%*4+46.57%*4+558.76%",
+                "50.77%*4+50.77%*4+609.14%",
+                "54.96%*4+54.96%*4+659.52%",
+                "59.16%*4+59.16%*4+709.91%",
+                "63.62%*4+63.62%*4+763.44%",
+                "68.87%*4+68.87%*4+826.41%",
+                "74.12%*4+74.12%*4+889.39%",
+                "79.37%*4+79.37%*4+952.36%",
+                "84.62%*4+84.62%*4+1015.34%",
+                "89.86%*4+89.86%*4+1078.32%",
+                "95.11%*4+95.11%*4+1141.29%",
+                "100.36%*4+100.36%*4+1204.27%",
+                "105.61%*4+105.61%*4+1267.24%",
+                "110.86%*4+110.86%*4+1330.22%",
+                "116.10%*4+116.10%*4+1393.20%"
+              ]
+            ]
+          },
+          "5": {
+            "name": "共鸣技能·妄欲·永夜伤害",
+            "param": [
+              [
+                "8.00%*4+8.00%*4+96.00%",
+                "8.66%*4+8.66%*4+103.88%",
+                "9.32%*4+9.32%*4+111.75%",
+                "10.24%*4+10.24%*4+122.77%",
+                "10.89%*4+10.89%*4+130.64%",
+                "11.65%*4+11.65%*4+139.69%",
+                "12.70%*4+12.70%*4+152.29%",
+                "13.74%*4+13.74%*4+164.88%",
+                "14.79%*4+14.79%*4+177.48%",
+                "15.91%*4+15.91%*4+190.86%",
+                "17.22%*4+17.22%*4+206.61%",
+                "18.53%*4+18.53%*4+222.35%",
+                "19.85%*4+19.85%*4+238.09%",
+                "21.16%*4+21.16%*4+253.84%",
+                "22.47%*4+22.47%*4+269.58%",
+                "23.78%*4+23.78%*4+285.33%",
+                "25.09%*4+25.09%*4+301.07%",
+                "26.41%*4+26.41%*4+316.81%",
+                "27.72%*4+27.72%*4+332.56%",
+                "29.03%*4+29.03%*4+348.30%"
               ]
             ]
           },
@@ -2246,9 +2246,9 @@
         "param": [
           "15",
           "25",
-          "14",
+          "16",
           "15",
-          "14",
+          "16",
           "40"
         ],
         "type": "延奏技能",
@@ -2477,7 +2477,7 @@
     "17": {
       "skill": {
         "name": "裁妄作蕊",
-        "desc": "目标<color=Highlight>【偏谐值】</color>满时，安娜可对其施放<color=Highlight>【谐度破坏】</color>\n\n处于<color=Highlight>共鸣模态·恒谐</color>时，获得以下效果：\n·安娜拥有为目标附加<color=Highlight>【恒谐·偏移】</color>的能力。\n·响应<color=Highlight>【恒谐·干涉】</color>：附近队伍中拥有响应<color=Highlight>【恒谐·干涉】</color>能力的角色对处于<color=Highlight>【恒谐·干涉】</color>状态下的目标造成伤害时，安娜将施放<color=Highlight>恒谐响应·裁妄作蕊</color>，造成<color=Highlight>【恒谐伤害】</color>，并移除1层<color=Highlight>【恒谐·干涉】</color>，同一目标每1秒仅可受到1次该伤害，响应<color=Highlight>【恒谐·干涉】</color>时造成的伤害无法响应<color=Highlight>【恒谐·干涉】</color>。\n\n处于<color=Highlight>共鸣模态·震谐</color>时，获得以下效果：\n·安娜拥有为目标附加<color=Highlight>【震谐·偏移】</color>的能力。\n·安娜拥有响应<color=Highlight>【震谐·干涉】</color>和<color=Highlight>【恒谐·干涉】</color>的能力。\n响应<color=Highlight>【震谐·干涉】</color>：队伍中的角色对目标造成<color=Highlight>【谐度破坏】</color>伤害并使其进入<color=Highlight>【震谐·干涉】</color>状态时，安娜将施放<color=Highlight>震谐响应·裁妄作蕊</color>，同一目标每8秒仅可受到1次该伤害。",
+        "desc": "目标<color=Highlight>【偏谐值】</color>满时，安娜可对其施放<color=Highlight>【谐度破坏】</color>。\n\n处于<color=Highlight>共鸣模态·恒谐</color>时，获得以下效果：\n·安娜拥有为目标附加<color=Highlight>【恒谐·偏移】</color>的能力。\n·安娜拥有响应<color=Highlight>【恒谐·干涉】</color>的能力。\n·响应<color=Highlight>【恒谐·干涉】</color>：拥有响应<color=Highlight>【恒谐·干涉】</color>能力的角色对处于<color=Highlight>【恒谐·干涉】</color>状态下的目标造成伤害时，移除1层<color=Highlight>【恒谐·干涉】</color>，同一目标每1秒最多触发1次；\n附近队伍中的角色通过此方式移除<color=Highlight>【恒谐·干涉】</color>时，安娜自身将施放<color=Highlight>恒谐响应·裁妄作蕊</color>，造成<color=Highlight>【恒谐伤害】</color>，响应<color=Highlight>【恒谐·干涉】</color>时造成的伤害无法移除<color=Highlight>【恒谐·干涉】</color>。\n\n处于<color=Highlight>共鸣模态·震谐</color>时，获得以下效果：\n·安娜拥有为目标附加<color=Highlight>【震谐·偏移】</color>的能力。\n·安娜拥有响应<color=Highlight>【震谐·干涉】</color>的能力。\n响应<color=Highlight>【震谐·干涉】</color>：队伍中的角色对目标造成<color=Highlight>【谐度破坏】</color>伤害并使其进入<color=Highlight>【震谐·干涉】</color>状态时，安娜将施放<color=Highlight>震谐响应·裁妄作蕊</color>，同一目标每8秒仅可受到1次该伤害。",
         "param": [],
         "type": "谐度破坏",
         "level": {},
@@ -2497,15 +2497,17 @@
     },
     "2": {
       "name": "新月有蚀",
-      "desc": "每通过<color=Highlight>普攻·黯月轮舞第4段</color>消耗{0}层<color=Highlight>嗜血</color>，<color=Highlight>浴血</color>状态下的角色根据安娜的<color=Highlight>共鸣模态</color>获得以下效果：\n处于<color=Highlight>共鸣模态·震谐</color>时，获得的伤害加成额外提升{1}，最多额外提升{2}，安娜切换模态时，该效果提前结束；\n处于<color=Highlight>共鸣模态·恒谐</color>时，在<color=Highlight>浴血</color>持续期间首次附加<color=Highlight>【恒谐·偏移】</color>后，若该角色偏谐值累积效率超过{3}，每超过{4}的偏谐值累积效率使该角色谐度破坏增幅额外提升{5}点，最多额外提升{6}点，安娜切换模态时，该效果提前结束。",
+      "desc": "<color=Highlight>浴血</color>状态下的角色根据安娜的<color=Highlight>共鸣模态</color>额外获得以下效果：\n处于<color=Highlight>共鸣模态·恒谐</color>时，在<color=Highlight>浴血</color>持续期间首次附加<color=Highlight>【恒谐·偏移】</color>后，若该角色偏谐值累积效率超过{0}，每超过{1}的偏谐值累积效率使该角色谐度破坏增幅额外提升{2}点，最多额外提升{3}点，持续{4}秒。<color=Highlight>浴血</color>持续期间，安娜切换模态后，该角色无法获得谐度破坏增幅提升效果。\n处于<color=Highlight>共鸣模态·震谐</color>时，安娜每通过<color=Highlight>普攻·黯月轮舞第4段</color>消耗{5}层<color=Highlight>嗜血</color>，<color=Highlight>浴血</color>状态下的角色获得的伤害加成额外提升{6}，最多额外提升{7}，持续{8}秒，安娜切换模态时，该效果提前结束。",
       "param": [
+        "100%",
+        "10%",
+        "12",
+        "60",
+        "30",
         "1",
         "1%",
         "40%",
-        "100%",
-        "10%",
-        "8",
-        "40"
+        "16"
       ]
     },
     "3": {
@@ -2532,15 +2534,15 @@
     },
     "6": {
       "name": "永夜狂欢",
-      "desc": "安娜施放<color=Highlight>共鸣技能·繁欲烬身</color>时，获得如下效果：{0}秒内，<color=Highlight>普攻·黯月轮舞</color>和<color=Highlight>共鸣技能·妄欲·月蚀</color>造成伤害时，暴击伤害提升{1}，该效果每{2}秒可触发1次。\n每通过施放<color=Highlight>共鸣技能·妄欲·月蚀</color>消耗{3}层<color=Highlight>嗜血</color>，使该技能伤害加成额外提升{4}，施放该技能后移除此效果。\n施放延奏技能并使下一个登场的角色获得<color=Highlight>浴血</color>时，该角色全伤害加深{5}，持续{6}秒。切换至其他角色时，该效果提前结束。",
+      "desc": "施放延奏技能并使下一个登场的角色获得<color=Highlight>浴血</color>时，该角色全伤害加深{0}，持续{1}秒。切换至其他角色时，该效果提前结束。\n\n每通过施放<color=Highlight>共鸣技能·妄欲·月蚀</color>消耗{2}层<color=Highlight>嗜血</color>，使该技能伤害加成额外提升{3}，施放该技能后移除此效果。\n\n安娜施放<color=Highlight>共鸣技能·繁欲烬身</color>时，获得强化效果，每{4}秒可触发1次：\n强化效果持续{5}秒，持续期间内，<color=Highlight>普攻·黯月轮舞</color>和<color=Highlight>共鸣技能·妄欲·月蚀</color>造成的暴击伤害提升{6}。",
       "param": [
-        "8",
-        "300%",
-        "25",
+        "25%",
+        "16",
         "1",
         "2%",
-        "25%",
-        "14"
+        "25",
+        "8",
+        "300%"
       ]
     }
   },

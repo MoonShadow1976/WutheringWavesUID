@@ -323,7 +323,7 @@ async def draw_echo_list(sonata_type: str):
         echo = get_echo_model(echo_id)
         if echo:
             echo.name = echo.name.replace("·", "").replace("（", "").replace("）", "")
-            echo.name = get_short_name(echo_id, echo.name)
+            echo.name = get_short_name(int(echo_id), echo.name)
             if "异相" in echo.name:
                 continue  # 排除异相声骸
 

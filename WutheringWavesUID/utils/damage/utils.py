@@ -39,6 +39,8 @@ SONATA_EVIL_PURGE = "清邪荡煞之心"
 SONATA_DREAMHEART = "衔梦照世之心"
 SONATA_MIRROR_LIGHTNING = "镜影流电之瞬"
 SONATA_SORROW_BLOOM = "茜染怀想之花"
+SONATA_BLOODTHORN_PATH = "血棘权欲之路"
+SONATA_TOMORROW_VOW = "心怀明日之誓"
 
 
 CHAR_ATTR_FREEZING = "冷凝"
@@ -132,10 +134,10 @@ Glacio_Chafe_Role_Ids = [1108, 1109, 1110]
 Electro_Flare_Role_Ids = [1307, 1309, 1310, 1311]
 
 # 震谐伤害
-Tune_Rupture_Role_Ids = [1209, 1210, 1509]
+Tune_Rupture_Role_Ids = [1209, 1210, 1509, 1213, 1513]
 
 # 集谐伤害
-Tune_Strain_Role_Ids = [1413, 1211, 1510, 1509]
+Tune_Strain_Role_Ids = [1413, 1211, 1510, 1509, 1213, 1513]
 
 # 协同攻击
 Sync_Strike_Role_Ids = [1302, 1204, 1303, 1105, 1503, 1311, 1312]

@@ -8622,6 +8622,439 @@
   {
     "chainList": [
       {
+        "description": "<color=Highlight>普攻·黯月轮舞</color>伤害倍率提升100%。\n<color=Highlight>普攻·黯月轮舞第3段</color>、<color=Highlight>普攻·黯月轮舞第4段</color>免疫打断。\n<color=Highlight>普攻·黯月轮舞第3段</color>可以牵引范围内的目标。",
+        "iconUrl": "",
+        "name": "猩红裁断",
+        "order": 1,
+        "unlocked": true
+      },
+      {
+        "description": "<color=Highlight>浴血</color>状态下的角色根据安娜的<color=Highlight>共鸣模态</color>额外获得以下效果：\n处于<color=Highlight>共鸣模态·恒谐</color>时，在<color=Highlight>浴血</color>持续期间首次附加<color=Highlight>【恒谐·偏移】</color>后，若该角色偏谐值累积效率超过100%，每超过10%的偏谐值累积效率使该角色谐度破坏增幅额外提升12点，最多额外提升60点，持续30秒。<color=Highlight>浴血</color>持续期间，安娜切换模态后，该角色无法获得谐度破坏增幅提升效果。\n处于<color=Highlight>共鸣模态·震谐</color>时，安娜每通过<color=Highlight>普攻·黯月轮舞第4段</color>消耗1层<color=Highlight>嗜血</color>，<color=Highlight>浴血</color>状态下的角色获得的伤害加成额外提升1%，最多额外提升40%，持续16秒，安娜切换模态时，该效果提前结束。",
+        "iconUrl": "",
+        "name": "新月有蚀",
+        "order": 2,
+        "unlocked": true
+      },
+      {
+        "description": "<color=Highlight>共鸣技能·妄欲·月蚀</color>、<color=Highlight>共鸣技能·妄欲·永夜</color>的伤害倍率提升80%。\n施放<color=Highlight>普攻·黯月轮舞·终幕</color>时，获得20层<color=Highlight>嗜血</color>。",
+        "iconUrl": "",
+        "name": "满月加冕",
+        "order": 3,
+        "unlocked": true
+      },
+      {
+        "description": "安娜攻击提升20%。",
+        "iconUrl": "",
+        "name": "艳阳外，阴影中",
+        "order": 4,
+        "unlocked": true
+      },
+      {
+        "description": "<color=Highlight>共鸣解放·吻以月色</color>的伤害倍率提升50%。",
+        "iconUrl": "",
+        "name": "有瑕的正义",
+        "order": 5,
+        "unlocked": true
+      },
+      {
+        "description": "施放延奏技能并使下一个登场的角色获得<color=Highlight>浴血</color>时，该角色全伤害加深25%，持续16秒。切换至其他角色时，该效果提前结束。\n\n每通过施放<color=Highlight>共鸣技能·妄欲·月蚀</color>消耗1层<color=Highlight>嗜血</color>，使该技能伤害加成额外提升2%，施放该技能后移除此效果。\n\n安娜施放<color=Highlight>共鸣技能·繁欲烬身</color>时，获得强化效果，每25秒可触发1次：\n强化效果持续8秒，持续期间内，<color=Highlight>普攻·黯月轮舞</color>和<color=Highlight>共鸣技能·妄欲·月蚀</color>造成的暴击伤害提升300%。",
+        "iconUrl": "",
+        "name": "永夜狂欢",
+        "order": 6,
+        "unlocked": true
+      }
+    ],
+    "level": 90,
+    "phantomData": {
+      "cost": 12,
+      "equipPhantomList": [
+        {
+          "cost": 3,
+          "fetterDetail": {
+            "firstDescription": "",
+            "groupId": 0,
+            "iconUrl": "",
+            "name": "血棘权欲之路",
+            "num": 5,
+            "secondDescription": ""
+          },
+          "level": 25,
+          "mainProps": [
+            {
+              "attributeName": "攻击",
+              "attributeValue": "30%",
+              "iconUrl": ""
+            },
+            {
+              "attributeName": "攻击",
+              "attributeValue": "100",
+              "iconUrl": ""
+            }
+          ],
+          "subProps": [
+            {
+              "attributeName": "暴击",
+              "attributeValue": "10.5%"
+            },
+            {
+              "attributeName": "暴击伤害",
+              "attributeValue": "21.0%"
+            },
+            {
+              "attributeName": "攻击",
+              "attributeValue": "11.6%"
+            },
+            {
+              "attributeName": "攻击",
+              "attributeValue": "60"
+            },
+            {
+              "attributeName": "普攻伤害加成",
+              "attributeValue": "11.6%"
+            }
+          ],
+          "phantomProp": {
+            "cost": 3,
+            "iconUrl": "",
+            "name": "沉舰圣女",
+            "phantomId": 6000234,
+            "phantomPropId": 0,
+            "quality": 5,
+            "skillDescription": ""
+          },
+          "quality": 5
+        },
+        {
+          "cost": 3,
+          "fetterDetail": {
+            "firstDescription": "",
+            "groupId": 0,
+            "iconUrl": "",
+            "name": "血棘权欲之路",
+            "num": 5,
+            "secondDescription": ""
+          },
+          "level": 25,
+          "mainProps": [
+            {
+              "attributeName": "攻击",
+              "attributeValue": "30%",
+              "iconUrl": ""
+            },
+            {
+              "attributeName": "攻击",
+              "attributeValue": "100",
+              "iconUrl": ""
+            }
+          ],
+          "subProps": [
+            {
+              "attributeName": "暴击",
+              "attributeValue": "10.5%"
+            },
+            {
+              "attributeName": "暴击伤害",
+              "attributeValue": "21.0%"
+            },
+            {
+              "attributeName": "攻击",
+              "attributeValue": "11.6%"
+            },
+            {
+              "attributeName": "攻击",
+              "attributeValue": "60"
+            },
+            {
+              "attributeName": "普攻伤害加成",
+              "attributeValue": "11.6%"
+            }
+          ],
+          "phantomProp": {
+            "cost": 3,
+            "iconUrl": "",
+            "name": "失航机鲨·爆破",
+            "phantomId": 6000237,
+            "phantomPropId": 0,
+            "quality": 5,
+            "skillDescription": ""
+          },
+          "quality": 5
+        },
+        {
+          "cost": 4,
+          "fetterDetail": {
+            "firstDescription": "",
+            "groupId": 0,
+            "iconUrl": "",
+            "name": "血棘权欲之路",
+            "num": 5,
+            "secondDescription": ""
+          },
+          "level": 25,
+          "mainProps": [
+            {
+              "attributeName": "暴击伤害",
+              "attributeValue": "44%",
+              "iconUrl": ""
+            },
+            {
+              "attributeName": "攻击",
+              "attributeValue": "150",
+              "iconUrl": ""
+            }
+          ],
+          "subProps": [
+            {
+              "attributeName": "暴击",
+              "attributeValue": "10.5%"
+            },
+            {
+              "attributeName": "暴击伤害",
+              "attributeValue": "21.0%"
+            },
+            {
+              "attributeName": "攻击",
+              "attributeValue": "11.6%"
+            },
+            {
+              "attributeName": "攻击",
+              "attributeValue": "60"
+            },
+            {
+              "attributeName": "普攻伤害加成",
+              "attributeValue": "11.6%"
+            }
+          ],
+          "phantomProp": {
+            "cost": 4,
+            "iconUrl": "",
+            "name": "波莱莫斯",
+            "phantomId": 6000244,
+            "phantomPropId": 0,
+            "quality": 5,
+            "skillDescription": ""
+          },
+          "quality": 5
+        },
+        {
+          "cost": 1,
+          "fetterDetail": {
+            "firstDescription": "",
+            "groupId": 0,
+            "iconUrl": "",
+            "name": "血棘权欲之路",
+            "num": 5,
+            "secondDescription": ""
+          },
+          "level": 25,
+          "mainProps": [
+            {
+              "attributeName": "攻击",
+              "attributeValue": "18%",
+              "iconUrl": ""
+            },
+            {
+              "attributeName": "生命",
+              "attributeValue": "2280",
+              "iconUrl": ""
+            }
+          ],
+          "subProps": [
+            {
+              "attributeName": "暴击",
+              "attributeValue": "10.5%"
+            },
+            {
+              "attributeName": "暴击伤害",
+              "attributeValue": "21.0%"
+            },
+            {
+              "attributeName": "攻击",
+              "attributeValue": "11.6%"
+            },
+            {
+              "attributeName": "攻击",
+              "attributeValue": "60"
+            },
+            {
+              "attributeName": "普攻伤害加成",
+              "attributeValue": "11.6%"
+            }
+          ],
+          "phantomProp": {
+            "cost": 1,
+            "iconUrl": "",
+            "name": "米拉波MBD-01",
+            "phantomId": 6000227,
+            "phantomPropId": 0,
+            "quality": 5,
+            "skillDescription": ""
+          },
+          "quality": 5
+        },
+        {
+          "cost": 1,
+          "fetterDetail": {
+            "firstDescription": "",
+            "groupId": 0,
+            "iconUrl": "",
+            "name": "血棘权欲之路",
+            "num": 5,
+            "secondDescription": ""
+          },
+          "level": 25,
+          "mainProps": [
+            {
+              "attributeName": "攻击",
+              "attributeValue": "18%",
+              "iconUrl": ""
+            },
+            {
+              "attributeName": "生命",
+              "attributeValue": "2280",
+              "iconUrl": ""
+            }
+          ],
+          "subProps": [
+            {
+              "attributeName": "暴击",
+              "attributeValue": "10.5%"
+            },
+            {
+              "attributeName": "暴击伤害",
+              "attributeValue": "21.0%"
+            },
+            {
+              "attributeName": "攻击",
+              "attributeValue": "11.6%"
+            },
+            {
+              "attributeName": "攻击",
+              "attributeValue": "60"
+            },
+            {
+              "attributeName": "普攻伤害加成",
+              "attributeValue": "11.6%"
+            }
+          ],
+          "phantomProp": {
+            "cost": 1,
+            "iconUrl": "",
+            "name": "巡掘矿工·破损",
+            "phantomId": 6000229,
+            "phantomPropId": 0,
+            "quality": 5,
+            "skillDescription": ""
+          },
+          "quality": 5
+        }
+      ]
+    },
+    "role": {
+      "acronym": "",
+      "attributeId": 2,
+      "attributeName": "热熔",
+      "breach": 6,
+      "isMainRole": false,
+      "level": 90,
+      "roleIconUrl": "",
+      "roleId": 1213,
+      "roleName": "安娜",
+      "rolePicUrl": "",
+      "starLevel": 5,
+      "weaponTypeId": 5,
+      "weaponTypeName": "音感仪",
+      "iconUrl": ""
+    },
+    "skillList": [
+      {
+        "level": 10,
+        "skill": {
+          "description": "<color=Title>普攻·荆玫序曲</color>\n<color=Highlight>瑰染银棘</color>形态期间，连续短按或按住<color=Highlight>普攻</color>，使用荆玫进行最多3段的连续攻击，造成<color=Fire>热熔伤害</color>。施放<color=Highlight>普攻·荆玫序曲第3段</color>后：\n·进入<color=Highlight>欲蕾</color>状态。\n·<color=Highlight>普攻·荆玫序曲第3段</color>技能期间，将会持续攻击目标。\n\n<color=Title>普攻·荆玫序曲·怒放</color>\n处于<color=Highlight>欲蕾</color>状态时，地面按下<color=Highlight>普攻</color>施放<color=Highlight>普攻·荆玫序曲·怒放</color>，造成<color=Fire>热熔伤害</color>，施放时退出<color=Highlight>欲蕾</color>状态。\n\n<color=Title>普攻·黯月轮舞</color>\n<color=Highlight>赤月魅影</color>形态期间，<color=Highlight>普攻·荆玫序曲</color>替换为<color=Highlight>普攻·黯月轮舞</color>，连续短按或按住<color=Highlight>普攻</color>，使用黯月进行最多4段的连续攻击，造成<color=Fire>热熔伤害</color>。\n<color=Highlight>普攻·黯月轮舞第2段</color>后恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·开幕</color>，之后按下<color=Highlight>普攻</color>可施放<color=Highlight>普攻·黯月轮舞第3段</color>，造成<color=Fire>热熔伤害</color>。\n<color=Highlight>普攻·黯月轮舞第3段</color>后恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·终幕</color>，造成<color=Fire>热熔伤害</color>，施放该技能时，一定时间内安娜免疫伤害和受击。\n\n<color=Title>空中攻击·瑰染银棘</color>\n<color=Highlight>瑰染银棘</color>形态期间，消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。\n\n<color=Title>闪避反击·瑰染银棘</color>\n<color=Highlight>瑰染银棘</color>形态期间，成功闪避后一定时间内按下<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后在一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·荆玫序曲第3段</color>。\n\n<color=Title>空中攻击·赤月魅影</color>\n<color=Highlight>赤月魅影</color>形态期间，消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。\n\n<color=Title>闪避反击·赤月魅影</color>\n<color=Highlight>赤月魅影</color>形态期间，成功闪避后一定时间内按下<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后：\n·按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·黯月轮舞第3段</color>；\n·若在恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·开幕</color>。",
+          "iconUrl": "",
+          "id": 0,
+          "name": "绯宴",
+          "type": "常态攻击"
+        }
+      },
+      {
+        "level": 10,
+        "skill": {
+          "description": "<color=Highlight>瑰染银棘</color>形态期间，使用荆玫攻击范围内的目标，造成<color=Fire>热熔伤害</color>，停滞范围内的目标，施放该技能时，进入<color=Highlight>欲蕾</color>状态，按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·荆玫序曲·怒放</color>。\n\n<color=Title>共鸣技能·妄欲·荆牢</color>\n<color=Highlight>赤月魅影</color>形态期间，<color=Highlight>共鸣技能·妄欲如玫</color>替换为<color=Highlight>共鸣技能·妄欲·荆牢</color>：\n使用黯月攻击范围内的目标，造成<color=Fire>热熔伤害</color>，停滞并牵引范围内的目标，施放该技能后一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·黯月轮舞第2段</color>。",
+          "iconUrl": "",
+          "id": 0,
+          "name": "妄欲如玫",
+          "type": "共鸣技能"
+        }
+      },
+      {
+        "level": 10,
+        "skill": {
+          "description": "短按<color=Highlight>共鸣解放</color>松开时可施放该技能，攻击范围内的目标，造成<color=Fire>热熔伤害</color>。",
+          "iconUrl": "",
+          "id": 0,
+          "name": "吻以月色",
+          "type": "共鸣解放"
+        }
+      },
+      {
+        "level": 10,
+        "skill": {
+          "description": "攻击范围内的目标，造成<color=Fire>热熔伤害</color>。\n施放时，退出<color=Highlight>赤月魅影</color>形态并清空<color=Highlight>【欲壑】</color>和<color=Highlight>【血狂】</color>。",
+          "iconUrl": "",
+          "id": 0,
+          "name": "荆玫血刑",
+          "type": "变奏技能"
+        }
+      },
+      {
+        "level": 10,
+        "skill": {
+          "description": "<color=Title>恒谐响应·裁妄作蕊</color>\n处于<color=Highlight>共鸣模态·恒谐</color>时可生效，安娜对处于<color=Highlight>【恒谐·干涉】</color>状态的目标造成<color=Fire>热熔伤害</color>，此次伤害为<color=Highlight>【恒谐伤害】</color>，该伤害无视目标防御。\n\n<color=Title>震谐响应·裁妄作蕊</color>\n处于<color=Highlight>共鸣模态·震谐</color>时可生效，安娜对范围内处于<color=Highlight>【震谐·干涉】</color>状态的目标造成<color=Fire>热熔伤害</color>，此次伤害为震谐伤害。\n\n<color=Title>嗜血</color>\n<color=Highlight>嗜血</color>上限100层。\n·施放<color=Highlight>普攻·黯月轮舞第4段</color>时消耗<color=Highlight>嗜血</color>，首次施放延奏技能后，使下一位登场角色获得<color=Highlight>浴血</color>，提升伤害加成和谐度破坏增幅。\n·施放<color=Highlight>普攻·黯月轮舞·终幕</color>时不会消耗<color=Highlight>嗜血</color>，可将全部<color=Highlight>嗜血</color>层数用于提升<color=Highlight>共鸣技能·妄欲·月蚀</color>的伤害加成。\n\n安娜可通过以下方式获得<color=Highlight>嗜血</color>：\n·施放<color=Highlight>共鸣解放·吻以月色</color>时，获得40层<color=Highlight>嗜血</color>。\n·处于<color=Highlight>共鸣模态·恒谐</color>，附近队伍中角色响应<color=Highlight>【恒谐·干涉】</color>后，获得2层<color=Highlight>嗜血</color>，该效果每名角色每1秒仅可触发1次。\n·处于<color=Highlight>共鸣模态·震谐</color>，队伍中角色响应<color=Highlight>【震谐·干涉】</color>后，获得10层<color=Highlight>嗜血</color>，该效果每名角色每8秒仅可触发1次。\n·施放<color=Highlight>普攻·黯月轮舞第4段</color>时，消耗至多40层<color=Highlight>嗜血</color>，之后8秒内，首次施放延奏技能后，下一位登场角色将获得<color=Highlight>浴血</color>，每层消耗的<color=Highlight>嗜血</color>使其造成的伤害加成提升1%，最多提升40%，持续16秒，若切换至其他角色则<color=Highlight>浴血</color>效果提前结束。\n·安娜处于<color=Highlight>共鸣模态·恒谐</color>时，拥有<color=Highlight>浴血</color>的角色在<color=Highlight>浴血</color>持续期间首次附加<color=Highlight>【恒谐·偏移】</color>后，若该角色偏谐值累积效率超过100%，每超过10%的偏谐值累积效率使该角色谐度破坏增幅提升8点，上限40点，持续30秒；\n·安娜处于<color=Highlight>共鸣模态·震谐</color>时，拥有<color=Highlight>浴血</color>的角色在<color=Highlight>浴血</color>持续期间首次附加<color=Highlight>【震谐·偏移】</color>后，若该角色偏谐值累积效率超过100%，每超过10%的偏谐值累积效率使该角色谐度破坏增幅提升8点，上限40点，持续30秒；\n<color=Highlight>浴血</color>持续期间，安娜切换模态后，该角色无法获得谐度破坏增幅提升效果。\n·施放<color=Highlight>共鸣技能·妄欲·月蚀</color>时，消耗至多100层<color=Highlight>嗜血</color>，每层消耗的<color=Highlight>嗜血</color>使该技能造成的伤害加成提升2%，施放该技能后移除此效果。\n\n<color=Title>瑰染银棘</color>\n安娜初始处于<color=Highlight>瑰染银棘</color>形态，<color=Highlight>瑰染银棘</color>形态期间，可通过特定技能获得<color=Highlight>【欲壑】</color>。\n\n<color=Title>共鸣技能·繁欲烬身</color>\n<color=Highlight>【欲壑】</color>满100点且处于<color=Highlight>瑰染银棘</color>形态期间，<color=Highlight>共鸣技能·妄欲如玫</color>替换为<color=Highlight>共鸣技能·繁欲烬身</color>，短按<color=Highlight>共鸣技能</color>，造成<color=Fire>热熔伤害</color>。\n·施放该技能时，退出<color=Highlight>欲蕾</color>状态。\n·施放该技能时，停滞周围的目标。\n·施放该技能时，一定时间内安娜免疫伤害和受击。\n·施放该技能时，清空<color=Highlight>【血狂】</color>。\n·施放该技能期间，安娜无法移动、冲刺、跳跃、闪避或施放<color=Highlight>常态攻击</color>、<color=Highlight>共鸣技能</color>、<color=Highlight>共鸣解放</color>，且期间不能切换角色。\n·施放该技能后，进入<color=Highlight>赤月魅影</color>形态。\n\n<color=Title>赤月魅影</color>\n安娜施放<color=Highlight>共鸣技能·繁欲烬身</color>后，进入<color=Highlight>赤月魅影</color>形态。<color=Highlight>赤月魅影</color>形态期间，解锁全新的战斗形态。\n施放<color=Highlight>变奏技能·荆玫血刑</color>时，将会退出<color=Highlight>赤月魅影</color>形态。\n长按<color=Highlight>共鸣解放</color>，将会退出<color=Highlight>赤月魅影</color>形态，清空<color=Highlight>【欲壑】</color>和<color=Highlight>【血狂】</color>，并施放<color=Highlight>普攻·荆玫序曲·怒放</color>。\n\n<color=Title>共鸣技能·妄欲·月蚀</color>\n处于<color=Highlight>赤月魅影</color>形态期间，<color=Highlight>【血狂】</color>满100点时，若该技能不处于冷却，<color=Highlight>共鸣技能·妄欲·荆牢</color>替换为<color=Highlight>共鸣技能·妄欲·月蚀</color>，短按共鸣技能，消耗全部<color=Highlight>【血狂】</color>，造成<color=Fire>热熔伤害</color>，此次伤害视为<color=Highlight>普攻伤害</color>。\n·施放该技能时，一定时间内安娜免疫伤害和受击。\n·施放该技能期间，安娜无法移动、冲刺、跳跃、闪避或施放<color=Highlight>常态攻击</color>、<color=Highlight>共鸣技能</color>、<color=Highlight>共鸣解放</color>，且期间不能切换角色。\n\n<color=Title>共鸣技能·妄欲·永夜</color>\n处于<color=Highlight>赤月魅影</color>形态期间，<color=Highlight>【血狂】</color>满100点时，若<color=Highlight>共鸣技能·妄欲·月蚀</color>处于冷却，<color=Highlight>共鸣技能·妄欲·荆牢</color>替换为<color=Highlight>共鸣技能·妄欲·永夜</color>，短按共鸣技能，消耗全部<color=Highlight>【血狂】</color>，造成<color=Fire>热熔伤害</color>，此次伤害视为<color=Highlight>普攻伤害</color>。\n·施放该技能时，一定时间内安娜免疫伤害和受击。\n·施放该技能期间，安娜无法移动、冲刺、跳跃、闪避或施放<color=Highlight>常态攻击</color>、<color=Highlight>共鸣技能</color>、<color=Highlight>共鸣解放</color>，且期间不能切换角色。\n\n<color=Title>共鸣模态</color>\n安娜可在<color=Highlight>共鸣模态·恒谐</color>状态和<color=Highlight>共鸣模态·震谐</color>状态间切换：\n·处于<color=Highlight>共鸣模态·恒谐</color>时，<color=Highlight>变奏技能·荆玫血刑</color>、<color=Highlight>普攻·黯月轮舞第3段</color>、<color=Highlight>普攻·黯月轮舞第4段</color>、<color=Highlight>共鸣技能·繁欲烬身</color>、<color=Highlight>共鸣技能·妄欲·荆牢</color>、<color=Highlight>共鸣技能·妄欲·月蚀</color>、<color=Highlight>共鸣技能·妄欲·永夜</color>、<color=Highlight>共鸣解放·吻以月色</color>造成伤害时，为目标附加<color=Highlight>【恒谐·偏移】</color>，持续25秒。\n·处于<color=Highlight>共鸣模态·震谐</color>时，<color=Highlight>变奏技能·荆玫血刑</color>、<color=Highlight>普攻·黯月轮舞第3段</color>、<color=Highlight>普攻·黯月轮舞第4段</color>、<color=Highlight>共鸣技能·繁欲烬身</color>、<color=Highlight>共鸣技能·妄欲·荆牢</color>、<color=Highlight>共鸣技能·妄欲·月蚀</color>、<color=Highlight>共鸣技能·妄欲·永夜</color>、<color=Highlight>共鸣解放·吻以月色</color>造成伤害时，为目标附加<color=Highlight>【震谐·偏移】</color>，持续25秒。\n\n<color=Title>欲壑</color>\n<color=Highlight>【欲壑】</color>上限100点。\n·施放<color=Highlight>变奏技能·荆玫血刑</color>时，获得70点<color=Highlight>【欲壑】</color>。\n·施放<color=Highlight>共鸣技能·妄欲如玫</color>时，获得30点<color=Highlight>【欲壑】</color>。\n·<color=Highlight>普攻·荆玫序曲</color>、<color=Highlight>闪避反击·瑰染银棘</color>、<color=Highlight>普攻·黯月轮舞·开幕</color>命中目标时，获得<color=Highlight>【欲壑】</color>。\n\n<color=Title>血狂</color>\n<color=Highlight>【血狂】</color>上限100点。\n施放<color=Highlight>共鸣技能·妄欲·荆牢</color>时，或<color=Highlight>普攻·黯月轮舞第1段</color>、<color=Highlight>普攻·黯月轮舞第2段</color>、<color=Highlight>普攻·黯月轮舞第3段</color>、<color=Highlight>普攻·黯月轮舞第4段</color>、<color=Highlight>普攻·黯月轮舞·终幕</color>、<color=Highlight>闪避反击·赤月魅影</color>命中目标时，会将<color=Highlight>【欲壑】</color>转化为<color=Highlight>【血狂】</color>。<color=Highlight>【欲壑】</color>为0点时，仅会获得少量<color=Highlight>【血狂】</color>。",
+          "iconUrl": "",
+          "id": 0,
+          "name": "血月哀歌",
+          "type": "共鸣回路"
+        }
+      },
+      {
+        "level": 1,
+        "skill": {
+          "description": "处于<color=Highlight>共鸣模态·恒谐</color>时，下一个登场的角色全伤害加深15%，普攻伤害加深25%，持续16秒。\n切换至其他角色或安娜切换模态时，该效果提前结束。\n\n处于<color=Highlight>共鸣模态·震谐</color>时，下一个登场的角色全伤害加深15%，持续16秒。\n效果持续期间，该角色附加<color=Highlight>【震谐·偏移】</color>后，该全伤害加深效果提升至40%。\n切换至其他角色或安娜切换模态时，该效果提前结束。",
+          "iconUrl": "",
+          "id": 0,
+          "name": "残香",
+          "type": "延奏技能"
+        }
+      },
+      {
+        "level": 1,
+        "skill": {
+          "description": "目标<color=Highlight>【偏谐值】</color>满时，安娜可对其施放<color=Highlight>【谐度破坏】</color>。\n\n处于<color=Highlight>共鸣模态·恒谐</color>时，获得以下效果：\n·安娜拥有为目标附加<color=Highlight>【恒谐·偏移】</color>的能力。\n·安娜拥有响应<color=Highlight>【恒谐·干涉】</color>的能力。\n·响应<color=Highlight>【恒谐·干涉】</color>：拥有响应<color=Highlight>【恒谐·干涉】</color>能力的角色对处于<color=Highlight>【恒谐·干涉】</color>状态下的目标造成伤害时，移除1层<color=Highlight>【恒谐·干涉】</color>，同一目标每1秒最多触发1次；\n附近队伍中的角色通过此方式移除<color=Highlight>【恒谐·干涉】</color>时，安娜自身将施放<color=Highlight>恒谐响应·裁妄作蕊</color>，造成<color=Highlight>【恒谐伤害】</color>，响应<color=Highlight>【恒谐·干涉】</color>时造成的伤害无法移除<color=Highlight>【恒谐·干涉】</color>。\n\n处于<color=Highlight>共鸣模态·震谐</color>时，获得以下效果：\n·安娜拥有为目标附加<color=Highlight>【震谐·偏移】</color>的能力。\n·安娜拥有响应<color=Highlight>【震谐·干涉】</color>的能力。\n响应<color=Highlight>【震谐·干涉】</color>：队伍中的角色对目标造成<color=Highlight>【谐度破坏】</color>伤害并使其进入<color=Highlight>【震谐·干涉】</color>状态时，安娜将施放<color=Highlight>震谐响应·裁妄作蕊</color>，同一目标每8秒仅可受到1次该伤害。",
+          "iconUrl": "",
+          "id": 0,
+          "name": "裁妄作蕊",
+          "type": "谐度破坏"
+        }
+      }
+    ],
+    "weaponData": {
+      "breach": 6,
+      "level": 90,
+      "resonLevel": 5,
+      "weapon": {
+        "weaponEffectName": "攻击提升24%，施放共鸣技能时使自身普攻伤害提升24%，持续8秒。为目标添加【恒谐·偏移】或【震谐·偏移】后，使自身热熔伤害加成提升48%，使队伍中的角色造成的伤害提升48%，持续30秒，同名效果之间不可叠加。",
+        "weaponIcon": "",
+        "weaponId": 21050126,
+        "weaponName": "魇欲",
+        "weaponStarLevel": 5,
+        "weaponType": 5
+      }
+    }
+  },
+  {
+    "chainList": [
+      {
         "description": "共鸣技能<color=Highlight>灭杀指令</color>命中目标时，额外回复10点共鸣能量，每20秒可触发1次。",
         "iconUrl": "",
         "name": "隐秘谈判",
@@ -21979,7 +22412,7 @@
         "unlocked": true
       },
       {
-        "description": "莉莉进入战斗状态时，额外获得170点<color=Highlight>【绮梦香息】</color>，该效果每12秒可触发一次。莉莉施放<color=Highlight>变奏技能·永绽</color>造成伤害时，额外获得170点<color=Highlight>【绮梦香息】</color>。\n莉莉施放<color=Highlight>共鸣解放·坠于幻梦摇篮</color>时，额外回复10点协奏能量。\n莉莉施放<color=Highlight>重击·梦之童话的落幕</color>和<color=Highlight>重击·梦之魇影的终结</color>造成伤害时，额外回复10点共鸣能量。\n<color=Highlight>重击·编织的梦之童话</color>和<color=Highlight>重击·编织的梦之魇影</color>持续期间，<color=Highlight>梦铃的祷声</color>获取效率提升。",
+        "description": "莉莉进入战斗状态时，额外获得170点<color=Highlight>【绮梦香息】</color>，该效果每12秒可触发一次。莉莉施放<color=Highlight>变奏技能·永绽</color>后，额外获得170点<color=Highlight>【绮梦香息】</color>。\n莉莉施放<color=Highlight>共鸣解放·坠于幻梦摇篮</color>时，额外回复10点协奏能量。\n莉莉施放<color=Highlight>重击·梦之童话的落幕</color>和<color=Highlight>重击·梦之魇影的终结</color>造成伤害时，额外回复10点共鸣能量。\n<color=Highlight>重击·编织的梦之童话</color>和<color=Highlight>重击·编织的梦之魇影</color>持续期间，<color=Highlight>梦铃的祷声</color>获取效率提升。",
         "iconUrl": "",
         "name": "愿您的灵魂不再迷惘",
         "order": 3,
@@ -21993,14 +22426,14 @@
         "unlocked": true
       },
       {
-        "description": "莉莉进入<color=Highlight>梦乡</color>期间，队伍中的角色施放<color=Highlight>变奏技能</color>时，牵引目标的范围扩大50%。",
+        "description": "莉莉进入<color=Highlight>梦乡</color>期间，队伍中除莉莉以外的角色施放<color=Highlight>变奏技能</color>时，牵引目标的范围扩大50%。",
         "iconUrl": "",
         "name": "愿您安息于无垠辉光",
         "order": 5,
         "unlocked": true
       },
       {
-        "description": "<color=Highlight>重击·梦之童话的落幕</color>、<color=Highlight>重击·梦之魇影的终结</color>造成的<color=Light>衍射伤害</color>额外提升100%，<color=Highlight>变奏技能·永绽</color>造成的<color=Light>衍射伤害</color>额外提升700%。",
+        "description": "<color=Highlight>重击·梦之童话的落幕</color>、<color=Highlight>重击·梦之魇影的终结</color>造成的<color=Light>衍射伤害</color>提升100%，<color=Highlight>变奏技能·永绽</color>造成的<color=Light>衍射伤害</color>提升700%。",
         "iconUrl": "",
         "name": "愿我的美梦永不落幕",
         "order": 6,
@@ -22353,7 +22786,7 @@
       {
         "level": 10,
         "skill": {
-          "description": "<color=Title>绮梦香息</color>\n上限300点。\n<color=Highlight>普攻</color>、<color=Highlight>空中攻击</color>和<color=Highlight>闪避反击</color>造成伤害时，回复<color=Highlight>绮梦香息</color>。\n施放<color=Highlight>共鸣技能·美梦调和</color>和<color=Highlight>共鸣技能·梦魇调和</color>后，回复130点<color=Highlight>绮梦香息</color>。\n施放<color=Highlight>变奏技能·永绽</color>时，回复130点<color=Highlight>绮梦香息</color>。\n\n<color=Title>梦铃的祷声</color>\n上限300点。\n<color=Highlight>重击·编织的梦之童话</color>、<color=Highlight>重击·编织的梦之魇影</color>期间可持续获得。未被消耗的<color=Highlight>梦铃的祷声</color>会被转换为同等值的<color=Highlight>绮梦香息</color>。\n\n<color=Title>重击·编织的梦之童话</color>\n<color=Highlight>绮梦香息</color>满时，长按<color=Highlight>普攻</color>，施放<color=Highlight>重击·编织的梦之童话</color>，消耗全部<color=Highlight>绮梦香息</color>，并获得1层<color=Highlight>梦之庇佑</color>。技能期间莉莉牵引周围的目标，持续对周围目标造成<color=Light>衍射伤害</color>，每秒为队伍中所有角色回复生命值，持续2秒。\n施放<color=Highlight>重击·编织的梦之童话</color>时，莉莉获得<color=Highlight>祈梦之愿</color>。\n施放<color=Highlight>重击·编织的梦之童话</color>期间切换至其他角色则提前退出。\n技能期间莉莉持续获得<color=Highlight>梦铃的祷声</color>，并开始持续回复协奏能量，至多回复30点。\n<color=Highlight>梦铃的祷声</color>达到300点时，可以短按或按住<color=Highlight>普攻</color>提前打断<color=Highlight>重击·编织的梦之童话</color>，施放<color=Highlight>重击·梦之童话的落幕</color>。<color=Highlight>重击·编织的梦之童话</color>结束后，将会自动施放<color=Highlight>重击·梦之童话的落幕</color>。施放<color=Highlight>重击·梦之童话的落幕</color>后，消耗所有<color=Highlight>梦铃的祷声</color>。\n\n<color=Title>重击·梦之童话的落幕</color>\n攻击范围内的目标，造成<color=Light>衍射伤害</color>。\n莉莉自身共鸣效率大于100%时，每超过1%的共鸣效率使该技能造成伤害的暴击提升0.5%，上限80%，并使造成的暴击伤害提升1%，上限160%。\n施放该技能期间，自身获得<color=Highlight>香尘</color>，持续6秒。施放延奏技能时，消耗<color=Highlight>香尘</color>并给队伍中的角色添加<color=Highlight>【斑白眠梦】</color>，每20秒可触发1次。\n施放该技能期间，不能切换角色。\n\n<color=Title>重击·编织的梦之魇影</color>\n<color=Highlight>绮梦香息</color>满时，长按<color=Highlight>普攻</color>，施放<color=Highlight>重击·编织的梦之魇影</color>，消耗全部<color=Highlight>绮梦香息</color>，并获得1层<color=Highlight>梦之庇佑</color>。技能期间莉莉持续牵引周围的目标，对周围目标造成<color=Light>衍射伤害</color>，每秒为队伍中所有角色回复生命值，持续2秒。\n施放<color=Highlight>重击·编织的梦之魇影</color>时，莉莉获得<color=Highlight>祈梦之愿</color>。\n施放<color=Highlight>重击·编织的梦之魇影</color>期间切换至其他角色则提前退出。\n技能期间莉莉持续获得<color=Highlight>梦铃的祷声</color>，并开始持续回复协奏能量，至多回复30点。\n<color=Highlight>梦铃的祷声</color>达到300点时，可以短按或按住<color=Highlight>普攻</color>提前打断<color=Highlight>重击·编织的梦之魇影</color>，施放<color=Highlight>重击·梦之魇影的终结</color>。<color=Highlight>重击·编织的梦之魇影</color>结束后，将会自动施放<color=Highlight>重击·梦之魇影的终结</color>。施放<color=Highlight>重击·梦之魇影的终结</color>后，消耗所有<color=Highlight>梦铃的祷声</color>。\n\n<color=Title>重击·梦之魇影的终结</color>\n攻击范围内的目标，造成<color=Light>衍射伤害</color>。\n莉莉自身共鸣效率大于100%时，每超过1%的共鸣效率使该技能造成伤害的暴击提升0.5%，上限80%，并使造成的暴击伤害提升1%，上限160%。\n施放该技能期间，自身获得<color=Highlight>香尘</color>，持续6秒。施放延奏技能时，消耗<color=Highlight>香尘</color>并给队伍中的角色添加<color=Highlight>【斑白眠梦】</color>，每20秒可触发1次。\n施放该技能期间，不能切换角色。\n\n<color=Title>斑白眠梦</color>\n持续30秒。\n若该角色为队伍中登场角色且可响应同奏时，队伍每拥有1层<color=Highlight>【同奏增益】</color>，该角色提升攻击，莉莉自身共鸣效率大于190%时，每超过1%的共鸣效率计算为0.1%的攻击提升，上限7%，最多对4层<color=Highlight>【同奏增益】</color>生效。\n队伍中的登场角色提升声骸技能暴击和声骸技能暴击伤害，莉莉的共鸣效率大于190%时，每超过0.7%的共鸣效率计算为0.1%的声骸暴击提升，上限10%；每超过0.7%的共鸣效率计算为0.2%的声骸暴击伤害提升，上限20%。\n队伍中所有角色抗打断提升。\n\n<color=Title>梦之庇佑</color>\n施放<color=Highlight>重击·编织的梦之童话</color>或<color=Highlight>重击·编织的梦之魇影</color>时，获得1层<color=Highlight>梦之庇佑</color>。<color=Highlight>梦之庇佑</color>上限为1层。<color=Highlight>重击·梦之童话的落幕</color>或<color=Highlight>重击·梦之魇影的终结</color>结束时，移除<color=Highlight>梦之庇佑</color>。<color=Highlight>重击·编织的梦之童话</color>或<color=Highlight>重击·编织的梦之魇影</color>被打断时，也会移除<color=Highlight>梦之庇佑</color>。受到敌方怪物攻击造成的伤害时，可消耗1层<color=Highlight>梦之庇佑</color>，使自身免疫打断且受到伤害降低60%，持续1秒。该效果每秒可触发1次。\n\n<color=Title>祈梦之愿</color>\n每25秒可获得1次。\n拥有<color=Highlight>祈梦之愿</color>时，此次<color=Highlight>重击·编织的梦之童话</color>或<color=Highlight>重击·编织的梦之魇影</color>消耗<color=Highlight>祈梦之愿</color>将提供的治疗量提升400%。",
+          "description": "<color=Title>绮梦香息</color>\n上限300点。\n<color=Highlight>普攻</color>、<color=Highlight>空中攻击</color>和<color=Highlight>闪避反击</color>造成伤害时，回复<color=Highlight>绮梦香息</color>。\n施放<color=Highlight>共鸣技能·美梦调和</color>和<color=Highlight>共鸣技能·梦魇调和</color>后，回复130点<color=Highlight>绮梦香息</color>。\n施放<color=Highlight>变奏技能·永绽</color>后，回复130点<color=Highlight>绮梦香息</color>。\n\n<color=Title>梦铃的祷声</color>\n上限300点。\n<color=Highlight>重击·编织的梦之童话</color>、<color=Highlight>重击·编织的梦之魇影</color>期间可持续获得。未被消耗的<color=Highlight>梦铃的祷声</color>会被转换为同等值的<color=Highlight>绮梦香息</color>。\n\n<color=Title>重击·编织的梦之童话</color>\n<color=Highlight>绮梦香息</color>满时，长按<color=Highlight>普攻</color>，施放<color=Highlight>重击·编织的梦之童话</color>，消耗全部<color=Highlight>绮梦香息</color>，并获得1层<color=Highlight>梦之庇佑</color>。技能期间莉莉牵引周围的目标，持续对周围目标造成<color=Light>衍射伤害</color>，每秒为队伍中所有角色回复生命值，持续2秒。\n施放<color=Highlight>重击·编织的梦之童话</color>时，莉莉获得<color=Highlight>祈梦之愿</color>。\n施放<color=Highlight>重击·编织的梦之童话</color>期间切换至其他角色则提前退出。\n技能期间莉莉持续获得<color=Highlight>梦铃的祷声</color>，并开始持续回复协奏能量，至多回复30点。\n<color=Highlight>梦铃的祷声</color>达到300点时，可以短按或按住<color=Highlight>普攻</color>提前打断<color=Highlight>重击·编织的梦之童话</color>，施放<color=Highlight>重击·梦之童话的落幕</color>。<color=Highlight>重击·编织的梦之童话</color>结束后，将会自动施放<color=Highlight>重击·梦之童话的落幕</color>。施放<color=Highlight>重击·梦之童话的落幕</color>后，消耗所有<color=Highlight>梦铃的祷声</color>。\n\n<color=Title>重击·梦之童话的落幕</color>\n攻击范围内的目标，造成<color=Light>衍射伤害</color>。\n莉莉自身共鸣效率大于100%时，每超过1%的共鸣效率使该技能造成伤害的暴击提升0.5%，上限80%，并使造成的暴击伤害提升1%，上限160%。\n施放该技能期间，自身获得<color=Highlight>香尘</color>，持续6秒。施放延奏技能时，消耗<color=Highlight>香尘</color>并给队伍中的角色添加<color=Highlight>【斑白眠梦】</color>，每20秒可触发1次。\n施放该技能期间，不能切换角色。\n\n<color=Title>重击·编织的梦之魇影</color>\n<color=Highlight>绮梦香息</color>满时，长按<color=Highlight>普攻</color>，施放<color=Highlight>重击·编织的梦之魇影</color>，消耗全部<color=Highlight>绮梦香息</color>，并获得1层<color=Highlight>梦之庇佑</color>。技能期间莉莉持续牵引周围的目标，对周围目标造成<color=Light>衍射伤害</color>，每秒为队伍中所有角色回复生命值，持续2秒。\n施放<color=Highlight>重击·编织的梦之魇影</color>时，莉莉获得<color=Highlight>祈梦之愿</color>。\n施放<color=Highlight>重击·编织的梦之魇影</color>期间切换至其他角色则提前退出。\n技能期间莉莉持续获得<color=Highlight>梦铃的祷声</color>，并开始持续回复协奏能量，至多回复30点。\n<color=Highlight>梦铃的祷声</color>达到300点时，可以短按或按住<color=Highlight>普攻</color>提前打断<color=Highlight>重击·编织的梦之魇影</color>，施放<color=Highlight>重击·梦之魇影的终结</color>。<color=Highlight>重击·编织的梦之魇影</color>结束后，将会自动施放<color=Highlight>重击·梦之魇影的终结</color>。施放<color=Highlight>重击·梦之魇影的终结</color>后，消耗所有<color=Highlight>梦铃的祷声</color>。\n\n<color=Title>重击·梦之魇影的终结</color>\n攻击范围内的目标，造成<color=Light>衍射伤害</color>。\n莉莉自身共鸣效率大于100%时，每超过1%的共鸣效率使该技能造成伤害的暴击提升0.5%，上限80%，并使造成的暴击伤害提升1%，上限160%。\n施放该技能期间，自身获得<color=Highlight>香尘</color>，持续6秒。施放延奏技能时，消耗<color=Highlight>香尘</color>并给队伍中的角色添加<color=Highlight>【斑白眠梦】</color>，每20秒可触发1次。\n施放该技能期间，不能切换角色。\n\n<color=Title>斑白眠梦</color>\n持续30秒。\n若该角色为队伍中登场角色且可响应同奏时，队伍每拥有1层<color=Highlight>【同奏增益】</color>，该角色提升攻击，莉莉自身共鸣效率大于190%时，每超过1%的共鸣效率计算为0.1%的攻击提升，上限7%，最多对4层<color=Highlight>【同奏增益】</color>生效。\n队伍中登场角色造成的声骸技能伤害的暴击和暴击伤害提升：莉莉自身共鸣效率大于190%时，每超过0.7%的共鸣效率计算为0.1%的声骸技能伤害的暴击提升，上限10%；每超过0.7%的共鸣效率计算为0.2%的声骸技能伤害的暴击伤害提升，上限20%。\n队伍中所有角色抗打断提升。\n\n<color=Title>梦之庇佑</color>\n施放<color=Highlight>重击·编织的梦之童话</color>或<color=Highlight>重击·编织的梦之魇影</color>时，获得1层<color=Highlight>梦之庇佑</color>。<color=Highlight>梦之庇佑</color>上限为1层。<color=Highlight>重击·梦之童话的落幕</color>或<color=Highlight>重击·梦之魇影的终结</color>结束时，移除<color=Highlight>梦之庇佑</color>。<color=Highlight>重击·编织的梦之童话</color>或<color=Highlight>重击·编织的梦之魇影</color>被打断时，也会移除<color=Highlight>梦之庇佑</color>。受到敌方怪物攻击造成的伤害时，可消耗1层<color=Highlight>梦之庇佑</color>，使自身免疫打断且受到伤害降低60%，持续1秒。该效果每秒可触发1次。\n\n<color=Title>祈梦之愿</color>\n每25秒可获得1次。\n拥有<color=Highlight>祈梦之愿</color>时，此次<color=Highlight>重击·编织的梦之童话</color>或<color=Highlight>重击·编织的梦之魇影</color>消耗<color=Highlight>祈梦之愿</color>将提供的治疗量提升400%。",
           "iconUrl": "",
           "id": 0,
           "name": "花满梦土",
@@ -22390,6 +22823,439 @@
         "weaponIcon": "",
         "weaponId": 21030076,
         "weaponName": "安魂",
+        "weaponStarLevel": 5,
+        "weaponType": 3
+      }
+    }
+  },
+  {
+    "chainList": [
+      {
+        "description": "露希尔施放<color=Highlight>共鸣解放·钓个大的</color>时，为附近队伍中所有角色附加<color=Highlight>塑心·同调</color>和<color=Highlight>塑心·追缉</color>。\n露希尔每次脱离战斗状态或恢复意识后，处于非战斗状态达到4秒时，使自身下一次的<color=Highlight>拔枪·完美</color>获得以下效果：最后一击命中目标时，额外附加一段1450%偏谐系数的<color=Light>衍射伤害</color>，此次伤害视为震谐伤害，且不受目标的<color=Highlight>【偏谐值】</color>影响。\n每次通过<color=Highlight>普攻·逐浪同行</color>命中目标回复<color=Highlight>【塑心】</color>时，露希尔获得1层<color=Highlight>回音庇护</color>。",
+        "iconUrl": "",
+        "name": "速射决斗",
+        "order": 1,
+        "unlocked": true
+      },
+      {
+        "description": "每次附近队伍中的角色为目标附加<color=Highlight>【恒谐·偏移】</color>或<color=Highlight>【震谐·偏移】</color>时，露希尔为该角色附加<color=Highlight>塑心·奇袭</color>。施放<color=Highlight>变奏技能·午时已至</color>或<color=Highlight>共鸣解放·钓个大的</color>时，自身获得<color=Highlight>塑心·奇袭</color>。\n<color=Highlight>塑心·奇袭</color>持续30秒。角色同时拥有<color=Highlight>收杆准备</color>和<color=Highlight>塑心·奇袭</color>时，自身的<color=Highlight>偏谐值累积效率</color>提升20%，暴击伤害提升：露希尔自身共鸣效率大于100%时，每超过1%的共鸣效率使造成伤害的暴击伤害提升0.25%，上限40%。",
+        "iconUrl": "",
+        "name": "我心我念",
+        "order": 2,
+        "unlocked": true
+      },
+      {
+        "description": "露希尔每次脱离战斗状态或恢复意识后，处于非战斗状态达到4秒时，使自身下一次施放<color=Highlight>共鸣解放·钓个大的</color>时获得以下效果：\n·回复自身55点协奏能量。\n·将<color=Highlight>【小莫比的守望】</color>回复至上限。\n·在<color=Highlight>共鸣解放·钓个大的</color>消耗<color=Highlight>【塑心】</color>前，将<color=Highlight>【塑心】</color>回复至上限，并记录本次回复的点数。若本次回复的点数大于0，则回复完成后立即扣除1次自身生命上限15%的生命值（最少保留1点生命值），此后每隔0.5秒扣除1次，总扣除次数等于本次回复的点数。",
+        "iconUrl": "",
+        "name": "暴雨尽头的守望",
+        "order": 3,
+        "unlocked": true
+      },
+      {
+        "description": "<color=Highlight>共鸣技能·抛竿技巧</color>为附近队伍中所有角色回复生命值时，该效果的治疗量提升50%。\n\n共鸣链<color=Highlight>速射决斗</color>额外附加的震谐伤害的伤害倍率提升30%。\n露希尔解锁<color=Highlight>快蓄</color>效果：施放<color=Highlight>重击·抛竿技巧</color>时，若拥有<color=Highlight>快蓄</color>，则该次蓄力至<color=Highlight>拔枪·完美</color>的时间大幅缩短，且蓄力完成后必定触发<color=Highlight>拔枪·完美</color>，触发时消耗<color=Highlight>快蓄</color>，使该次<color=Highlight>拔枪·完美</color>最后一击命中目标时也触发共鸣链<color=Highlight>速射决斗</color>的震谐伤害。\n\n<color=Title>快蓄获取规则</color>\n上限1层。\n共鸣链<color=Highlight>速射决斗</color>额外附加的震谐伤害击杀目标时，若露希尔拥有<color=Highlight>快蓄</color>的可获取次数，则消耗1次<color=Highlight>快蓄</color>的可获取次数，获得<color=Highlight>快蓄</color>，每1秒可触发1次。\n露希尔每次脱离战斗状态或恢复意识后，处于非战斗状态达到4秒时，获得2次<color=Highlight>快蓄</color>的可获取次数，上限2次，并失去<color=Highlight>快蓄</color>。",
+        "iconUrl": "",
+        "name": "比落日更远",
+        "order": 4,
+        "unlocked": true
+      },
+      {
+        "description": "露希尔自身共鸣效率大于100%时，每超过1%的共鸣效率使<color=Highlight>普攻·逐浪同行</color>造成伤害的暴击提升0.5%，上限80%，并使造成的衍射伤害提升0.25%，上限40%。",
+        "iconUrl": "",
+        "name": "伙伴的默契",
+        "order": 5,
+        "unlocked": true
+      },
+      {
+        "description": "<color=Highlight>共鸣解放·钓个大的</color>的伤害倍率提升40%。\n露希尔自身共鸣效率大于100%时，每超过1%的共鸣效率使<color=Highlight>共鸣解放·钓个大的</color>造成伤害的暴击伤害提升3.125%，上限500%。\n露希尔每次脱离战斗状态或恢复意识后，处于非战斗状态达到4秒时，每0.2秒回复共鸣能量上限10%的共鸣能量。进入战斗状态时，失去该效果。",
+        "iconUrl": "",
+        "name": "我所坚信的",
+        "order": 6,
+        "unlocked": true
+      }
+    ],
+    "level": 90,
+    "phantomData": {
+      "cost": 12,
+      "equipPhantomList": [
+        {
+          "cost": 3,
+          "fetterDetail": {
+            "firstDescription": "",
+            "groupId": 0,
+            "iconUrl": "",
+            "name": "心怀明日之誓",
+            "num": 5,
+            "secondDescription": ""
+          },
+          "level": 25,
+          "mainProps": [
+            {
+              "attributeName": "共鸣效率",
+              "attributeValue": "32%",
+              "iconUrl": ""
+            },
+            {
+              "attributeName": "攻击",
+              "attributeValue": "100",
+              "iconUrl": ""
+            }
+          ],
+          "subProps": [
+            {
+              "attributeName": "生命",
+              "attributeValue": "11.6%"
+            },
+            {
+              "attributeName": "生命",
+              "attributeValue": "580"
+            },
+            {
+              "attributeName": "暴击",
+              "attributeValue": "10.5%"
+            },
+            {
+              "attributeName": "暴击伤害",
+              "attributeValue": "21.0%"
+            },
+            {
+              "attributeName": "共鸣解放伤害加成",
+              "attributeValue": "11.6%"
+            }
+          ],
+          "phantomProp": {
+            "cost": 3,
+            "iconUrl": "",
+            "name": "沉舰圣女·破损",
+            "phantomId": 6000235,
+            "phantomPropId": 0,
+            "quality": 5,
+            "skillDescription": ""
+          },
+          "quality": 5
+        },
+        {
+          "cost": 1,
+          "fetterDetail": {
+            "firstDescription": "",
+            "groupId": 0,
+            "iconUrl": "",
+            "name": "心怀明日之誓",
+            "num": 5,
+            "secondDescription": ""
+          },
+          "level": 25,
+          "mainProps": [
+            {
+              "attributeName": "生命",
+              "attributeValue": "22.8%",
+              "iconUrl": ""
+            },
+            {
+              "attributeName": "生命",
+              "attributeValue": "2280",
+              "iconUrl": ""
+            }
+          ],
+          "subProps": [
+            {
+              "attributeName": "生命",
+              "attributeValue": "11.6%"
+            },
+            {
+              "attributeName": "暴击",
+              "attributeValue": "10.5%"
+            },
+            {
+              "attributeName": "共鸣效率",
+              "attributeValue": "12.4%"
+            },
+            {
+              "attributeName": "暴击伤害",
+              "attributeValue": "21.0%"
+            },
+            {
+              "attributeName": "共鸣解放伤害加成",
+              "attributeValue": "11.6%"
+            }
+          ],
+          "phantomProp": {
+            "cost": 1,
+            "iconUrl": "",
+            "name": "爆爆飞弹犬·破损",
+            "phantomId": 6000233,
+            "phantomPropId": 0,
+            "quality": 5,
+            "skillDescription": ""
+          },
+          "quality": 5
+        },
+        {
+          "cost": 1,
+          "fetterDetail": {
+            "firstDescription": "",
+            "groupId": 0,
+            "iconUrl": "",
+            "name": "心怀明日之誓",
+            "num": 5,
+            "secondDescription": ""
+          },
+          "level": 25,
+          "mainProps": [
+            {
+              "attributeName": "生命",
+              "attributeValue": "22.8%",
+              "iconUrl": ""
+            },
+            {
+              "attributeName": "生命",
+              "attributeValue": "2280",
+              "iconUrl": ""
+            }
+          ],
+          "subProps": [
+            {
+              "attributeName": "生命",
+              "attributeValue": "11.6%"
+            },
+            {
+              "attributeName": "生命",
+              "attributeValue": "580"
+            },
+            {
+              "attributeName": "共鸣效率",
+              "attributeValue": "12.4%"
+            },
+            {
+              "attributeName": "暴击伤害",
+              "attributeValue": "21.0%"
+            },
+            {
+              "attributeName": "共鸣解放伤害加成",
+              "attributeValue": "11.6%"
+            }
+          ],
+          "phantomProp": {
+            "cost": 1,
+            "iconUrl": "",
+            "name": "雷迪欧LDR600",
+            "phantomId": 6000230,
+            "phantomPropId": 0,
+            "quality": 5,
+            "skillDescription": ""
+          },
+          "quality": 5
+        },
+        {
+          "cost": 1,
+          "fetterDetail": {
+            "firstDescription": "",
+            "groupId": 0,
+            "iconUrl": "",
+            "name": "心怀明日之誓",
+            "num": 5,
+            "secondDescription": ""
+          },
+          "level": 25,
+          "mainProps": [
+            {
+              "attributeName": "生命",
+              "attributeValue": "22.8%",
+              "iconUrl": ""
+            },
+            {
+              "attributeName": "生命",
+              "attributeValue": "2280",
+              "iconUrl": ""
+            }
+          ],
+          "subProps": [
+            {
+              "attributeName": "生命",
+              "attributeValue": "11.6%"
+            },
+            {
+              "attributeName": "生命",
+              "attributeValue": "580"
+            },
+            {
+              "attributeName": "共鸣效率",
+              "attributeValue": "12.4%"
+            },
+            {
+              "attributeName": "暴击伤害",
+              "attributeValue": "21.0%"
+            },
+            {
+              "attributeName": "共鸣解放伤害加成",
+              "attributeValue": "11.6%"
+            }
+          ],
+          "phantomProp": {
+            "cost": 1,
+            "iconUrl": "",
+            "name": "深掘者",
+            "phantomId": 6000226,
+            "phantomPropId": 0,
+            "quality": 5,
+            "skillDescription": ""
+          },
+          "quality": 5
+        },
+        {
+          "cost": 1,
+          "fetterDetail": {
+            "firstDescription": "",
+            "groupId": 0,
+            "iconUrl": "",
+            "name": "心怀明日之誓",
+            "num": 5,
+            "secondDescription": ""
+          },
+          "level": 25,
+          "mainProps": [
+            {
+              "attributeName": "生命",
+              "attributeValue": "22.8%",
+              "iconUrl": ""
+            },
+            {
+              "attributeName": "生命",
+              "attributeValue": "2280",
+              "iconUrl": ""
+            }
+          ],
+          "subProps": [
+            {
+              "attributeName": "生命",
+              "attributeValue": "11.6%"
+            },
+            {
+              "attributeName": "生命",
+              "attributeValue": "580"
+            },
+            {
+              "attributeName": "共鸣效率",
+              "attributeValue": "12.4%"
+            },
+            {
+              "attributeName": "暴击伤害",
+              "attributeValue": "21.0%"
+            },
+            {
+              "attributeName": "共鸣解放伤害加成",
+              "attributeValue": "11.6%"
+            }
+          ],
+          "phantomProp": {
+            "cost": 1,
+            "iconUrl": "",
+            "name": "巡掘矿工",
+            "phantomId": 6000228,
+            "phantomPropId": 0,
+            "quality": 5,
+            "skillDescription": ""
+          },
+          "quality": 5
+        }
+      ]
+    },
+    "role": {
+      "acronym": "",
+      "attributeId": 5,
+      "attributeName": "衍射",
+      "breach": 6,
+      "isMainRole": false,
+      "level": 90,
+      "roleIconUrl": "",
+      "roleId": 1513,
+      "roleName": "露希尔",
+      "rolePicUrl": "",
+      "starLevel": 5,
+      "weaponTypeId": 3,
+      "weaponTypeName": "佩枪",
+      "iconUrl": ""
+    },
+    "skillList": [
+      {
+        "level": 10,
+        "skill": {
+          "description": "<color=Title>普攻·抛竿技巧</color>\n使用黑石钓竿进行最多3段的连续攻击，造成<color=Light>衍射伤害</color>。\n施放<color=Highlight>普攻·抛竿技巧第3段</color>时，露希尔为附近队伍中所有角色回复生命值。\n\n<color=Title>重击·抛竿技巧</color>\n按住<color=Highlight>普攻</color>，露希尔消耗耐力进入蓄力姿态。松开<color=Highlight>普攻</color>时，根据蓄力的时间，产生以下效果：\n·蓄力一定时间内松开：触发<color=Highlight>拔枪·闪击</color>效果，造成<color=Light>衍射伤害</color>。\n·蓄力一定时间后松开：触发<color=Highlight>拔枪·完美</color>效果，造成<color=Light>衍射伤害</color>。\n·蓄力超过一定时间后松开：触发<color=Highlight>拔枪·过蓄</color>效果，造成<color=Light>衍射伤害</color>。\n蓄力过久后，露希尔会自动触发<color=Highlight>拔枪·过蓄</color>效果。\n\n<color=Title>空中攻击·抛竿技巧</color>\n消耗耐力进行空中下落攻击，造成<color=Light>衍射伤害</color>。\n\n<color=Title>闪避反击·抛竿技巧</color>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Light>衍射伤害</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·抛竿技巧第3段</color>。",
+          "iconUrl": "",
+          "id": 0,
+          "name": "愿者上钩",
+          "type": "常态攻击"
+        }
+      },
+      {
+        "level": 10,
+        "skill": {
+          "description": "<color=Title>共鸣技能·抛竿技巧</color>\n露希尔向前爪击，造成<color=Light>衍射伤害</color>，同时激发黑石心脏的能量，为自身回复生命上限30%的生命值（不受治疗效果加成影响），并为附近队伍中所有角色回复生命值。\n施放<color=Highlight>共鸣技能·抛竿技巧</color>后的一定时间内，若自身的<color=Highlight>“暴雨季·赝拓”</color>正在生效，按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·逐浪同行第1段</color>。",
+          "iconUrl": "",
+          "id": 0,
+          "name": "决斗技巧",
+          "type": "共鸣技能"
+        }
+      },
+      {
+        "level": 10,
+        "skill": {
+          "description": "露希尔召唤石龙破空咬碎目标，造成<color=Light>衍射伤害</color>。\n可在低空中施放。\n露希尔自身共鸣效率大于100%时，每超过1%的共鸣效率使该技能造成伤害的暴击提升0.5%，上限80%，并使造成的衍射伤害提升0.75%，上限120%。\n施放时，消耗所有<color=Highlight>【黑石塑能】</color>。\n施放期间，若<color=Highlight>【塑心】</color>满4点，将消耗所有的<color=Highlight>【塑心】</color>点数，使附近队伍中所有角色获得<color=Highlight>收杆准备</color>，持续30秒。拥有<color=Highlight>收杆准备</color>的角色的<color=Highlight>偏谐值累积效率</color>提升50%。",
+          "iconUrl": "",
+          "id": 0,
+          "name": "钓个大的",
+          "type": "共鸣解放"
+        }
+      },
+      {
+        "level": 10,
+        "skill": {
+          "description": "露希尔英雄闪亮登场，造成<color=Light>衍射伤害</color>。施放时，进入<color=Highlight>抛竿技巧</color>形态，并为自身回复生命上限30%的生命值（不受治疗效果加成影响）。",
+          "iconUrl": "",
+          "id": 0,
+          "name": "午时已至",
+          "type": "变奏技能"
+        }
+      },
+      {
+        "level": 10,
+        "skill": {
+          "description": "<color=Title>塑心·同调</color>\n附近队伍中的角色为目标附加<color=Highlight>【震谐·偏移】</color>或<color=Highlight>【恒谐·偏移】</color>时，露希尔为该角色附加<color=Highlight>塑心·同调</color>；若附加的是<color=Highlight>【恒谐·偏移】</color>，露希尔还会为附近队伍中所有角色附加<color=Highlight>塑心·同调</color>。\n<color=Highlight>塑心·同调</color>：持续30秒，当角色持有<color=Highlight>收杆准备</color>时，该角色的攻击提升：露希尔自身共鸣效率大于100%时，每超过0.8%的共鸣效率计算为0.1%的攻击提升，上限20%。\n\n<color=Title>塑心·追缉</color>\n附近队伍中的角色为目标附加<color=Highlight>【震谐·偏移】</color>或<color=Highlight>【恒谐·偏移】</color>时，露希尔为该角色附加<color=Highlight>塑心·追缉</color>。\n<color=Highlight>塑心·追缉</color>：持续30秒，当角色持有<color=Highlight>收杆准备</color>时，该角色的攻击提升：露希尔自身共鸣效率大于100%时，每超过0.8%的共鸣效率计算为0.1%的攻击提升，上限20%。\n\n<color=Title>抛竿技巧</color>\n露希尔初始处于<color=Highlight>抛竿技巧</color>形态。\n\n<color=Title>“暴雨季·赝拓”</color>\n<color=Highlight>【黑石塑能】</color>达到上限时，露希尔将展开<color=Highlight>“暴雨季·赝拓”</color>。露希尔透支黑石心脏的能量，制造小型仿制暴雨季，来为小莫比现身提供条件。\n自身的<color=Highlight>“暴雨季·赝拓”</color>生效期间：\n·露希尔可进入<color=Highlight>逐浪同行</color>形态，骑乘小莫比一同攻击目标。\n·<color=Highlight>共鸣技能·抛竿技巧</color>替换为<color=Highlight>普攻·逐浪同行</color>。\n·露希尔持续失去<color=Highlight>【黑石塑能】</color>。<color=Highlight>【黑石塑能】</color>归0时，结束<color=Highlight>“暴雨季·赝拓”</color>。\n\n<color=Title>逐浪同行</color>\n自身的<color=Highlight>“暴雨季·赝拓”</color>生效期间，露希尔处于<color=Highlight>抛竿技巧</color>形态时，可通过以下方式进入<color=Highlight>逐浪同行</color>形态：\n·短按<color=Highlight>跳跃</color>。\n·按下<color=Highlight>共鸣技能</color>，施放<color=Highlight>普攻·逐浪同行第1段</color>。\n<color=Highlight>逐浪同行</color>形态期间：\n·露希尔基础移动方式改变。\n·<color=Highlight>普攻·抛竿技巧</color>替换为<color=Highlight>普攻·逐浪同行</color>。\n以下情况会退出<color=Highlight>逐浪同行</color>形态：\n·<color=Highlight>“暴雨季·赝拓”</color>结束。\n·短按<color=Highlight>跳跃</color>，施放<color=Highlight>普攻·小莫比的震击</color>。\n·处于非战斗状态时切换至其他角色。\n·受击，触发特定场景交互或使用探索工具。\n\n<color=Title>普攻·逐浪同行</color>\n自身的<color=Highlight>“暴雨季·赝拓”</color>生效期间，可通过以下方式施放<color=Highlight>普攻·逐浪同行</color>：\n·露希尔处于<color=Highlight>抛竿技巧</color>形态期间，按下<color=Highlight>共鸣技能</color>。\n·露希尔处于<color=Highlight>逐浪同行</color>形态期间，按下<color=Highlight>普攻</color>或<color=Highlight>共鸣技能</color>。\n骑乘小莫比进行最多3段的连续攻击，造成<color=Light>衍射伤害</color>。可在空中施放。\n露希尔处于<color=Highlight>逐浪同行</color>形态期间，闪避后一定时间内按下<color=Highlight>普攻</color>或<color=Highlight>共鸣技能</color>，将会施放<color=Highlight>普攻·逐浪同行第2段</color>。\n施放<color=Highlight>普攻·逐浪同行第3段</color>后，露希尔退出<color=Highlight>逐浪同行</color>形态；此后一定时间内按下<color=Highlight>普攻</color>，将会再次进入<color=Highlight>逐浪同行</color>形态并施放<color=Highlight>普攻·逐浪同行第1段</color>。\n\n<color=Title>普攻·小莫比的震击</color>\n露希尔处于<color=Highlight>逐浪同行</color>形态期间，短按<color=Highlight>跳跃</color>施放。露希尔从小莫比上跳下，造成<color=Light>衍射伤害</color>。\n施放时，露希尔退出<color=Highlight>逐浪同行</color>形态。\n\n<color=Title>震谐响应·压弹入膛</color>\n露希尔对范围内处于<color=Highlight>【震谐·干涉】</color>状态的目标造成<color=Light>衍射伤害</color>，此次伤害视为<color=Highlight>震谐伤害</color>。\n\n<color=Title>恒谐响应·压弹入膛</color>\n露希尔对范围内处于<color=Highlight>【恒谐·干涉】</color>状态的目标造成<color=Light>衍射伤害</color>，此次伤害视为<color=Highlight>恒谐伤害</color>。\n\n<color=Title>小莫比的协助</color>\n露希尔施放<color=Highlight>延奏技能·路见不平</color>后，会在特定情况下周期性的召唤小莫比，对目标造成<color=Light>衍射伤害</color>，此次伤害视为<color=Highlight>延奏技能伤害</color>。\n\n<color=Title>【黑石塑能】获取规则</color>\n上限100点。\n自身的<color=Highlight>“暴雨季·赝拓”</color>未生效时：\n·施放<color=Highlight>普攻·抛竿技巧</color>和<color=Highlight>闪避反击·抛竿技巧</color>期间，回复<color=Highlight>【黑石塑能】</color>。\n·施放<color=Highlight>共鸣技能·抛竿技巧</color>期间，回复50点<color=Highlight>【黑石塑能】</color>。\n·施放<color=Highlight>变奏技能·午时已至</color>时，回复50点<color=Highlight>【黑石塑能】</color>。\n·露希尔是队伍中登场角色时，每秒失去5点<color=Highlight>【黑石塑能】</color>。施放<color=Highlight>普攻·抛竿技巧</color>、<color=Highlight>闪避反击·抛竿技巧</color>、<color=Highlight>共鸣技能·抛竿技巧</color>或<color=Highlight>变奏技能·午时已至</color>时，4秒内不再因该效果失去<color=Highlight>【黑石塑能】</color>。\n·露希尔不是队伍中登场角色时，每秒失去5点<color=Highlight>【黑石塑能】</color>。\n自身的<color=Highlight>“暴雨季·赝拓”</color>生效期间：\n·每秒失去10点<color=Highlight>【黑石塑能】</color>。\n·回复<color=Highlight>【塑心】</color>时，露希尔进入<color=Highlight>此心长明</color>状态，持续3秒，期间上一个效果失效。\n\n<color=Title>【塑心】获取规则</color>\n上限4点。\n露希尔<color=Highlight>普攻·逐浪同行第1、2段</color>攻击命中目标时，若<color=Highlight>【塑心】</color>点数小于4点，则回复1点<color=Highlight>【塑心】</color>，随后扣除自身生命上限15%的生命值（最少保留1点生命值）。\n<color=Highlight>普攻·逐浪同行第3段</color>：\n·技能期间鱼群攻击首次命中目标时，若露希尔为队伍中登场角色，且<color=Highlight>【塑心】</color>点数小于4点，则回复1点<color=Highlight>【塑心】</color>。\n·技能期间导弹命中目标时，若<color=Highlight>【塑心】</color>点数小于4点，则回复1点<color=Highlight>【塑心】</color>，随后扣除自身生命上限15%的生命值（最少保留1点生命值）。\n露希尔不是队伍中登场角色时，每3秒失去1点<color=Highlight>【塑心】</color>；露希尔是队伍中登场角色时，暂停计时，切换至其他角色时重置计时。\n\n<color=Title>【小莫比的守望】获取规则</color>\n<color=Highlight>【小莫比的守望】</color>的上限为露希尔生命上限的31.5%。\n露希尔<color=Highlight>普攻·逐浪同行</color>命中目标，因<color=Highlight>【塑心】</color>点数小于4点而扣除生命值时，本次扣除的生命值将按70%的比例转化为<color=Highlight>【小莫比的守望】</color>。\n<color=Highlight>【小莫比的守望】</color>可替露希尔承受伤害。露希尔同时拥有护盾和<color=Highlight>【小莫比的守望】</color>时，受到伤害时优先消耗护盾。\n每次<color=Highlight>【小莫比的守望】</color>替露希尔承受伤害，或小莫比通过<color=Highlight>小莫比的协助</color>消耗<color=Highlight>【小莫比的守望】</color>提供治疗时，露希尔会将消耗的<color=Highlight>【小莫比的守望】</color>按照10%的比例转换成对自身的治疗（不受治疗效果加成影响）。\n展开<color=Highlight>“暴雨季·赝拓”</color>时，露希尔会消耗所有的<color=Highlight>【小莫比的守望】</color>，并将消耗的<color=Highlight>【小莫比的守望】</color>按照50%的比例转换成对自身的治疗（不受治疗效果加成影响）。\n\n<color=Title>【回音庇护】获取规则</color>\n上限1层。\n展开<color=Highlight>“暴雨季·赝拓”</color>时，露希尔获得1层<color=Highlight>回音庇护</color>。\n受到敌方怪物攻击造成的伤害时，可消耗1层<color=Highlight>回音庇护</color>，使自身免疫打断且受到伤害降低10%，持续1秒。该效果每秒可触发1次。",
+          "iconUrl": "",
+          "id": 0,
+          "name": "暴雨将至",
+          "type": "共鸣回路"
+        }
+      },
+      {
+        "level": 1,
+        "skill": {
+          "description": "队伍中的角色全伤害加深25%，持续30秒。露希尔为队伍中除露希尔以外的角色附加1层<color=Highlight>回音庇护</color>。\n\n施放时，重置并获得以下效果：\n·队伍中除露希尔以外的在场角色造成伤害时，会触发<color=Highlight>小莫比的协助</color>，露希尔召唤小莫比对目标进行攻击，造成<color=Light>衍射伤害</color>，并消耗17%上限的<color=Highlight>【小莫比的守望】</color>，为队伍中除露希尔以外的登场角色回复等量生命值（不受治疗效果加成影响）。\n·队伍中除露希尔以外的在场角色造成伤害后的10秒内，每隔4秒，若露希尔不是登场角色，可触发一次<color=Highlight>小莫比的协助</color>。<color=Highlight>小莫比的协助</color>造成的伤害不会触发该效果。\n·<color=Highlight>小莫比的协助</color>共可触发8次。\n·效果持续30秒，或持续至<color=Highlight>小莫比的协助</color>达到最大触发次数。",
+          "iconUrl": "",
+          "id": 0,
+          "name": "路见不平",
+          "type": "延奏技能"
+        }
+      },
+      {
+        "level": 1,
+        "skill": {
+          "description": "露希尔拥有响应<color=Highlight>【震谐·干涉】</color>和<color=Highlight>【恒谐·干涉】</color>的能力。\n\n响应<color=Highlight>【震谐·干涉】</color>：队伍中的角色对目标造成<color=Highlight>【谐度破坏】</color>伤害并使其进入<color=Highlight>【震谐·干涉】</color>状态时，露希尔将施放<color=Highlight>震谐响应·压弹入膛</color>，同一目标每8秒仅可受到1次该伤害。\n\n响应<color=Highlight>【恒谐·干涉】</color>：拥有响应<color=Highlight>【恒谐·干涉】</color>能力的角色对处于<color=Highlight>【恒谐·干涉】</color>状态下的目标造成伤害时，移除1层<color=Highlight>【恒谐·干涉】</color>，同一目标每1秒最多触发1次；\n附近队伍中的角色通过此方式移除<color=Highlight>【恒谐·干涉】</color>时，露希尔自身将施放<color=Highlight>恒谐响应·压弹入膛</color>，造成<color=Highlight>【恒谐伤害】</color>，响应<color=Highlight>【恒谐·干涉】</color>时造成的伤害无法移除<color=Highlight>【恒谐·干涉】</color>。\n\n此外，目标<color=Highlight>【偏谐值】</color>满时，露希尔可对其施放<color=Highlight>【谐度破坏】</color>。施放时，露希尔进入<color=Highlight>抛竿技巧</color>形态。",
+          "iconUrl": "",
+          "id": 0,
+          "name": "压弹入膛",
+          "type": "谐度破坏"
+        }
+      }
+    ],
+    "weaponData": {
+      "breach": 6,
+      "level": 90,
+      "resonLevel": 5,
+      "weapon": {
+        "weaponEffectName": "生命提升24%。施放共鸣解放时，回复自身16点协奏能量，每20秒可触发1次。每次扣除自身至少10%生命上限的生命时，使自身获得【残耀】，持续10秒，最多叠加3层。拥有3层【残耀】时，消耗所有【残耀】，使附近队伍中所有角色攻击提升40%，持续30秒。同名效果之间不可叠加。",
+        "weaponIcon": "",
+        "weaponId": 21030086,
+        "weaponName": "喵呜",
         "weaponStarLevel": 5,
         "weaponType": 3
       }

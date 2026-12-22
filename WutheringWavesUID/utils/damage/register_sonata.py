@@ -1011,6 +1011,64 @@ class Sonata_茜染怀想之花(SonataAbstract):
             attr.add_atk_percent(_param(self.name, 2), title, "获得/响应同奏后攻击额外提升15%")
 
 
+class Sonata_血棘权欲之路(SonataAbstract):
+    name = "血棘权欲之路"
+
+    def do_teammate(self, attr: DamageAttribute, char_name: str = "", isGroup: bool = True):
+        title = f"{char_name}-合鸣效果-{self.name}" if char_name else f"合鸣效果-{self.name}"
+        if attr.char_template == temp_atk:
+            self.effect(attr, title)
+
+    def do_phase(
+        self,
+        attr: DamageAttribute,
+        role: RoleDetailData,
+        damage_func: list[str] | str,
+        isGroup: bool = False,
+        isHealing: bool = False,
+    ):
+        # 为自身提供治疗获得【止战】、为敌人添加【恒谐·偏移】获得【强欲】，两者齐备时施放延奏给下一位角色攻击提升。
+        # 增益属于下一位变奏登场的角色，持有者自身伤害条目不额外计入。
+        pass
+
+    def effect(self, attr: DamageAttribute, title: str):
+        if not attr.env_tune_concord:
+            return
+        attr.add_atk_percent(_param(self.name, 2), title, "延奏后下一位角色攻击提升40%")
+
+
+class Sonata_心怀明日之誓(SonataAbstract):
+    name = "心怀明日之誓"
+
+    def do_teammate(self, attr: DamageAttribute, char_name: str = "", isGroup: bool = True):
+        title = f"{char_name}-合鸣效果-{self.name}" if char_name else f"合鸣效果-{self.name}"
+        self.effect(attr, title)
+
+    def do_phase(
+        self,
+        attr: DamageAttribute,
+        role: RoleDetailData,
+        damage_func: list[str] | str,
+        isGroup: bool = False,
+        isHealing: bool = False,
+    ):
+        # 为队伍中角色提供治疗获得【薄暮】、扣除自身生命获得【破晓】
+        # 两者齐备时根据自身每0.1%共鸣效率使附近队伍中角色全属性伤害提升0.01%，上限25%。
+        if not isHealing:
+            return
+        title = f"合鸣效果-{self.name}"
+        self.effect(attr, title, holder_rate=attr.energy_regen)
+
+    def effect(self, attr: DamageAttribute, title: str, holder_rate: float | None = None):
+        # 队友持有者面板不可得，按共鸣效率达到上限假设；自身按实际共鸣效率计算。
+        value = _param(self.name, 3)
+        if holder_rate is not None:
+            value = min(value, holder_rate / _param(self.name, 1) * _param(self.name, 2))
+        if value <= 0:
+            return
+        attr.add_dmg_bonus(value, title, f"自身共鸣效率提升附近队伍全属性伤害,当前{value * 100:.2f}%")
+
+
 def finalize_sonata(attr: DamageAttribute):
     for ph_detail in attr.ph_detail or ():
         sonata = get_sonata(ph_detail.ph_name, ph_detail.ph_num)

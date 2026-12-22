@@ -767,6 +767,122 @@ class Char_1212(CharAbstract):
             attr.add_dmg_bonus(0.2, "景燃-四链", "队伍获盾,全属性加成20%,30秒")
 
 
+class Char_1213(CharAbstract):
+    id = 1213
+    teammate_equip = {
+        "sonata": "血棘权欲之路",
+        "echo": "波莱莫斯",
+        "weapon": {"id": 21050126},
+    }
+    name = "安娜"
+    starLevel = 5
+    teammate_states = {
+        "模态": {
+            "type": "enum",
+            "choices": ("自动", "震谐", "恒谐"),
+            "default": "自动",
+            "desc": "自动跟随主C的震谐/恒谐干涉；震谐有额外伤害加成，恒谐延奏额外普攻加深",
+        },
+        "嗜血层数": {
+            "type": "int",
+            "min": 0,
+            "max": 40,
+            "default": 40,
+            "desc": "黯月轮舞第4段消耗的嗜血层数，浴血每层伤害加成+1%（上限40%）；0层则无浴血",
+        },
+        "偏谐效率": {
+            "type": "int",
+            "min": 100,
+            "max": 400,
+            "default": 150,
+            "desc": "主C偏谐值累积效率：超100%每10%→谐度破坏增幅+8（上限40），恒谐二链额外+12（上限60）；默认150按满层",
+        },
+    }
+
+    def _do_buff(
+        self,
+        attr: DamageAttribute,
+        chain: int = 0,
+        resonLevel: int = 1,
+        isGroup: bool = True,
+        states: dict | None = None,
+    ):
+        states = states or {}
+        stacks = int(states.get("嗜血层数", 40))
+        mode = states.get("模态", "自动")
+        if mode == "自动":
+            mode = "恒谐" if attr.env_tune_concord else "震谐"
+        if stacks <= 0:
+            return
+
+        # 浴血：消耗的每层嗜血使下一位登场的角色伤害加成提升1%，上限40%，持续16秒
+        bonus = min(stacks, 40) * 0.01
+        title = "安娜-浴血"
+        msg = f"嗜血{stacks}层,浴血角色伤害加成提升{bonus * 100:.0f}%,持续16秒"
+        attr.add_dmg_bonus(bonus, title, msg)
+
+        # 二链-震谐：每消耗1层嗜血，浴血角色的伤害加成额外提升1%，最多额外40%
+        if chain >= 2 and mode == "震谐":
+            extra = min(stacks, 40) * 0.01
+            msg = f"震谐:消耗{stacks}层嗜血,浴血角色伤害加成额外提升{extra * 100:.0f}%"
+            attr.add_dmg_bonus(extra, "安娜-二链", msg)
+
+        # 浴血角色偏谐值累积效率超过100%后，每超过10%使谐度破坏增幅提升8点，上限40点，持续30秒
+        rate = max(float(states.get("偏谐效率", 150)) / 100, attr.off_tune_buildup_rate or 1.0)
+        over_ten = int(max(0.0, rate - 1.0) * 100 + 1e-6) // 10
+        if over_ten <= 0:
+            return
+
+        if mode == "恒谐" and attr.env_tune_concord:
+            boost = min(40, over_ten * 8)
+            msg = f"恒谐:偏谐效率超100%每10%谐度破坏增幅+8,当前+{boost}点"
+            attr.add_tune_break_boost(boost, title, msg)
+            if chain >= 2:
+                # 二链-恒谐：每超过10%偏谐效率使谐度破坏增幅额外提升12点，最多额外60点
+                extra = min(60, over_ten * 12)
+                msg = f"恒谐:偏谐效率超100%每10%谐度破坏增幅额外+12,当前+{extra}点"
+                attr.add_tune_break_boost(extra, "安娜-二链", msg)
+
+        if mode == "震谐" and attr.env_tune_rupture:
+            boost = min(40, over_ten * 8)
+            msg = f"震谐:偏谐效率超100%每10%谐度破坏增幅+8,当前+{boost}点"
+            attr.add_tune_break_boost(boost, title, msg)
+
+    def _do_outro(
+        self,
+        attr: DamageAttribute,
+        chain: int = 0,
+        resonLevel: int = 1,
+        isGroup: bool = True,
+        states: dict | None = None,
+    ):
+        states = states or {}
+        stacks = int(states.get("嗜血层数", 40))
+        mode = states.get("模态", "自动")
+        if mode == "自动":
+            mode = "恒谐" if attr.env_tune_concord else "震谐"
+
+        if mode == "恒谐":
+            title = "安娜-延奏技能"
+            msg = "恒谐:下一个登场的角色全伤害加深15%,持续16秒"
+            attr.add_dmg_deepen(0.15, title, msg)
+            if attr.char_damage == attack_damage:
+                msg = "恒谐:下一个登场的角色普攻伤害加深25%,持续16秒"
+                attr.add_dmg_deepen(0.25, title, msg)
+        elif attr.env_tune_rupture:
+            title = "安娜-延奏技能"
+            msg = "震谐:角色附加【震谐·偏移】后,全伤害加深提升至40%,持续16秒"
+            attr.add_dmg_deepen(0.40, title, msg)
+        else:
+            title = "安娜-延奏技能"
+            msg = "震谐:下一个登场的角色全伤害加深15%,持续16秒"
+            attr.add_dmg_deepen(0.15, title, msg)
+
+        # 六链：延奏使下一个登场的角色获得浴血时，该角色全伤害加深25%，持续16秒
+        if chain >= 6 and stacks > 0:
+            attr.add_dmg_deepen(0.25, "安娜-六链", "延奏获得浴血,全伤害加深25%,持续16秒")
+
+
 class Char_1301(CharAbstract):
     id = 1301
     name = "卡卡罗"
@@ -2101,6 +2217,98 @@ class Char_1512(CharAbstract):
         # 延奏技能-熏香绽放:队伍中的角色全伤害加深25%，持续30秒
         title = f"{self.name}-延奏技能"
         msg = "队伍中的角色全伤害加深25%，持续30秒"
+        attr.add_dmg_deepen(0.25, title, msg)
+
+
+class Char_1513(CharAbstract):
+    id = 1513
+    teammate_equip = {
+        "sonata": "心怀明日之誓",
+        "weapon": {"id": 21030086},
+    }
+    name = "露希尔"
+    starLevel = 5
+    teammate_states = {
+        "共效": {
+            "type": "int",
+            "min": 100,
+            "max": 400,
+            "default": 260,
+            "desc": "露希尔共鸣效率：超100%每1%→塑心攻击+0.1%（各上限20%），2链每1%→暴伤+0.25%（上限40%）",
+        },
+        "收杆准备": {
+            "type": "bool",
+            "default": True,
+            "desc": "共鸣解放消耗4点塑心后，全队获得收杆准备30秒：偏谐效率+50%，塑心攻击加成生效",
+        },
+        "塑心同调": {
+            "type": "bool",
+            "default": False,
+            "desc": "主C持有塑心·同调：收杆准备时攻击提升，共效超100%每0.8%→0.1%，上限20%",
+        },
+        "塑心追缉": {
+            "type": "bool",
+            "default": False,
+            "desc": "主C持有塑心·追缉：收杆准备时攻击提升，共效超100%每0.8%→0.1%，上限20%",
+        },
+        "塑心奇袭": {
+            "type": "bool",
+            "default": False,
+            "desc": "二链：主C同时持有收杆准备与塑心·奇袭时，偏谐效率+20%、暴伤+0.25%/1%共效（上限40%）",
+        },
+    }
+
+    def _do_buff(
+        self,
+        attr: DamageAttribute,
+        chain: int = 0,
+        resonLevel: int = 1,
+        isGroup: bool = True,
+        states: dict | None = None,
+    ):
+        states = states or {}
+        energy_regen = float(states.get("共效", 260)) / 100
+        ready = bool(states.get("收杆准备", True))
+        same = bool(states.get("塑心同调", False))
+        chase = bool(states.get("塑心追缉", False))
+        sneak = bool(states.get("塑心奇袭", False))
+        if not ready:
+            return
+
+        if attr.env_tune_concord or attr.env_tune_rupture:
+            same, chase, sneak = True, True, True  # 附加【恒谐】或【震谐】时持有塑心·同调/追缉/奇袭
+
+        # 共鸣解放：塑心满4点时消耗塑心，使附近队伍中所有角色获得收杆准备30秒，偏谐效率提升50%
+        attr.add_off_tune_buildup_rate(0.5, "露希尔-收杆准备", "附近队伍中所有角色偏谐效率提升50%,持续30秒")
+
+        # 塑心·同调/追缉：持有收杆准备时，露希尔共效超100%每0.8%→0.1%攻击，各上限20%
+        if attr.char_template == temp_atk:
+            per = min(0.20, max(0.0, (energy_regen - 1) * 100 / 0.8 * 0.001))
+            if per > 0 and same:
+                msg = f"共效{energy_regen * 100:.0f}%,攻击提升{per * 100:.1f}%"
+                attr.add_atk_percent(per, "露希尔-塑心·同调", msg)
+            if per > 0 and chase:
+                msg = f"共效{energy_regen * 100:.0f}%,攻击提升{per * 100:.1f}%"
+                attr.add_atk_percent(per, "露希尔-塑心·追缉", msg)
+
+        # 二链：同时拥有收杆准备和塑心·奇袭时，偏谐效率+20%，暴伤+0.25%/1%共效，上限40%
+        if chain >= 2 and sneak:
+            attr.add_off_tune_buildup_rate(0.2, "露希尔-二链", "收杆准备+塑心·奇袭:偏谐效率提升20%")
+            crit_dmg = min(0.40, max(0.0, (energy_regen - 1) * 100 * 0.0025))
+            if crit_dmg > 0:
+                msg = f"共效{energy_regen * 100:.0f}%,暴击伤害提升{crit_dmg * 100:.1f}%"
+                attr.add_crit_dmg(crit_dmg, "露希尔-二链", msg)
+
+    def _do_outro(
+        self,
+        attr: DamageAttribute,
+        chain: int = 0,
+        resonLevel: int = 1,
+        isGroup: bool = True,
+        states: dict | None = None,
+    ):
+        title = "露希尔-延奏技能"
+        msg = "队伍中的角色全伤害加深25%,持续30秒"
         attr.add_dmg_deepen(0.25, title, msg)
 
 

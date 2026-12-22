@@ -122,6 +122,7 @@ class DamageAttribute:
         crit_rate=0,
         crit_dmg=0,
         character_level=0,
+        enemy_defense_level=1,
         defense_reduction=0,
         defense_ignore=0,
         enemy_resistance=0.1,
@@ -160,6 +161,7 @@ class DamageAttribute:
         :param crit_rate: 暴击率 (例如 0.5 表示 50%)
         :param crit_dmg: 暴击伤害倍率 (例如 2.0 表示 200%)
         :param character_level: 角色等级
+        :param enemy_defense_level: 敌人防御级别
         :param defense_reduction: 减防百分比
         :param defense_ignore: 无视防御百分比
         :param enemy_resistance: 敌人抗性百分比
@@ -224,6 +226,8 @@ class DamageAttribute:
         self.crit_dmg = crit_dmg
         # 角色等级
         self.character_level = character_level
+        # 敌人防御级别
+        self.enemy_defense_level = enemy_defense_level
         # 减防百分比
         self.defense_reduction = defense_reduction
         # 无视防御百分比
@@ -290,6 +294,8 @@ class DamageAttribute:
         self.env_tune_rupture = False
         # 集谐·干涉
         self.env_tune_strain = False
+        # 恒谐·偏移
+        self.env_tune_concord = False
         # 骇破·干涉
         self.env_hack = False
         # 偏谐值累积效率 (初始100%)
@@ -315,6 +321,7 @@ class DamageAttribute:
 
         if enemy_resistance:
             self.add_enemy_resistance(enemy_resistance, "敌人抗性", f"{enemy_resistance:.0%}")
+        self.set_enemy_defense_level(enemy_defense_level)
         self.set_enemy_level(enemy_level)
 
     def __str__(self):
@@ -350,6 +357,7 @@ class DamageAttribute:
             f"  暴击伤害={self.crit_dmg}, \n"
             f"  角色等级={self.character_level}, \n"
             f"  敌人等级={self.enemy_level}, \n"
+            f"  敌人防御级别={self.enemy_defense_level}, \n"
             f"  减防百分比={self.defense_reduction}, \n"
             f"  无视防御百分比={self.defense_ignore}, \n"
             f"  减防乘区={self.defense_ratio}, \n"
@@ -387,6 +395,20 @@ class DamageAttribute:
 
         title = "敌人等级"
         msg = f"{enemy_level}级"
+        for effect in self.effect:
+            if effect.element_msg == title:
+                effect.element_value = msg
+                break
+        else:
+            self.add_effect(title, msg)
+
+        return self
+
+    def set_enemy_defense_level(self, enemy_defense_level: int):
+        self.enemy_defense_level = enemy_defense_level
+
+        title = "敌人防御级别"
+        msg = f"{enemy_defense_level}级" + ("(常态)" if enemy_defense_level == 1 else "(提高)")
         for effect in self.effect:
             if effect.element_msg == title:
                 effect.element_value = msg
@@ -767,18 +789,21 @@ class DamageAttribute:
 
     def is_env_shifting(self):
         """是否处于干涉状态"""
-        return any([self.env_tune_rupture, self.env_tune_strain, self.env_hack])
+        return any([self.env_tune_rupture, self.env_tune_strain, self.env_tune_concord, self.env_hack])
 
     def set_env_tune_rupture(self):
         """震谐·干涉"""
         self.env_tune_rupture = True
-        self.env_tune_strain = False
         return self
 
     def set_env_tune_strain(self):
         """集谐·干涉"""
         self.env_tune_strain = True
-        self.env_tune_rupture = False
+        return self
+
+    def set_env_tune_concord(self):
+        """恒谐·干涉"""
+        self.env_tune_concord = True
         return self
 
     def set_env_hack(self):
@@ -883,8 +908,8 @@ class DamageAttribute:
 
         :return: 防御减伤比
         """
-        # enemy_defense = 1512
-        enemy_defense = self.enemy_level * 8 + 792
+        # 90级 enemy_defense = 1512 防御提高 3024
+        enemy_defense = (self.enemy_level * 8 + 792) * self.enemy_defense_level
         character_defense = self.character_level * 8 + 800
         # 计算公式为 (800 + 8 * 等级) / (800 + 8 * 等级 + 敌人防御 * (1 - 减防) * (1 - 无视防御))
         return character_defense / (character_defense + enemy_defense * (1 - self.defense_reduction) * (1 - self.defense_ignore))
@@ -975,6 +1000,7 @@ class DamageAttribute:
         return (effect_value * (percent * 0.01) * (1 + self.skill_ratio_in_skill_description) + flat) * (1 + self.dmg_bonus)
 
 
+# 未使用，未更新 from 2025
 class AbnormalSpectroFrazzle:
     """光噪效应"""
 

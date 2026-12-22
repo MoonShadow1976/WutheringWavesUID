@@ -61,13 +61,6 @@ def _probe_domains(role_id: int):
     }
     labels = _env_labels()
     bases = {key.removesuffix("_deepen") for key in labels}
-    # 这两个环境由 setter 互相清除，不生成同时开启的假上下文。
-    exclusive = {"env_tune_strain", "env_tune_rupture"}
-    if exclusive <= bases:
-        domains["environment:interference"] = ((), *((key,) for key in sorted(exclusive)))
-        for flag in sorted(exclusive):
-            fields[flag] = ("environment:interference", lambda flags, flag=flag: flag in flags)
-        bases -= exclusive
     for base in sorted(bases):
         axis = f"environment:{base}"
         deepen = f"{base}_deepen"

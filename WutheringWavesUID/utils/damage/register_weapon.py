@@ -446,6 +446,34 @@ class Weapon_21010104(WeaponAbstract):
             attr.add_dmg_bonus(calc_percent_expression(dmg), title, msg)
 
 
+class Weapon_21010114(WeaponAbstract):
+    id = 21010114
+    type = 1
+    name = "旧齿"
+
+    # 共鸣解放伤害加成提升{0}为常驻属性，由 sub_effect 自动读取。
+    # 当装配角色为卡卡罗时：造成共鸣解放伤害后，共鸣解放伤害的暴击伤害提升{1}，
+    # 每{2}秒可生效{3}次，可叠加{4}层，持续{5}秒（按满层计）。
+    # 「若处于无法地带，暴击提升{6}」是 4.0 新地图区域效果，无对应战斗状态，默认不纳入。
+    def do_action(
+        self,
+        func_list: list[str] | str,
+        attr: DamageAttribute,
+        isGroup: bool = False,
+        isSelf: bool = True,
+    ):
+        if not isSelf or attr.role is None:
+            return
+        if attr.role.role.roleId != 1301:
+            return
+        if attr.char_damage != liberation_damage:
+            return
+        dmg = f"{self.param(1)}*{self.param(4)}"
+        title = self.get_title()
+        msg = f"造成共鸣解放伤害后，共鸣解放伤害的暴击伤害提升{dmg}"
+        attr.add_crit_dmg(calc_percent_expression(dmg), title, msg)
+
+
 class Weapon_21020011(WeaponAbstract):
     id = 21020011
     type = 2
@@ -1359,6 +1387,33 @@ class Weapon_21030084(WeaponAbstract):
         msg = f"施放共鸣技能时，获得{self.param(0)}点共鸣能量，且攻击提升{dmg}"
         attr.add_atk_percent(calc_percent_expression(dmg), title, msg)
         return True
+
+
+class Weapon_21030086(WeaponAbstract):
+    id = 21030086
+    type = 3
+    name = "喵呜"
+
+    def do_teammate(self, attr: DamageAttribute, char_name: str = "", isGroup: bool = True):
+        self.do_action(["cast_liberation"], attr, isGroup, isSelf=False)
+
+    # 生命提升{0}为常驻属性，由 sub_effect 自动读取。
+    # 施放共鸣解放时回复自身{1}点协奏能量（不影响伤害）。
+    # 每次扣除自身至少{2}生命上限的生命获得1层【残耀】，最多3层；满3层时消耗所有【残耀】，
+    # 使附近队伍中所有角色攻击提升{3}，持续30秒（按满3层计）。
+    def do_action(
+        self,
+        func_list: list[str] | str,
+        attr: DamageAttribute,
+        isGroup: bool = False,
+        isSelf: bool = True,
+    ):
+        if attr.char_template != temp_atk:
+            return
+        dmg = f"{self.param(3)}"
+        title = self.get_title()
+        msg = f"拥有3层【残耀】时，附近队伍中所有角色攻击提升{dmg}"
+        attr.add_atk_percent(calc_percent_expression(dmg), title, msg)
 
 
 class Weapon_21030094(WeaponAbstract):
@@ -2357,6 +2412,43 @@ class Weapon_21050116(WeaponAbstract):
             attr.add_dmg_deepen(
                 calc_percent_expression(self.param(3)), title, f"自身在场且目标位于范围内，电磁效应伤害加深{self.param(3)}"
             )
+
+
+class Weapon_21050126(WeaponAbstract):
+    id = 21050126
+    type = 5
+    name = "魇欲"
+
+    def do_teammate(self, attr: DamageAttribute, char_name: str = "", isGroup: bool = True):
+        self.do_action(["cast_skill"], attr, isGroup, isSelf=False)
+
+    # 攻击提升{0}为常驻属性，由 sub_effect 自动读取。
+    # 施放共鸣技能时使自身普攻伤害提升{1}，持续{2}秒（默认本次伤害处于窗口内）。
+    # 为目标添加【恒谐·偏移】或【震谐·偏移】后，使自身热熔伤害加成提升{3}，
+    # 使队伍中的角色造成的伤害提升{4}，持续{5}秒，同名效果之间不可叠加。
+    def do_action(
+        self,
+        func_list: list[str] | str,
+        attr: DamageAttribute,
+        isGroup: bool = False,
+        isSelf: bool = True,
+    ):
+        title = self.get_title()
+
+        if isSelf and attr.char_damage == attack_damage:
+            dmg = f"{self.param(1)}"
+            msg = f"施放共鸣技能时，自身普攻伤害加成提升{dmg}"
+            attr.add_dmg_bonus(calc_percent_expression(dmg), title, msg)
+
+        if attr.env_tune_rupture or attr.env_tune_concord:
+            if isSelf and attr.char_attr == CHAR_ATTR_MOLTEN:
+                dmg = f"{self.param(3)}"
+                msg = f"附加【恒谐】或【震谐】后，自身热熔伤害加成提升{dmg}"
+                attr.add_dmg_bonus(calc_percent_expression(dmg), title, msg)
+
+            dmg = f"{self.param(4)}"
+            msg = f"附加【恒谐】或【震谐】后，队伍中的角色造成的伤害提升{dmg}"
+            attr.add_dmg_bonus(calc_percent_expression(dmg), title, msg)
 
 
 def register_weapon():

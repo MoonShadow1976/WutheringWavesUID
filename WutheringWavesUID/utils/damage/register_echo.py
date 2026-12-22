@@ -1320,6 +1320,146 @@ class Echo_6000225(EchoAbstract):
             attr.add_dmg_bonus(0.1, self.name, "附加电磁效应或获得/响应同奏后30秒内，导电伤害额外提升10%")
 
 
+class Echo_6000226(EchoAbstract):
+    id = 6000226
+    name = "深掘者"
+
+
+class Echo_6000227(EchoAbstract):
+    id = 6000227
+    name = "米拉波MBD-01"
+
+
+class Echo_6000228(EchoAbstract):
+    id = 6000228
+    name = "巡掘矿工"
+
+
+class Echo_6000229(EchoAbstract):
+    id = 6000229
+    name = "巡掘矿工·破损"
+
+
+class Echo_6000230(EchoAbstract):
+    id = 6000230
+    name = "雷迪欧LDR600"
+
+
+class Echo_6000231(EchoAbstract):
+    id = 6000231
+    name = "雷迪欧LDR600·破损"
+
+
+class Echo_6000232(EchoAbstract):
+    id = 6000232
+    name = "爆爆飞弹犬"
+
+
+class Echo_6000233(EchoAbstract):
+    id = 6000233
+    name = "爆爆飞弹犬·破损"
+
+
+class Echo_6000234(EchoAbstract):
+    id = 6000234
+    name = "沉舰圣女"
+
+    # 在首位装配该声骸技能时，自身气动伤害加成提升12.00%，普攻伤害加成提升12.00%
+    # 使用变奏技能登场时召唤的追加气动伤害为声骸技能伤害，未单独计入。
+    def do_equipment_first(self, role_id: int):
+        """首位装备"""
+        return {"气动伤害加成": "12%", "普攻伤害加成": "12%"}
+
+
+class Echo_6000235(EchoAbstract):
+    id = 6000235
+    name = "沉舰圣女·破损"
+
+    # 在首位装配该声骸技能时，自身气动伤害加成提升12.00%，普攻伤害加成提升12.00%
+    # 使用变奏技能登场时召唤的追加气动伤害为声骸技能伤害，未单独计入。
+    def do_equipment_first(self, role_id: int):
+        """首位装备"""
+        return {"气动伤害加成": "12%", "普攻伤害加成": "12%"}
+
+
+
+class Echo_6000236(EchoAbstract):
+    id = 6000236
+    name = "失航机鲨"
+
+
+class Echo_6000237(EchoAbstract):
+    id = 6000237
+    name = "失航机鲨·爆破"
+
+
+class Echo_6000238(EchoAbstract):
+    id = 6000238
+    name = "失航机鲨·疾速"
+
+
+class Echo_6000239(EchoAbstract):
+    id = 6000239
+    name = "铁吼"
+
+
+class Echo_6000240(EchoAbstract):
+    id = 6000240
+    name = "铁吼·破损"
+
+
+class Echo_6000241(EchoAbstract):
+    id = 6000241
+    name = "埃巴尔V2·激光"
+
+
+class Echo_6000242(EchoAbstract):
+    id = 6000242
+    name = "埃巴尔V2·爆破"
+
+
+class Echo_6000243(EchoAbstract):
+    id = 6000243
+    name = "刻托"
+
+    # 在首位装配该声骸技能时，自身衍射伤害加成提升12.00%
+    def do_equipment_first(self, role_id: int):
+        """首位装备"""
+        return {"衍射伤害加成": "12%"}
+
+
+class Echo_6000244(EchoAbstract):
+    id = 6000244
+    name = "波莱莫斯"
+
+    def do_teammate(self, attr: DamageAttribute, char_name: str = "", isGroup: bool = True):
+        """按声骸技能已命中、延奏后下一位登场的有效窗口计算。"""
+        if attr.char_template != temp_atk:
+            return
+        title = f"{char_name}-声骸技能-{self.name}" if char_name else self.get_title()
+        attr.add_atk_percent(0.1, title, "延奏后下一位攻击提升10%，持续15秒")
+
+
+class Echo_6000245(EchoAbstract):
+    id = 6000245
+    name = "共鸣回响·沙多里斯"
+
+    # 在首位装配该声骸技能时，自身共鸣效率提升10.00%
+    def do_equipment_first(self, role_id: int):
+        """首位装备"""
+        return {"共鸣效率": "10%"}
+
+
+class Echo_6000246(EchoAbstract):
+    id = 6000246
+    name = "米拉波MBD-01·破损"
+
+
+class Echo_6000252(EchoAbstract):
+    id = 6000252
+    name = "沙星棘盘"
+
+
 def register_echo():
     # 自动注册所有以 Echo_ 开头的类
     for name, obj in globals().items():

@@ -369,6 +369,7 @@ class WuWaCalc:
         attr = DamageAttribute(
             enemy_resistance=self.enemy_detail.enemy_resistance / 100,
             enemy_level=self.enemy_detail.enemy_level,
+            enemy_defense_level=self.enemy_detail.enemy_defense_level,
         )
         attr.set_char_atk(card_sort_map["char_atk"])
         attr.set_char_life(card_sort_map["char_life"])

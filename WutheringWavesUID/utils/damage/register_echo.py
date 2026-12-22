@@ -1382,7 +1382,6 @@ class Echo_6000235(EchoAbstract):
         return {"气动伤害加成": "12%", "普攻伤害加成": "12%"}
 
 
-
 class Echo_6000236(EchoAbstract):
     id = 6000236
     name = "失航机鲨"

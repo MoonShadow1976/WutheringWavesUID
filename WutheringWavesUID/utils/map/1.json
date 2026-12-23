@@ -8674,7 +8674,7 @@
             "firstDescription": "",
             "groupId": 0,
             "iconUrl": "",
-            "name": "血棘权欲之路",
+            "name": "长路启航之星",
             "num": 5,
             "secondDescription": ""
           },
@@ -8716,8 +8716,8 @@
           "phantomProp": {
             "cost": 3,
             "iconUrl": "",
-            "name": "沉舰圣女",
-            "phantomId": 6000234,
+            "name": "双极·渊陨重锋",
+            "phantomId": 6000180,
             "phantomPropId": 0,
             "quality": 5,
             "skillDescription": ""
@@ -8730,7 +8730,7 @@
             "firstDescription": "",
             "groupId": 0,
             "iconUrl": "",
-            "name": "血棘权欲之路",
+            "name": "长路启航之星",
             "num": 5,
             "secondDescription": ""
           },
@@ -8772,8 +8772,8 @@
           "phantomProp": {
             "cost": 3,
             "iconUrl": "",
-            "name": "失航机鲨·爆破",
-            "phantomId": 6000237,
+            "name": "冠顶械隼",
+            "phantomId": 6000193,
             "phantomPropId": 0,
             "quality": 5,
             "skillDescription": ""
@@ -8786,7 +8786,7 @@
             "firstDescription": "",
             "groupId": 0,
             "iconUrl": "",
-            "name": "血棘权欲之路",
+            "name": "长路启航之星",
             "num": 5,
             "secondDescription": ""
           },
@@ -8828,8 +8828,8 @@
           "phantomProp": {
             "cost": 4,
             "iconUrl": "",
-            "name": "波莱莫斯",
-            "phantomId": 6000244,
+            "name": "辛吉勒姆",
+            "phantomId": 6000191,
             "phantomPropId": 0,
             "quality": 5,
             "skillDescription": ""
@@ -8842,7 +8842,7 @@
             "firstDescription": "",
             "groupId": 0,
             "iconUrl": "",
-            "name": "血棘权欲之路",
+            "name": "长路启航之星",
             "num": 5,
             "secondDescription": ""
           },
@@ -8884,8 +8884,8 @@
           "phantomProp": {
             "cost": 1,
             "iconUrl": "",
-            "name": "米拉波MBD-01",
-            "phantomId": 6000227,
+            "name": "冰盈舞者",
+            "phantomId": 6000196,
             "phantomPropId": 0,
             "quality": 5,
             "skillDescription": ""
@@ -8898,7 +8898,7 @@
             "firstDescription": "",
             "groupId": 0,
             "iconUrl": "",
-            "name": "血棘权欲之路",
+            "name": "长路启航之星",
             "num": 5,
             "secondDescription": ""
           },
@@ -8940,8 +8940,8 @@
           "phantomProp": {
             "cost": 1,
             "iconUrl": "",
-            "name": "巡掘矿工·破损",
-            "phantomId": 6000229,
+            "name": "影烁者",
+            "phantomId": 6000197,
             "phantomPropId": 0,
             "quality": 5,
             "skillDescription": ""

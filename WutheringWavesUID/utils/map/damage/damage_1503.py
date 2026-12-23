@@ -6,6 +6,7 @@ from ...damage.utils import (
     SkillTreeMap,
     SkillType,
     cast_attack,
+    cast_healing,
     cast_hit,
     cast_liberation,
     cast_skill,
@@ -37,7 +38,7 @@ def calc_damage_1(attr: DamageAttribute, role: RoleDetailData, isGroup: bool = F
     msg = f"技能倍率{skill_multi}"
     attr.add_healing_skill_multi(skill_multi, title, msg)
 
-    damage_func = [cast_attack, cast_hit, cast_skill]
+    damage_func = [cast_attack, cast_hit, cast_skill, cast_healing]
 
     # 设置角色等级
     attr.set_character_level(role_level)
@@ -88,7 +89,7 @@ def calc_damage_2(attr: DamageAttribute, role: RoleDetailData, isGroup: bool = F
     msg = f"技能倍率{skill_multi}"
     attr.add_healing_skill_multi(skill_multi, title, msg)
 
-    damage_func = [cast_attack, cast_skill, cast_liberation]
+    damage_func = [cast_attack, cast_skill, cast_liberation, cast_healing]
 
     # 设置角色等级
     attr.set_character_level(role_level)
@@ -140,7 +141,7 @@ def calc_damage_3(attr: DamageAttribute, role: RoleDetailData, isGroup: bool = F
     msg = f"技能倍率{skill_multi}"
     attr.add_healing_skill_multi(skill_multi, title, msg)
 
-    damage_func = [cast_attack, cast_skill, cast_liberation]
+    damage_func = [cast_attack, cast_skill, cast_liberation, cast_healing]
 
     # 设置角色等级
     attr.set_character_level(role_level)

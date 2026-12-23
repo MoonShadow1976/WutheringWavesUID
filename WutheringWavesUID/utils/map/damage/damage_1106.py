@@ -7,6 +7,7 @@ from ...damage.utils import (
     SkillTreeMap,
     SkillType,
     cast_attack,
+    cast_healing,
     cast_hit,
     cast_liberation,
     cast_skill,
@@ -60,7 +61,7 @@ def calc_damage_1(
     attr.add_skill_multi(skill_multi, title, msg)
 
     # 设置角色施放技能
-    damage_func = [cast_attack, cast_skill, cast_hit, cast_liberation]
+    damage_func = [cast_attack, cast_skill, cast_hit, cast_liberation, cast_healing]
     phase_damage(attr, role, damage_func, isGroup)
 
     # 设置角色等级
@@ -121,7 +122,7 @@ def calc_damage_2(
     isGroup: bool = False,
     skill_name: str | list[str] = "",
 ) -> tuple[str | None, str]:
-    damage_func = [cast_attack, cast_skill, cast_hit, cast_liberation]
+    damage_func = [cast_attack, cast_skill, cast_hit, cast_liberation, cast_healing]
     attr.set_char_damage(heal_bonus)
     attr.set_char_template("temp_atk")
 
@@ -164,7 +165,7 @@ def calc_damage_2(
 
 
 def calc_damage_3(attr: DamageAttribute, role: RoleDetailData, isGroup: bool = False) -> tuple[str | None, str]:
-    damage_func = [cast_attack, cast_skill, cast_hit, cast_liberation]
+    damage_func = [cast_attack, cast_skill, cast_hit, cast_liberation, cast_healing]
     attr.set_char_damage(heal_bonus)
     attr.set_char_template("temp_atk")
 

@@ -3,6 +3,8 @@ from ...api.model import RoleDetailData
 from ...ascension.char import WavesCharResult, get_char_detail
 from ...damage.damage import DamageAttribute
 from ...damage.utils import (
+    cast_healing,
+    cast_liberation,
     cast_skill,
     cast_variation,
     heal_bonus,
@@ -13,7 +15,7 @@ from .damage import echo_damage, phase_damage, weapon_damage
 
 
 def calc_damage_1(attr: DamageAttribute, role: RoleDetailData, isGroup: bool = False) -> tuple[str, str]:
-    damage_func = [cast_skill]
+    damage_func = [cast_skill, cast_healing]
     attr.set_char_damage(heal_bonus)
     attr.set_char_template("temp_life")
 
@@ -113,7 +115,7 @@ def calc_damage_3(attr: DamageAttribute, role: RoleDetailData, isGroup: bool = T
     msg = f"技能倍率{skill_multi}"
     attr.add_skill_multi(skill_multi, title, msg)
 
-    damage_func = [cast_variation]
+    damage_func = [cast_variation, cast_liberation, cast_healing]
     phase_damage(attr, role, damage_func, isGroup)
 
     # 设置角色等级

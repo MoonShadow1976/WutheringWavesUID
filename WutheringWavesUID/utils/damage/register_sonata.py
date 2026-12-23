@@ -47,7 +47,6 @@ class Sonata_凝夜白霜(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         if attr.char_attr != CHAR_ATTR_FREEZING:
             return
@@ -67,7 +66,6 @@ class Sonata_熔山裂谷(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         if attr.char_attr != CHAR_ATTR_MOLTEN:
             return
@@ -86,7 +84,6 @@ class Sonata_彻空冥雷(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         if cast_skill in damage_func and attr.char_attr == CHAR_ATTR_VOID:
             title = f"合鸣效果-{self.name}"
@@ -107,7 +104,6 @@ class Sonata_啸谷长风(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         if not isGroup:
             return
@@ -128,7 +124,6 @@ class Sonata_浮星祛暗(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         if not isGroup:
             return
@@ -148,7 +143,6 @@ class Sonata_沉日劫明(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         if attr.char_attr != CHAR_ATTR_SINKING:
             return
@@ -172,9 +166,8 @@ class Sonata_隐世回光(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
-        if not isHealing:
+        if cast_healing not in (damage_func if isinstance(damage_func, list) else [damage_func]):
             return
         if attr.char_template != "temp_atk":
             return
@@ -199,7 +192,6 @@ class Sonata_轻云出月(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         pass
 
@@ -216,7 +208,6 @@ class Sonata_不绝余音(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         if attr.char_template != "temp_atk":
             return
@@ -234,7 +225,6 @@ class Sonata_凌冽决断之心(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         if cast_skill in damage_func and attr.char_attr == CHAR_ATTR_FREEZING:
             title = f"合鸣效果-{self.name}"
@@ -265,7 +255,6 @@ class Sonata_高天共奏之曲(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         if attr.sync_strike:
             title = f"合鸣效果-{self.name}"
@@ -295,7 +284,6 @@ class Sonata_幽夜隐匿之帷(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色触发延奏技能离场时，额外对周围敌人造成480%的湮灭伤害，该伤害为延奏技能伤害，并使下一个登场角色湮灭属性伤害加成提升15%，持续15秒
         pass
@@ -313,7 +301,6 @@ class Sonata_此间永驻之光(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         if not check_char_id(attr, Spectro_Frazzle_Role_Ids):
             return
@@ -351,7 +338,6 @@ class Sonata_无惧浪涛之勇(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         title = f"合鸣效果-{self.name}"
         applied = attr.sonata_applied.setdefault(self.name, [])
@@ -397,7 +383,6 @@ class Sonata_流云逝尽之空(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色为敌人添加【风蚀效应】时，队伍中角色气动伤害提升15%，自身气动伤害额外提升15%，持续20秒。
         if attr.char_attr != CHAR_ATTR_SIERRA:
@@ -423,7 +408,6 @@ class Sonata_愿戴荣光之旅(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 攻击命中存在【风蚀效应】的敌人时，自身暴击提升10%，气动伤害提升30%，持续10秒。
         if attr.env_aero_erosion:
@@ -449,7 +433,6 @@ class Sonata_奔狼燎原之焰(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 施放共鸣解放时，队伍中角色热熔伤害提升15%，自身共鸣解放伤害提升20%，持续35秒。
         if attr.char_attr == CHAR_ATTR_MOLTEN:
@@ -486,7 +469,6 @@ class Sonata_失序彼岸之梦(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         title = f"合鸣效果-{self.name}"
         applied = attr.sonata_applied.setdefault(self.name, [])
@@ -518,7 +500,6 @@ class Sonata_荣斗铸锋之冠(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色获得护盾时，自身攻击提升6%，暴击伤害提升4%，该效果可叠加5层，持续4秒，每0.5秒可触发一次。
         if not attr.trigger_shield:
@@ -545,7 +526,6 @@ class Sonata_息界同调之律(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色施放声骸技能时，自身重击伤害加成提升30%，持续4秒；队伍中角色声骸技能伤害加成提升4%，该效果可叠加4层，持续30秒。
         if attr.char_damage == hit_damage:
@@ -570,7 +550,6 @@ class Sonata_焚羽猎魔之影(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色造成声骸技能伤害时，重击伤害的暴击提升20%，持续6秒；造成重击伤害时，声骸技能伤害的暴击提升20%，持续6秒。同时拥有两种效果时，自身热熔伤害提升16%。
         if attr.char_damage == hit_damage:
@@ -598,7 +577,6 @@ class Sonata_命理崩毁之弦(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         if not check_char_id(attr, Havoc_Bane_Role_Ids):
             return
@@ -625,7 +603,6 @@ class Sonata_逆光跃彩之约(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色施放延奏技能后，下一个变奏技能登场的角色攻击提升15%，其每点谐度破坏增幅还会使攻击额外提升0.3%，上限15%，持续15秒，若切换至其他角色则该效果提前结束。
         pass
@@ -647,7 +624,6 @@ class Sonata_流金溯真之式(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色造成普攻伤害时，自身衍射伤害提升10%，该效果可叠加3层，持续5秒。
         # 叠至3层时，施放共鸣解放时，普攻伤害加成提升40%。
@@ -676,7 +652,6 @@ class Sonata_星构寻辉之环(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 为队伍中角色提供治疗时，自身每1%的偏谐值累积效率使队伍中角色攻击提升0.2%，上限25%
         if attr.char_template != "temp_atk":
@@ -703,7 +678,6 @@ class Sonata_长路启航之星(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色为敌人添加【聚爆效应】或【震谐·偏移】时，自身暴击提升20%，热熔伤害提升20%
         if not attr.env_tune_rupture and not attr.env_fusion_burst:
@@ -730,7 +704,6 @@ class Sonata_斑驳粉饰之沫(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色为敌人添加【聚爆效应】时，自身获得下述效果：热熔伤害提升10%
         # 持续期间内施放延奏技能后，下一个变奏技能登场的角色热熔伤害提升25%
@@ -753,7 +726,6 @@ class Sonata_听唤语义之愿(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色造成声骸技能伤害时，声骸技能伤害的暴击提升20%，自身气动伤害提升15%
         if attr.char_damage != phantom_damage:
@@ -780,7 +752,6 @@ class Sonata_雪落无声之愿(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色为敌人添加【霜渐效应】时，冷凝伤害提升10%，持续15秒。自身获得【落雪】效果
         # 拥有【落雪】效果时：
@@ -814,7 +785,6 @@ class Sonata_剪心辑梦之影(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色为敌人添加【震谐·偏移】或【集谐·偏移】时，队伍中角色谐度破坏增幅提升20点
         if not attr.is_env_shifting():
@@ -836,7 +806,6 @@ class Sonata_碎梦亡鬼之魇(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色为敌人添加【骇破·偏移】时，自身普攻伤害加成和重击伤害加成提升35%，持续15秒
         if not attr.env_hack:
@@ -859,7 +828,6 @@ class Sonata_冥途夜行之灯(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色获得护盾时，自身暴击提升5%，该效果可叠加4层，持续5秒，每0.5秒可触发一次。叠至满层时，自身造成的热熔伤害提升15%。
         if not attr.trigger_shield:
@@ -881,7 +849,6 @@ class Sonata_清邪荡煞之心(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色为敌人添加【集谐·偏移】时，自身暴击伤害提升20%，气动伤害提升30%，持续15秒。
         if not attr.env_tune_strain:
@@ -908,7 +875,6 @@ class Sonata_羽落空尘之歌(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色为敌人添加【虚湮效应】时，获得【玄翎之羽】：自身暴击提升20%，重击伤害加成提升35%，持续15秒。
         if attr.env_havoc_bane:
@@ -944,7 +910,6 @@ class Sonata_衔梦照世之心(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         if not (attr.env_electro_flare or attr.env_unison or attr.env_unison_response):
             return
@@ -968,7 +933,6 @@ class Sonata_镜影流电之瞬(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 角色为敌人添加【电磁效应】时，自身导电伤害提升10%，持续15秒。
         if attr.env_electro_flare and attr.char_attr == CHAR_ATTR_VOID:
@@ -994,7 +958,6 @@ class Sonata_茜染怀想之花(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         if cast_healing in (damage_func if isinstance(damage_func, list) else [damage_func]):
             title = f"合鸣效果-{self.name}"
@@ -1025,7 +988,6 @@ class Sonata_血棘权欲之路(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 为自身提供治疗获得【止战】、为敌人添加【恒谐·偏移】获得【强欲】，两者齐备时施放延奏给下一位角色攻击提升。
         # 增益属于下一位变奏登场的角色，持有者自身伤害条目不额外计入。
@@ -1050,11 +1012,10 @@ class Sonata_心怀明日之誓(SonataAbstract):
         role: RoleDetailData,
         damage_func: list[str] | str,
         isGroup: bool = False,
-        isHealing: bool = False,
     ):
         # 为队伍中角色提供治疗获得【薄暮】、扣除自身生命获得【破晓】
         # 两者齐备时根据自身每0.1%共鸣效率使附近队伍中角色全属性伤害提升0.01%，上限25%。
-        if not isHealing:
+        if cast_healing not in (damage_func if isinstance(damage_func, list) else [damage_func]):
             return
         title = f"合鸣效果-{self.name}"
         self.effect(attr, title, holder_rate=attr.energy_regen)

@@ -1304,27 +1304,27 @@
             "libId": 40,
             "fetterList": [
                 {
-                    "fetterDetailName": "血棘权欲之路",
+                    "fetterDetailName": "长路启航之星",
                     "equipPhantomList": [
                         {
-                            "phantomId": 6000234,
+                            "phantomId": 6000180,
                             "mainPropName": "攻击%",
                             "cost": 3
                         },
                         {
-                            "phantomId": 6000237,
+                            "phantomId": 6000193,
                             "cost": 3
                         },
                         {
-                            "phantomId": 6000244,
+                            "phantomId": 6000191,
                             "cost": 4
                         },
                         {
-                            "phantomId": 6000227,
+                            "phantomId": 6000196,
                             "cost": 1
                         },
                         {
-                            "phantomId": 6000229,
+                            "phantomId": 6000197,
                             "cost": 1
                         }
                     ]

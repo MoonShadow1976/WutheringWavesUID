@@ -36,7 +36,6 @@ def phase_damage(
     role: RoleDetailData,
     damage_func: list[str],
     isGroup: bool = False,
-    isHealing: bool = False,
 ):
     from ...damage.register_sonata import get_sonata
 
@@ -44,4 +43,4 @@ def phase_damage(
     for ph_detail in attr.ph_detail or ():
         sonata = get_sonata(ph_detail.ph_name, ph_detail.ph_num)
         if sonata:
-            sonata.do_phase(attr, role, damage_func, isGroup, isHealing)
+            sonata.do_phase(attr, role, damage_func, isGroup)

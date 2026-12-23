@@ -7,6 +7,7 @@ from ...damage.utils import (
     SkillTreeMap,
     SkillType,
     cast_attack,
+    cast_healing,
     cast_liberation,
     cast_skill,
     heal_bonus,
@@ -41,7 +42,7 @@ def calc_damage_1(attr: DamageAttribute, role: RoleDetailData, isGroup: bool = F
     attr.add_healing_skill_multi(skill_multi, title, msg)
 
     # 设置角色施放技能
-    damage_func = [cast_attack, cast_skill]
+    damage_func = [cast_attack, cast_skill, cast_healing]
 
     # 设置角色等级
     attr.set_character_level(role_level)
@@ -100,7 +101,7 @@ def calc_damage_2(attr: DamageAttribute, role: RoleDetailData, isGroup: bool = F
     attr.add_healing_skill_multi("350+150.00%", title, msg)
 
     # 设置角色施放技能
-    damage_func = [cast_attack, cast_skill]
+    damage_func = [cast_attack, cast_skill, cast_healing]
 
     # 设置角色等级
     attr.set_character_level(role_level)
@@ -157,7 +158,7 @@ def calc_damage_3(attr: DamageAttribute, role: RoleDetailData, isGroup: bool = F
     attr.add_skill_multi(skill_multi, title, msg)
 
     # 设置角色施放技能
-    damage_func = [cast_attack, cast_skill, cast_liberation]
+    damage_func = [cast_attack, cast_skill, cast_liberation, cast_healing]
     phase_damage(attr, role, damage_func, isGroup)
 
     # 设置角色等级

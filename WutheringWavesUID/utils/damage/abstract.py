@@ -208,7 +208,7 @@ class SonataAbstract:
         """常态面板已满足的套装增益；伤害触发入口不能重复施加。"""
         pass
 
-    def do_phase(self, attr: DamageAttribute, role, damage_func: list[str], isGroup: bool = False, isHealing: bool = False):
+    def do_phase(self, attr: DamageAttribute, role, damage_func: list[str], isGroup: bool = False):
         """该套装的持有者触发效果，件数由注册类声明。"""
         pass
 

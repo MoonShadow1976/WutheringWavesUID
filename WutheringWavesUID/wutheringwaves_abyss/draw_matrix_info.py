@@ -46,6 +46,7 @@ BUFF_PADDING = 15
 DESC_LINE_SPACING = 20
 
 URL = "https://api-v2.encore.moe/api/zh-Hans/dpmatrix"
+S3_DATA_BASE = "https://s3-storage-api.encore.moe/resource/Data"
 QUERY = "v=Beta"
 
 
@@ -423,7 +424,8 @@ async def draw_wave_card(
     # 1. 背景图：优先使用 MonsterPortrait
     bg_url = template.MonsterPortrait
     if not bg_url.startswith("http"):
-        bg_url = template.Icon.split(bg_url[:5])[0] + bg_url.split(".")[0] + "." + template.Icon.split(".")[-1]
+        path = bg_url.split(".")[0]
+        bg_url = f"{S3_DATA_BASE}{path}.webp"
     bg_icon = await pic_download_from_url(MATRIX_PATH, bg_url)
     bg_icon = bg_icon.convert("RGBA")
 

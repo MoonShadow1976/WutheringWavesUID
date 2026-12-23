@@ -6,31 +6,31 @@
     "value": 6
   },
   {
-    "choose": "calc.json",
+    "choose": "calc-5链.json",
     "key": "chain",
     "op": "=",
     "value": 5
   },
   {
-    "choose": "calc.json",
+    "choose": "calc-4链.json",
     "key": "chain",
     "op": "=",
     "value": 4
   },
   {
-    "choose": "calc.json",
+    "choose": "calc-1-3链.json",
     "key": "chain",
     "op": "=",
     "value": 3
   },
   {
-    "choose": "calc.json",
+    "choose": "calc-1-3链.json",
     "key": "chain",
     "op": "=",
     "value": 2
   },
   {
-    "choose": "calc.json",
+    "choose": "calc-1-3链.json",
     "key": "chain",
     "op": "=",
     "value": 1

@@ -357,12 +357,15 @@ def save_calc_json(char_name, data, file_name: str = "calc.json"):
     return file_path
 
 
-def calc_weights(char_name, char_id, calc_data, weapon_id, chain_num: int | None = None):
+def calc_weights(char_name, char_id, calc_data, weapon_id, chain_num: int | None = None, need_crit=False, all_damage=True):
     """核心：按指定共鸣链，用「满值副词条带来的伤害提升」重新拟合 calc_data 的权重。
 
     只计算不落盘：成功时就地更新并返回 calc_data，失败返回 None。
     chain_num 决定基准面板解锁几条共鸣链（None = 旧行为：五星 0 链 / 四星 6 链）。
+    need_crit 决定是否使用暴击伤害计算（True = 暴击伤害，False = 期望伤害）。
+    all_damage 决定是否计算总伤害（True = 总伤害，False = 排行伤害）。
     """
+    print(f"==是否使用暴击伤害计算: {need_crit}，是否计算依据总伤害: {all_damage}==")
     max_sub_props = calc_data["max_sub_props"]
     skill_weight = calc_data["skill_weight"]
 
@@ -380,7 +383,7 @@ def calc_weights(char_name, char_id, calc_data, weapon_id, chain_num: int | None
         return None
 
     # 计算排行伤害还是总伤害
-    all_damage = True
+    # all_damage = True
 
     # 辅助函数：计算伤害
     def calc_damage(role_dict, need_crit=False, all_damage=False):
@@ -399,9 +402,9 @@ def calc_weights(char_name, char_id, calc_data, weapon_id, chain_num: int | None
         if all_damage:
             crit_damage, expected_damage = 0, 0
             for _dindex, damage_temp in enumerate(damageDetail):
-                # if "/" in damage_temp["title"]:
-                # print(f"        总伤害统计跳过组队伤害：{damage_temp['title']}")
-                # continue
+                if "/" in damage_temp["title"]:
+                    # print(f"        总伤害统计跳过组队伤害：{damage_temp['title']}")
+                    continue
                 attr_temp = copy.deepcopy(attr)
                 cd, ed = damage_temp["func"](attr_temp, role_obj)
                 # 治疗条目只有治疗量（暴击位为 None）：奶量同样计入总和，权重才会算治疗收益
@@ -411,8 +414,8 @@ def calc_weights(char_name, char_id, calc_data, weapon_id, chain_num: int | None
                     ed = cd
                 if cd is None:
                     continue
-                crit_damage += int(cd.replace(",", "")[:6])
-                expected_damage += int(ed.replace(",", "")[:6])
+                crit_damage += int(cd.replace(",", ""))
+                expected_damage += int(ed.replace(",", ""))
         else:
             cd, ed = rankDetail["func"](attr, role_obj)
             crit_damage = int(cd.replace(",", ""))
@@ -429,7 +432,7 @@ def calc_weights(char_name, char_id, calc_data, weapon_id, chain_num: int | None
     base_expected_damage = calc_damage(base_data, all_damage=all_damage)
 
     # print(f"基础词条：test {base_data['phantomData']['equipPhantomList'][0]}=> 空")
-    print(f"基础伤害(只取前三位有效数字) 暴击：{base_crit_damage} 期望伤害：{base_expected_damage}\n")
+    print(f"基础伤害 暴击：{base_crit_damage} 期望伤害：{base_expected_damage}\n")
     # print(f"测试词条：test {base_phantom['equipPhantomList'][0]}")
     # 对每个 max_sub_props 词条，在第一个声骸添加该词条（最大值），计算提升
     improvements = {}
@@ -462,9 +465,13 @@ def calc_weights(char_name, char_id, calc_data, weapon_id, chain_num: int | None
         #     need_crit = True
         #     base_damage = base_crit_damage
         # else:
-        need_crit = True
-        base_damage = base_expected_damage
-        new_damage = calc_damage(test_data, need_crit, all_damage=all_damage)
+        # need_crit = False  # 必暴击
+        if need_crit:
+            base_damage = base_crit_damage
+            new_damage = calc_damage(test_data, need_crit, all_damage=all_damage)
+        else:
+            base_damage = base_expected_damage
+            new_damage = calc_damage(test_data, all_damage=all_damage)
         improvement = (new_damage - base_damage) / base_damage
         improvement = improvement / float(max_val_str.replace("%", ""))
         improvements[sub_name] = improvement
@@ -501,7 +508,9 @@ def calc_weights(char_name, char_id, calc_data, weapon_id, chain_num: int | None
     return calc_data
 
 
-def update_calc_json_weights(char_name, char_id, calc_file, weapon_id, chain_num=None, out_file=None):
+def update_calc_json_weights(
+    char_name, char_id, calc_file, weapon_id, chain_num=None, need_crit=False, all_damage=True, out_file=None
+):
     """读取 calc 文件，按 chain_num 重新计算权重并写盘（out_file 缺省时覆盖原文件）"""
     calc_path = MAP_PATH / char_name / calc_file
     if not calc_path.exists():
@@ -511,7 +520,7 @@ def update_calc_json_weights(char_name, char_id, calc_file, weapon_id, chain_num
     with open(calc_path, encoding="utf-8") as f:
         calc_data = json.load(f)
 
-    new_data = calc_weights(char_name, char_id, calc_data, weapon_id, chain_num)
+    new_data = calc_weights(char_name, char_id, calc_data, weapon_id, chain_num, need_crit, all_damage)
     if new_data is None:
         return None
 
@@ -535,7 +544,16 @@ if __name__ == "__main__":
 
     for char_limit in limit_data["charList"]:
         char_name = char_limit["name"]
-        for i in ["莉莉"]:
+        for i in ["安娜"]:
             if i == char_name:
                 print(f"\n角色{char_name} 开始计算")
-                update_calc_json_weights(char_name, char_limit["charId"], char_limit["calcFile"], char_limit["weaponId"])
+                update_calc_json_weights(
+                    char_name,
+                    char_limit["charId"],
+                    char_limit["calcFile"],
+                    char_limit["weaponId"],
+                    chain_num=0,
+                    need_crit=False,
+                    all_damage=True,
+                    out_file="calc.json",
+                )

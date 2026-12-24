@@ -407,11 +407,7 @@ class DamageAttribute:
     def set_enemy_defense_level(self, enemy_defense_level: int):
         self.enemy_defense_level = enemy_defense_level
 
-        defense_level_msg = {
-            0: "(降低)",
-            1: "(常态)",
-            2: "(提高)"
-        }
+        defense_level_msg = {0: "(降低)", 1: "(常态)", 2: "(提高)"}
 
         title = "敌人防御级别"
         msg = f"{enemy_defense_level + 1}级" + defense_level_msg.get(enemy_defense_level, "未知")

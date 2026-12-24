@@ -408,9 +408,9 @@ class DamageAttribute:
         self.enemy_defense_level = enemy_defense_level
 
         defense_level_msg = {
-            0: "降低",
-            1: "常态",
-            2: "提高"
+            0: "(降低)",
+            1: "(常态)",
+            2: "(提高)"
         }
 
         title = "敌人防御级别"

@@ -134,7 +134,7 @@
       {
         "name": "替换敌人防御级别",
         "desc": "替换敌人防御级别",
-        "eg": "炽霞面板 换环境 防御提高",
+        "eg": "炽霞面板 换环境 防御3",
         "need_ck": false,
         "need_sk": false,
         "need_admin": false

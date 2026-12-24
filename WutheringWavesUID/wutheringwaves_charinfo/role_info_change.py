@@ -231,13 +231,18 @@ def parse_sonatas(content: str) -> list[Any] | None:
 
 
 def parse_enemy_defense_level(content: str) -> tuple[str, str] | None:
-    pattern = r"(?:(防御(?:级别|级)?)([1-9])|(防御(?:提高|提升)))"
+    pattern = r"(?:(防御(?:级别|级)?)([1-9])|(防御(?:提高|提升|降低|下降)))"
     match = re.search(pattern, content)
     if match:
         matched_string = match.group(0)
-        level = match.group(2) or "2"
-        level = str(min(int(level), 2))  # 防御级别 目前只有2倍提高
-        return matched_string, level
+        if match.group(2):  # 数字匹配：防御1/防御级2/防御级别3...
+            level = int(match.group(2)) - 1  # 将等级转换为0-2范围
+        elif "提高" in match.group(3) or "提升" in match.group(3):
+            level = 2
+        else:  # 降低 / 下降
+            level = 0
+        level = max(0, min(level, 2))
+        return matched_string, str(level)
     return None
 
 
